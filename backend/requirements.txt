@@ -1,0 +1,45 @@
+# ============================================================
+# KUA Chatbot - Requirements
+# Backend: FastAPI + LangChain + RAG + LLM (Free via Groq)
+# ============================================================
+
+# --- Web Framework ---
+fastapi==0.115.0
+uvicorn[standard]==0.30.6
+
+# --- LangChain Core ---
+langchain==0.3.0
+langchain-core==0.3.0
+langchain-community==0.3.0
+
+# --- LLM Provider (Free Tier) ---
+# Option 1: Groq (recommended - fastest free LLM API)
+langchain-groq==0.2.0
+groq==0.11.0
+
+# Option 2: Google Gemini (free tier available)
+# langchain-google-genai==2.0.0
+# google-generativeai==0.8.0
+
+# Option 3: Ollama (fully local, 100% free - no API key needed)
+# langchain-ollama==0.2.0
+# ollama==0.3.0
+
+# --- Vector Store & Embeddings ---
+chromadb==0.5.15
+langchain-chroma==0.1.4
+langchain-huggingface==0.1.0
+sentence-transformers==3.1.1
+
+
+# --- Document Loading & Processing ---
+python-dotenv==1.0.1
+
+# --- HTTP & CORS ---
+httpx==0.27.2
+python-multipart==0.0.12
+
+# --- Utilities ---
+pydantic==2.9.2
+pydantic-settings==2.5.2
+numpy==1.26.4

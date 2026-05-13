@@ -1,0 +1,352 @@
+[
+  {
+    "id": 1,
+    "kategori": "Syarat & Dokumen",
+    "pertanyaan": "Apa syarat utama daftar nikah di KUA?",
+    "jawaban": "Syarat utama meliputi surat pengantar RT/RW, fotokopi KTP, KK, Akta Kelahiran, ijazah terakhir, pas foto latar biru (2x3 dan 4x6), dan surat kesehatan dari Puskesmas.",
+    "tags": ["syarat", "dokumen", "pendaftaran"]
+  },
+  {
+    "id": 2,
+    "kategori": "Biaya",
+    "pertanyaan": "Berapa biaya nikah di kantor KUA?",
+    "jawaban": "Nikah di kantor KUA pada hari dan jam kerja adalah gratis atau Rp0.",
+    "tags": ["biaya", "gratis", "pnbp"]
+  },
+  {
+    "id": 3,
+    "kategori": "Biaya",
+    "pertanyaan": "Berapa biaya nikah di luar kantor KUA atau di hari libur?",
+    "jawaban": "Nikah di luar kantor KUA atau di luar jam kerja dikenakan biaya PNBP sebesar Rp600.000 yang dibayarkan melalui bank.",
+    "tags": ["biaya", "luar kantor", "tarif"]
+  },
+  {
+    "id": 4,
+    "kategori": "Prosedur",
+    "pertanyaan": "Kapan batas waktu paling lambat pendaftaran nikah?",
+    "jawaban": "Pendaftaran nikah paling lambat adalah 10 hari kerja sebelum tanggal pelaksanaan pernikahan.",
+    "tags": ["waktu", "deadline", "pendaftaran"]
+  },
+  {
+    "id": 5,
+    "kategori": "Prosedur",
+    "pertanyaan": "Bagaimana jika daftar nikah kurang dari 10 hari kerja?",
+    "jawaban": "Calon mempelai wajib melampirkan surat dispensasi nikah dari Kantor Kecamatan (Camat) setempat.",
+    "tags": ["dispensasi", "camat", "kurang 10 hari"]
+  },
+  {
+    "id": 6,
+    "kategori": "Legalitas",
+    "pertanyaan": "Berapa usia minimal untuk menikah sesuai undang-undang?",
+    "jawaban": "Berdasarkan UU No. 16 Tahun 2019, usia minimal untuk menikah bagi laki-laki dan perempuan adalah 19 tahun.",
+    "tags": ["usia", "umur", "regulasi"]
+  },
+  {
+    "id": 7,
+    "kategori": "Legalitas",
+    "pertanyaan": "Bagaimana jika calon pengantin berusia di bawah 19 tahun?",
+    "jawaban": "Wajib mengajukan dan mendapatkan dispensasi nikah dari Pengadilan Agama setempat.",
+    "tags": ["dispensasi", "pengadilan", "usia"]
+  },
+  {
+    "id": 8,
+    "kategori": "Wali",
+    "pertanyaan": "Siapa saja urutan wali nasab dalam pernikahan?",
+    "jawaban": "Urutan wali nasab: Ayah kandung, Kakek (ayah dari ayah), Saudara laki-laki kandung, Saudara laki-laki seayah, Paman (saudara laki-laki ayah).",
+    "tags": ["wali", "nasab", "hukum islam"]
+  },
+  {
+    "id": 9,
+    "kategori": "Wali",
+    "pertanyaan": "Apa itu wali hakim?",
+    "jawaban": "Wali hakim adalah wali yang ditunjuk oleh menteri agama (biasanya Kepala KUA) untuk menikahkan pengantin jika wali nasab tidak ada atau berhalangan.",
+    "tags": ["wali hakim", "kua", "pengganti wali"]
+  },
+  {
+    "id": 10,
+    "kategori": "Wali",
+    "pertanyaan": "Apa yang dimaksud dengan Wali Adhal?",
+    "jawaban": "Wali Adhal adalah wali nasab yang menolak atau keberatan untuk menikahkan calon mempelai tanpa alasan yang dibenarkan syariat.",
+    "tags": ["wali adhal", "masalah wali", "keberatan"]
+  },
+  {
+    "id": 11,
+    "kategori": "Dokumen",
+    "pertanyaan": "Apa itu formulir N1?",
+    "jawaban": "Formulir N1 adalah Surat Pengantar Nikah yang diterbitkan oleh kantor Desa atau Kelurahan domisili.",
+    "tags": ["n1", "desa", "kelurahan"]
+  },
+  {
+    "id": 12,
+    "kategori": "Dokumen",
+    "pertanyaan": "Apa itu formulir N2?",
+    "jawaban": "Formulir N2 adalah Permohonan Kehendak Nikah yang ditujukan kepada Kepala KUA setempat.",
+    "tags": ["n2", "permohonan", "kua"]
+  },
+  {
+    "id": 13,
+    "kategori": "Dokumen",
+    "pertanyaan": "Apa itu formulir N4?",
+    "jawaban": "Formulir N4 adalah Surat Persetujuan kedua calon mempelai untuk melangsungkan pernikahan.",
+    "tags": ["n4", "persetujuan", "calon pengantin"]
+  },
+  {
+    "id": 14,
+    "kategori": "Prosedur",
+    "pertanyaan": "Bolehkah nikah di KUA beda domisili KTP?",
+    "jawaban": "Boleh, asalkan membawa Surat Rekomendasi Nikah dari KUA asal sesuai alamat KTP.",
+    "tags": ["rekomendasi", "pindah nikah", "domisili"]
+  },
+  {
+    "id": 15,
+    "kategori": "Khusus",
+    "pertanyaan": "Apa syarat nikah bagi janda atau duda cerai?",
+    "jawaban": "Wajib menyerahkan Akta Cerai asli dari Pengadilan Agama bagi cerai hidup.",
+    "tags": ["janda", "duda", "cerai", "akta cerai"]
+  },
+  {
+    "id": 16,
+    "kategori": "Khusus",
+    "pertanyaan": "Apa syarat nikah bagi janda atau duda karena pasangan meninggal?",
+    "jawaban": "Wajib menyerahkan Akta Kematian asli dari Dinas Kependudukan dan Catatan Sipil (Disdukcapil).",
+    "tags": ["kematian", "akta kematian", "janda duda"]
+  },
+  {
+    "id": 17,
+    "kategori": "Khusus",
+    "pertanyaan": "Apa syarat nikah bagi anggota TNI atau POLRI?",
+    "jawaban": "Wajib melampirkan Surat Izin Kawin (SIK) atau izin dari komandan satuan masing-masing.",
+    "tags": ["tni", "polri", "izin komandan"]
+  },
+  {
+    "id": 18,
+    "kategori": "Kesehatan",
+    "pertanyaan": "Apakah calon pengantin wajib tes kesehatan?",
+    "jawaban": "Iya, calon pengantin (terutama wanita) wajib melakukan imunisasi Tetanus Toxoid (TT) dan melampirkan surat keterangan dari Puskesmas.",
+    "tags": ["kesehatan", "puskesmas", "suntik tt"]
+  },
+  {
+    "id": 19,
+    "kategori": "Teknis",
+    "pertanyaan": "Bagaimana cara daftar nikah secara online?",
+    "jawaban": "Pendaftaran dilakukan melalui situs resmi Simkah Kemenag di simkah4.kemenag.go.id dengan mengunggah berkas digital.",
+    "tags": ["online", "simkah", "internet"]
+  },
+  {
+    "id": 20,
+    "kategori": "Administrasi",
+    "pertanyaan": "Bagaimana jika buku nikah hilang?",
+    "jawaban": "Buku nikah yang hilang dapat diterbitkan duplikatnya secara gratis dengan melampirkan surat keterangan kehilangan dari Kepolisian.",
+    "tags": ["buku nikah hilang", "duplikat", "polisi"]
+  },
+  {
+    "id": 21,
+    "kategori": "Administrasi",
+    "pertanyaan": "Bagaimana jika buku nikah rusak?",
+    "jawaban": "Buku nikah yang rusak dapat diganti dengan duplikat secara gratis dengan membawa buku nikah yang rusak ke KUA penerbit.",
+    "tags": ["buku nikah rusak", "ganti buku", "gratis"]
+  },
+  {
+    "id": 22,
+    "kategori": "Biaya",
+    "pertanyaan": "Apakah membayar biaya nikah boleh lewat petugas KUA?",
+    "jawaban": "Tidak boleh. Pembayaran nikah Rp600.000 dilakukan melalui bank persepsi atau kantor pos menggunakan kode billing resmi.",
+    "tags": ["pembayaran", "bank", "kode billing"]
+  },
+  {
+    "id": 23,
+    "kategori": "Hukum",
+    "pertanyaan": "Apa itu Mahar atau Mas Kawin?",
+    "jawaban": "Mahar adalah pemberian wajib dari pengantin laki-laki kepada pengantin perempuan yang jenis dan jumlahnya disepakati kedua pihak.",
+    "tags": ["mahar", "mas kawin", "islam"]
+  },
+  {
+    "id": 24,
+    "kategori": "Prosedur",
+    "pertanyaan": "Siapa yang wajib hadir saat pemeriksaan nikah di KUA?",
+    "jawaban": "Calon pengantin pria, calon pengantin wanita, dan wali nikah wajib hadir untuk verifikasi data di hadapan penghulu.",
+    "tags": ["verifikasi", "pemeriksaan", "kehadiran"]
+  },
+  {
+    "id": 25,
+    "kategori": "Administrasi",
+    "pertanyaan": "Apa itu Kartu Nikah Digital?",
+    "jawaban": "Kartu Nikah Digital adalah dokumen elektronik dengan QR Code yang memuat informasi pernikahan sebagai pendamping buku nikah fisik.",
+    "tags": ["kartu nikah", "digital", "qr code"]
+  },
+  {
+    "id": 26,
+    "kategori": "Hukum",
+    "pertanyaan": "Apa itu masa Iddah?",
+    "jawaban": "Masa tunggu bagi perempuan setelah berpisah dari suaminya (cerai/mati) sebelum diperbolehkan menikah lagi.",
+    "tags": ["iddah", "wanita", "hukum"]
+  },
+  {
+    "id": 27,
+    "kategori": "Prosedur",
+    "pertanyaan": "Apakah saksi nikah harus dari pihak KUA?",
+    "jawaban": "Tidak, saksi nikah disiapkan oleh pihak keluarga pengantin, minimal 2 orang laki-laki yang memenuhi syarat.",
+    "tags": ["saksi", "syarat saksi", "keluarga"]
+  },
+  {
+    "id": 28,
+    "kategori": "Hukum",
+    "pertanyaan": "Apa syarat menjadi saksi nikah?",
+    "jawaban": "Saksi harus beragama Islam, laki-laki, dewasa (baligh), berakal sehat, dan memahami prosesi akad nikah.",
+    "tags": ["saksi", "baligh", "muslim"]
+  },
+  {
+    "id": 29,
+    "kategori": "Khusus",
+    "pertanyaan": "Apa syarat nikah dengan Warga Negara Asing (WNA)?",
+    "jawaban": "Menyertakan izin dari kedutaan negara asal, paspor, visa, dan surat keterangan domisili dari instansi terkait.",
+    "tags": ["wna", "asing", "paspor"]
+  },
+  {
+    "id": 30,
+    "kategori": "Prosedur",
+    "pertanyaan": "Apa tujuan dari Kursus Calon Pengantin (Suscatin)?",
+    "jawaban": "Memberikan pembekalan ilmu agama, manajemen keluarga, dan kesehatan reproduksi agar pengantin siap membina keluarga sakinah.",
+    "tags": ["suscatin", "pembekalan", "nasihat"]
+  },
+  {
+    "id": 31,
+    "kategori": "Administrasi",
+    "pertanyaan": "Kapan buku nikah bisa diambil?",
+    "jawaban": "Buku nikah biasanya diserahkan langsung kepada suami dan istri sesaat setelah akad nikah selesai dilaksanakan.",
+    "tags": ["buku nikah", "serah terima", "akad"]
+  },
+  {
+    "id": 32,
+    "kategori": "Hukum",
+    "pertanyaan": "Apa itu Sighet Ta'liq?",
+    "jawaban": "Perjanjian yang diucapkan suami setelah akad nikah mengenai perlindungan hak istri yang tercantum dalam buku nikah.",
+    "tags": ["sighet taliq", "janji", "hak istri"]
+  },
+  {
+    "id": 33,
+    "kategori": "Khusus",
+    "pertanyaan": "Bagaimana prosedur nikah bagi mualaf?",
+    "jawaban": "Sama dengan syarat umum, namun wajib melampirkan sertifikat atau surat keterangan masuk Islam resmi.",
+    "tags": ["mualaf", "islam", "sertifikat"]
+  },
+  {
+    "id": 34,
+    "kategori": "Hukum",
+    "pertanyaan": "Apakah nikah siri sah secara negara?",
+    "jawaban": "Tidak. Nikah siri hanya sah secara agama namun tidak tercatat di negara dan tidak mendapatkan buku nikah.",
+    "tags": ["nikah siri", "hukum negara", "pencatatan"]
+  },
+  {
+    "id": 35,
+    "kategori": "Administrasi",
+    "pertanyaan": "Apa konsekuensi nikah siri bagi anak?",
+    "jawaban": "Anak dari nikah siri akan kesulitan dalam pengurusan akta kelahiran yang mencantumkan nama ayah karena tidak ada buku nikah.",
+    "tags": ["nikah siri", "anak", "akta kelahiran"]
+  },
+  {
+    "id": 36,
+    "kategori": "Prosedur",
+    "pertanyaan": "Apa itu Isbat Nikah?",
+    "jawaban": "Prosedur pengesahan pernikahan yang dilakukan siri atau belum tercatat melalui sidang di Pengadilan Agama.",
+    "tags": ["isbat nikah", "sidang", "pengesahan"]
+  },
+  {
+    "id": 37,
+    "kategori": "Prosedur",
+    "pertanyaan": "Bagaimana cara mengurus surat pindah nikah?",
+    "jawaban": "Datang ke KUA domisili KTP membawa surat N1-N4 dari desa untuk meminta surat rekomendasi nikah ke KUA tujuan.",
+    "tags": ["pindah nikah", "rekomendasi", "n1"]
+  },
+  {
+    "id": 38,
+    "kategori": "Dokumen",
+    "pertanyaan": "Berapa lembar pas foto yang dibutuhkan untuk buku nikah?",
+    "jawaban": "Biasanya 2x3 sebanyak 4 lembar dan 4x6 sebanyak 2 lembar dengan latar belakang biru.",
+    "tags": ["foto", "pas foto", "biru"]
+  },
+  {
+    "id": 39,
+    "kategori": "Administrasi",
+    "pertanyaan": "Apakah boleh foto buku nikah menggunakan kacamata?",
+    "jawaban": "Disarankan tidak menggunakan kacamata agar wajah terlihat jelas dan sesuai dengan standar dokumen negara.",
+    "tags": ["foto", "kacamata", "aturan"]
+  },
+  {
+    "id": 40,
+    "kategori": "Hukum",
+    "pertanyaan": "Siapa yang berhak mengisi khutbah nikah?",
+    "jawaban": "Bisa dari petugas KUA (penghulu), wali nikah, atau tokoh agama yang ditunjuk oleh keluarga.",
+    "tags": ["khutbah", "nasihat", "penghulu"]
+  },
+  {
+    "id": 41,
+    "kategori": "Khusus",
+    "pertanyaan": "Apa syarat poligami di KUA?",
+    "jawaban": "Wajib memiliki surat izin atau putusan dari Pengadilan Agama yang memperbolehkan poligami.",
+    "tags": ["poligami", "pengadilan", "izin istri"]
+  },
+  {
+    "id": 42,
+    "kategori": "Prosedur",
+    "pertanyaan": "Apakah pendaftaran nikah bisa diwakilkan?",
+    "jawaban": "Boleh diwakilkan untuk penyerahan berkas awal, namun saat pemeriksaan data (verifikasi) calon pengantin dan wali wajib hadir.",
+    "tags": ["wakil", "pendaftaran", "kehadiran"]
+  },
+  {
+    "id": 43,
+    "kategori": "Kesehatan",
+    "pertanyaan": "Berapa lama masa berlaku surat kesehatan puskesmas untuk nikah?",
+    "jawaban": "Masa berlaku surat kesehatan umumnya adalah satu hingga tiga bulan sejak tanggal dikeluarkan.",
+    "tags": ["kesehatan", "kadaluarsa", "puskesmas"]
+  },
+  {
+    "id": 44,
+    "kategori": "Teknis",
+    "pertanyaan": "Apa yang dilakukan jika terjadi salah ketik di buku nikah?",
+    "jawaban": "Bawa buku nikah ke KUA penerbit untuk dilakukan perbaikan dan penandatanganan ulang atau penerbitan duplikat jika perlu.",
+    "tags": ["salah ketik", "revisi", "kua"]
+  },
+  {
+    "id": 45,
+    "kategori": "Biaya",
+    "pertanyaan": "Apakah biaya Rp600.000 sudah termasuk sewa tenda dan dekorasi?",
+    "jawaban": "Tidak. Biaya Rp600.000 murni adalah biaya PNBP untuk negara, bukan untuk fasilitas tambahan seperti tenda atau dekorasi.",
+    "tags": ["biaya", "pnbp", "fasilitas"]
+  },
+  {
+    "id": 46,
+    "kategori": "Hukum",
+    "pertanyaan": "Bagaimana jika wali nasab menolak hadir saat hari H?",
+    "jawaban": "KUA akan menyarankan mediasi. Jika tetap menolak tanpa alasan sah, mempelai wanita dapat mengajukan permohonan Wali Hakim ke Pengadilan.",
+    "tags": ["wali nasab", "absen", "wali hakim"]
+  },
+  {
+    "id": 47,
+    "kategori": "Hukum",
+    "pertanyaan": "Apa itu Perjanjian Pra Nikah?",
+    "jawaban": "Kesepakatan tertulis mengenai harta atau hal lain yang disahkan notaris sebelum akad nikah dilangsungkan.",
+    "tags": ["perjanjian", "notaris", "harta"]
+  },
+  {
+    "id": 48,
+    "kategori": "Prosedur",
+    "pertanyaan": "Berapa lama proses pendaftaran hingga hari H?",
+    "jawaban": "Idealnya pendaftaran dilakukan 1-2 bulan sebelumnya untuk memastikan ketersediaan jadwal penghulu.",
+    "tags": ["waktu", "jadwal", "antrian"]
+  },
+  {
+    "id": 49,
+    "kategori": "Administrasi",
+    "pertanyaan": "Di mana letak nomor registrasi pada buku nikah?",
+    "jawaban": "Nomor registrasi atau nomor perforasi biasanya terletak di halaman pertama atau bagian bawah setiap halaman buku nikah.",
+    "tags": ["nomor nikah", "registrasi", "cek asli"]
+  },
+  {
+    "id": 50,
+    "kategori": "Hukum",
+    "pertanyaan": "Bolehkah saksi nikah dari pihak perempuan?",
+    "jawaban": "Berdasarkan syariat Islam yang berlaku di KUA, saksi nikah harus laki-laki.",
+    "tags": ["saksi", "laki-laki", "syarat"]
+  }
+]

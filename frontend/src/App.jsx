@@ -12,7 +12,7 @@ const SUGGESTIONS = [
   'Berapa usia minimal untuk menikah?',
 ]
 
-// ─── Text Formatter ──────────────────────────────────────────────────────────
+//  Text Formatter 
 // Parse **bold** text into <strong> elements
 function parseInline(text) {
   const parts = text.split(/(\*\*.*?\*\*)/g)
@@ -132,7 +132,7 @@ function renderText(text) {
   return elements.length > 0 ? elements : <p className="msg-p">{text}</p>
 }
 
-// ─── Typewriter Hook ───────────────────────────────────────────────────────────
+//  Typewriter Hook 
 // Reveals text word-by-word at the given speed (ms per word)
 function useTypewriter(fullText, speed = 30, enabled = true) {
   const [displayed, setDisplayed] = useState(enabled ? '' : fullText)
@@ -160,7 +160,7 @@ function useTypewriter(fullText, speed = 30, enabled = true) {
   return { displayed, done }
 }
 
-// ─── Typing Indicator ─────────────────────────────────────────────────────────
+// Typing Indicator 
 function TypingDots() {
   return (
     <div className="typing-dots" aria-label="Sedang mengetik...">
@@ -199,7 +199,7 @@ function Message({ msg, isTyping = false, onTypingDone }) {
           : <div className="msg-body">{renderText(shownText)}</div>
         }
         {/* Sources fade in only after typing is done */}
-        {!isUser && msg.sources && msg.sources.length > 0 && done && (
+        {/* {!isUser && msg.sources && msg.sources.length > 0 && done && (
           <details className="sources-detail">
             <summary>📚 {msg.sources.length} sumber referensi</summary>
             <ul className="sources-list">
@@ -211,7 +211,7 @@ function Message({ msg, isTyping = false, onTypingDone }) {
               ))}
             </ul>
           </details>
-        )}
+        )} */}
       </div>
       {isUser && (
         <div className="avatar user-avatar" aria-hidden="true">👤</div>
@@ -333,7 +333,7 @@ function App() {
         <div className="header-left">
           <div className="header-icon">🕌</div>
           <div className="header-info">
-            <h1>Avi — Asisten KUA</h1>
+            <h1>Avi ChatBot</h1>
             <p className="header-subtitle">Informasi Pernikahan & Administrasi</p>
           </div>
         </div>
@@ -424,7 +424,6 @@ function App() {
           </button>
         </div>
         <p className="footer-note">
-          Powered by RAG • LangChain • Groq LLM
         </p>
       </footer>
     </div>

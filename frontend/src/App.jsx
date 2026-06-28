@@ -346,7 +346,7 @@ function App() {
       {
         role: "assistant",
         content:
-          "Percakapan direset. Silakan ajukan pertanyaan baru kapan saja.",
+          "Percakapan direset, Silahkan ajukan pertanyaan seputar pernikahan dan KUA. Saya akan menjawab dengan informasi yang singkat dan jelas.",
         sources: [],
       },
     ]);
@@ -371,7 +371,7 @@ function App() {
             <h1>Klik pertanyaan untuk mulai bertanya</h1>
 
             <div className="prompt-list" aria-label="Pertanyaan populer">
-              {SUGGESTIONS.slice(0, 3).map((s, i) => (
+              {SUGGESTIONS.slice(0, 4).map((s, i) => (
                 <button
                   key={i}
                   id={`suggestion-${i}`}

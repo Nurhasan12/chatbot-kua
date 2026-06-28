@@ -1,15 +1,3 @@
-<<<<<<< HEAD
-*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-
-html, body {
-  height: 100%;
-  overflow: hidden;
-  background: #0d1117;
-}
-
-#root {
-  height: 100%;
-=======
 @import url("https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap");
 
 *,
@@ -50,5 +38,4 @@ img,
 svg {
   display: block;
   max-width: 100%;
->>>>>>> e36d8cf8a36bfdbe6d5105f6dd2b8c8b6fa27291
 }

@@ -251,7 +251,7 @@ function App() {
     {
       role: "assistant",
       content:
-        "Halo, saya Avi. Saya bantu menjelaskan syarat nikah, biaya, jadwal, dan alur administrasi KUA dengan cara yang singkat dan jelas.",
+        "Halo, saya Saka. Saya bantu menjelaskan syarat nikah, biaya, jadwal, dan alur administrasi KUA dengan cara yang singkat dan jelas.",
       sources: [],
     },
   ]);
@@ -360,7 +360,7 @@ function App() {
       <header className="topbar">
         <div className="brand-mark">
           <span className="brand-mark-icon">☘</span>
-          <span className="brand-mark-text">Asisten Virtual Kemenag</span>
+          <span className="brand-mark-text">SiNikah</span>
         </div>
         <div className="topbar-avatar" aria-hidden="true" />
       </header>
@@ -397,7 +397,7 @@ function App() {
             <div className="side-note-footer">
               <span className="side-note-badge">✦</span>
               <span className="side-note-label">
-                Official Kemenag Assistant
+                SaKa (Asisten KUA)
               </span>
             </div>
           </section>
@@ -408,7 +408,7 @@ function App() {
             <div className="header-left">
               <div className="header-icon">💬</div>
               <div className="header-info">
-                <h2>Asisten Virtual Kemenag</h2>
+                <h2>Asisten KUA (SaKa)</h2>
                 <p className="header-subtitle">
                   Menemani Perjalanan Pernikahan Anda
                 </p>
@@ -463,9 +463,9 @@ function App() {
 
             <footer className="chat-footer">
               <div className="input-wrapper">
-                <span className="input-icon" aria-hidden="true">
+                {/* <span className="input-icon" aria-hidden="true">
                   📎
-                </span>
+                </span> */}
                 <textarea
                   ref={inputRef}
                   id="chat-input"
@@ -473,14 +473,14 @@ function App() {
                   value={input}
                   onChange={(e) => setInput(e.target.value)}
                   onKeyDown={handleKeyDown}
-                  placeholder="Tanyakan sesuatu pada Avi..."
+                  placeholder="Tanyakan sesuatu pada SaKa..."
                   rows={1}
                   disabled={isLoading}
                   aria-label="Kotak pesan"
                 />
-                <span className="input-icon muted" aria-hidden="true">
+                {/* <span className="input-icon muted" aria-hidden="true">
                   🎤
-                </span>
+                </span> */}
                 <button
                   id="send-btn"
                   className={`send-btn ${isLoading ? "loading" : ""}`}

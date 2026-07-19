@@ -41,3 +41,47 @@ class HealthResponse(BaseModel):
     llm_model: str
     vectorstore_ready: bool
     total_documents: int
+
+
+# --- Authentication Schemas ---
+class UserRegisterRequest(BaseModel):
+    username: str = Field(..., min_length=3, max_length=50)
+    password: str = Field(..., min_length=4)
+
+
+class UserLoginRequest(BaseModel):
+    username: str
+    password: str
+
+
+class UserLoginResponse(BaseModel):
+    token: str
+    username: str
+    role: str
+    user_id: int
+
+
+# --- Chat Session Schemas ---
+class CreateSessionRequest(BaseModel):
+    title: Optional[str] = "Percakapan Baru"
+
+
+class ChatSessionResponse(BaseModel):
+    id: str
+    title: str
+    created_at: str
+
+
+# --- Admin Schemas ---
+class AdminStatsResponse(BaseModel):
+    total_users: int
+    total_dataset_items: int
+
+
+class DatasetItem(BaseModel):
+    id: Optional[int] = None
+    kategori: str = Field(..., min_length=1)
+    pertanyaan: str = Field(..., min_length=1)
+    jawaban: str = Field(..., min_length=1)
+    tags: List[str] = Field(default=[])
+

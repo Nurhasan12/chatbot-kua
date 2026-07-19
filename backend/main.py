@@ -14,6 +14,7 @@ from contextlib import asynccontextmanager
 from backend.api.routes import router
 from backend.core.config import get_settings
 from backend.core.vectorstore import get_or_create_vectorstore
+from backend.core.database import init_db
 
 # ─── Logging Setup ────────────────────────────────────────────────────────────
 logging.basicConfig(
@@ -26,13 +27,17 @@ logger = logging.getLogger(__name__)
 # ─── Startup/Shutdown ─────────────────────────────────────────────────────────
 @asynccontextmanager
 async def lifespan(app: FastAPI):
-    """Pre-load vector store on startup to avoid cold start on first request."""
+    """Pre-load database and vector store on startup."""
     logger.info("🚀 KUA Chatbot backend starting up...")
     try:
+        # Initialize SQLite database
+        init_db()
+        logger.info("✅ Database ready.")
+        
         get_or_create_vectorstore()
         logger.info("✅ Vector store ready.")
     except Exception as e:
-        logger.error(f"❌ Failed to initialize vector store: {e}")
+        logger.error(f"❌ Failed to initialize on startup: {e}")
     yield
     logger.info("👋 KUA Chatbot backend shutting down.")
 

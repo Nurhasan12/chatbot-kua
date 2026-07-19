@@ -178,10 +178,14 @@ class RAGChain:
 
 # Singleton instance
 _rag_chain_instance: Optional[RAGChain] = None
-
-
 def get_rag_chain() -> RAGChain:
     global _rag_chain_instance
     if _rag_chain_instance is None:
         _rag_chain_instance = RAGChain()
     return _rag_chain_instance
+
+
+def reload_rag_chain():
+    global _rag_chain_instance
+    logger.info("🔄 Reloading RAG chain singleton instance...")
+    _rag_chain_instance = RAGChain()

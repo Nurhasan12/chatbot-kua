@@ -1,12 +1,11 @@
 import logging
 import os
-from typing import Optional
+from typing import Optional, List
 
 import chromadb
 from langchain_chroma import Chroma
 from langchain_huggingface import HuggingFaceEmbeddings
 from langchain_core.documents import Document
-from typing import List
 
 from backend.core.config import get_settings
 from backend.utils.data_loader import load_kua_dataset
@@ -15,18 +14,26 @@ logger = logging.getLogger(__name__)
 
 COLLECTION_NAME = "kua_knowledge_base"
 
+# Global Cache Variables to avoid re-loading model/db on every request
+_EMBEDDING_MODEL_CACHE = None
+_VECTORSTORE_CACHE = None
+
 
 def get_embedding_model() -> HuggingFaceEmbeddings:
     """Initialize multilingual embedding model (runs locally, no API key needed)."""
+    global _EMBEDDING_MODEL_CACHE
+    if _EMBEDDING_MODEL_CACHE is not None:
+        return _EMBEDDING_MODEL_CACHE
+
     settings = get_settings()
     logger.info(f"Loading embedding model: {settings.embedding_model}")
 
-    embeddings = HuggingFaceEmbeddings(
+    _EMBEDDING_MODEL_CACHE = HuggingFaceEmbeddings(
         model_name=settings.embedding_model,
         model_kwargs={"device": "cpu"},
         encode_kwargs={"normalize_embeddings": True},
     )
-    return embeddings
+    return _EMBEDDING_MODEL_CACHE
 
 
 def build_vectorstore(
@@ -75,6 +82,10 @@ def load_vectorstore(
 
 def get_or_create_vectorstore() -> Chroma:
     """Get existing vector store or build it from the dataset."""
+    global _VECTORSTORE_CACHE
+    if _VECTORSTORE_CACHE is not None:
+        return _VECTORSTORE_CACHE
+
     settings = get_settings()
     embeddings = get_embedding_model()
 
@@ -86,4 +97,34 @@ def get_or_create_vectorstore() -> Chroma:
         documents = load_kua_dataset(settings.dataset_path)
         vectorstore = build_vectorstore(documents, settings.chroma_persist_dir, embeddings)
 
-    return vectorstore
+    _VECTORSTORE_CACHE = vectorstore
+    return _VECTORSTORE_CACHE
+
+
+def rebuild_vectorstore() -> Chroma:
+    """Clear all documents in the vector store collection and rebuild from the JSON file."""
+    global _VECTORSTORE_CACHE
+    # Reset vectorstore cache so it loads the fresh data from dataset
+    _VECTORSTORE_CACHE = None
+
+    settings = get_settings()
+    embeddings = get_embedding_model()
+    logger.info("🔄 Rebuilding vector store. Clearing Chroma collection...")
+    
+    try:
+        # Open collection to delete documents
+        vs = Chroma(
+            collection_name=COLLECTION_NAME,
+            embedding_function=embeddings,
+            persist_directory=settings.chroma_persist_dir,
+        )
+        existing_ids = vs._collection.get()["ids"]
+        if existing_ids:
+            logger.info(f"🧹 Clearing {len(existing_ids)} existing documents from collection...")
+            vs.delete(ids=existing_ids)
+            logger.info("✅ Chroma collection cleared.")
+    except Exception as e:
+        logger.warning(f"⚠️ Could not clear collection (might not exist yet): {e}")
+
+    # Re-build from the dataset file
+    return get_or_create_vectorstore()

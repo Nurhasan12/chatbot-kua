@@ -1,4 +1,5 @@
 from pydantic_settings import BaseSettings
+from pydantic import field_validator
 from functools import lru_cache
 import os
 
@@ -12,7 +13,7 @@ ENV_FILE = os.path.join(BACKEND_DIR, ".env")
 class Settings(BaseSettings):
     # LLM Provider
     groq_api_key: str = ""
-    llm_model: str = "llama-3.1-8b-instant"   # Updated: llama3-8b-8192 sudah deprecated
+    llm_model: str = "openai/gpt-oss-120b"
     llm_provider: str = "groq"
 
     # Embedding
@@ -32,6 +33,13 @@ class Settings(BaseSettings):
     host: str = "0.0.0.0"
     port: int = 8000
 
+    @field_validator("chroma_persist_dir", "dataset_path", mode="after")
+    @classmethod
+    def resolve_paths(cls, v: str) -> str:
+        if not os.path.isabs(v):
+            return os.path.abspath(os.path.join(ROOT_DIR, v))
+        return v
+
     class Config:
         env_file = ENV_FILE          # Absolute path ke backend/.env
         env_file_encoding = "utf-8"
@@ -41,3 +49,4 @@ class Settings(BaseSettings):
 @lru_cache()
 def get_settings() -> Settings:
     return Settings()
+

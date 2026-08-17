@@ -92,13 +92,13 @@ export default function Login({ onLoginSuccess, onNavigateToRegister }) {
           </button>
         </p>
 
-        <div className="auth-note">
+        {/* <div className="auth-note">
           💡 <strong>Akun Admin Uji Coba:</strong>
           <br />
           Username: <code>admin</code>
           <br />
           Password: <code>admin123</code>
-        </div>
+        </div> */}
       </div>
     </div>
   );

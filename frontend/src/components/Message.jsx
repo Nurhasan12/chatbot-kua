@@ -34,7 +34,7 @@ export default function Message({ msg, isTyping = false, onTypingDone }) {
         )}
         
         {/* Render references/sources when bot typing completes */}
-        {!isUser && msg.sources && msg.sources.length > 0 && done && (
+        {/* {!isUser && msg.sources && msg.sources.length > 0 && done && (
           <details className="sources-detail">
             <summary>📚 {msg.sources.length} referensi jawaban</summary>
             <ul className="sources-list">
@@ -46,7 +46,7 @@ export default function Message({ msg, isTyping = false, onTypingDone }) {
               ))}
             </ul>
           </details>
-        )}
+        )} */}
       </div>
       {isUser && (
         <div className="avatar user-avatar" aria-hidden="true">

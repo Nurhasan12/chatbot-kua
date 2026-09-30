@@ -34,6 +34,7 @@ from backend.core.database import (
     create_chat_session,
     get_chat_sessions,
     get_chat_session,
+    update_chat_session_title,
     delete_chat_session,
     add_chat_message,
     get_chat_messages,
@@ -210,6 +211,14 @@ async def post_message_endpoint(
 
         # 4. Save user message to database
         add_chat_message(session_id, "user", request.message)
+
+        # Automatically update session title based on the first question
+        if session.get("title") == "Percakapan Baru" or len(history_records) <= 1:
+            clean_title = request.message.strip().replace("\n", " ")
+            if len(clean_title) > 32:
+                clean_title = clean_title[:32].rstrip() + "..."
+            if clean_title:
+                update_chat_session_title(session_id, user["id"], clean_title)
         
         # 5. Save assistant reply & sources to database
         add_chat_message(session_id, "assistant", result["answer"], result.get("sources", []))

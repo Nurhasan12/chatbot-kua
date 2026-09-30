@@ -2,6 +2,7 @@ import { useState, useEffect } from "react";
 import "./App.css";
 import { API_BASE } from "./config";
 import Notification from "./components/Notification";
+import AuthModal from "./components/AuthModal";
 import Login from "./pages/Login";
 import Register from "./pages/Register";
 import AdminPanel from "./pages/AdminPanel";
@@ -13,15 +14,23 @@ function App() {
   const [userRole, setUserRole] = useState(() => localStorage.getItem("userRole") || "");
   const [username, setUsername] = useState(() => localStorage.getItem("username") || "");
   const [notification, setNotification] = useState({ show: false, message: "", type: "success" });
-  
-  // Navigation / Views: 'login' | 'register' | 'chat' | 'admin'
+
+  // Modal Auth State (ChatGPT style popup)
+  const [authModal, setAuthModal] = useState({
+    isOpen: false,
+    mode: "login", // 'login' | 'register'
+  });
+  const [pendingMessage, setPendingMessage] = useState("");
+
+  // Views: 'chat' | 'admin' | 'login' | 'register'
+  // Default to 'chat' so non-logged-in users land directly on the ChatGPT-like chat interface
   const [view, setView] = useState(() => {
     const initialToken = localStorage.getItem("authToken") || "";
     const initialRole = localStorage.getItem("userRole") || "";
-    if (initialToken) {
-      return initialRole === "admin" ? "admin" : "chat";
+    if (initialToken && initialRole === "admin") {
+      return "admin";
     }
-    return "login";
+    return "chat";
   });
 
   const showAlert = (message, type = "success") => {
@@ -43,31 +52,41 @@ function App() {
 
   const logout = async () => {
     try {
-      await fetch(`${API_BASE}/auth/logout`, {
-        method: "POST",
-        headers: {
-          "Authorization": `Bearer ${token}`
-        }
-      });
+      if (token) {
+        await fetch(`${API_BASE}/auth/logout`, {
+          method: "POST",
+          headers: {
+            Authorization: `Bearer ${token}`,
+          },
+        });
+      }
     } catch (e) {
       console.error("Logout failed", e);
     }
     setToken("");
     setUserRole("");
     setUsername("");
-    setView("login");
+    setView("chat");
+    showAlert("Berhasil keluar dari akun.", "info");
   };
 
   const handleLoginSuccess = (userToken, role, name) => {
     setToken(userToken);
     setUserRole(role);
     setUsername(name);
-    setView(role === "admin" ? "admin" : "chat");
+    setAuthModal({ isOpen: false, mode: "login" });
+    if (role === "admin" && view === "admin") {
+      setView("admin");
+    } else {
+      setView("chat");
+    }
   };
 
-  const handleRegisterSuccess = () => {
-    setView("login");
-    showAlert("Pendaftaran sukses! Silakan login dengan akun Anda.", "success");
+  const openAuthModal = (mode = "login", promptToSave = "") => {
+    if (promptToSave) {
+      setPendingMessage(promptToSave);
+    }
+    setAuthModal({ isOpen: true, mode });
   };
 
   return (
@@ -76,6 +95,24 @@ function App() {
         notification={notification}
         onClose={() => setNotification({ show: false, message: "", type: "success" })}
       />
+
+      <AuthModal
+        isOpen={authModal.isOpen}
+        initialMode={authModal.mode}
+        onClose={() => setAuthModal((prev) => ({ ...prev, isOpen: false }))}
+        onLoginSuccess={handleLoginSuccess}
+        showAlert={showAlert}
+      />
+
+      {view === "admin" && (
+        <AdminPanel
+          token={token}
+          username={username}
+          onLogout={logout}
+          showAlert={showAlert}
+          onNavigateChat={() => setView("chat")}
+        />
+      )}
 
       {view === "login" && (
         <Login
@@ -87,17 +124,11 @@ function App() {
 
       {view === "register" && (
         <Register
-          onRegisterSuccess={handleRegisterSuccess}
+          onRegisterSuccess={() => {
+            setView("login");
+            showAlert("Pendaftaran sukses! Silakan login dengan akun Anda.", "success");
+          }}
           onNavigateToLogin={() => setView("login")}
-          showAlert={showAlert}
-        />
-      )}
-
-      {view === "admin" && (
-        <AdminPanel
-          token={token}
-          username={username}
-          onLogout={logout}
           showAlert={showAlert}
         />
       )}
@@ -106,7 +137,12 @@ function App() {
         <Chatbot
           token={token}
           username={username}
+          userRole={userRole}
           onLogout={logout}
+          onOpenAuth={openAuthModal}
+          pendingMessage={pendingMessage}
+          clearPendingMessage={() => setPendingMessage("")}
+          onNavigateAdmin={() => setView("admin")}
         />
       )}
     </>

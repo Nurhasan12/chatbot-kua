@@ -4,7 +4,43 @@ import { API_BASE, SUGGESTIONS } from "../config";
 import Message from "../components/Message";
 import TypingDots from "../components/TypingDots";
 
-export default function Chatbot({ token, username, onLogout }) {
+const SUGGESTION_CARDS = [
+  {
+    icon: "📋",
+    title: "Syarat Nikah",
+    desc: "Dokumen & berkas yang harus disiapkan",
+    prompt: "Apa syarat utama daftar nikah di KUA?",
+  },
+  {
+    icon: "💰",
+    title: "Biaya Nikah",
+    desc: "Tarif resmi nikah di KUA vs di luar kantor",
+    prompt: "Berapa biaya nikah di kantor KUA dan di luar KUA?",
+  },
+  {
+    icon: "💻",
+    title: "Daftar Online",
+    desc: "Panduan pendaftaran lewat Simkah Kemenag",
+    prompt: "Bagaimana cara daftar nikah online lewat Simkah?",
+  },
+  {
+    icon: "🤝",
+    title: "Wali Hakim",
+    desc: "Kriteria & prosedur wali hakim di KUA",
+    prompt: "Kapan seseorang boleh menggunakan wali hakim?",
+  },
+];
+
+export default function Chatbot({
+  token,
+  username,
+  userRole,
+  onLogout,
+  onOpenAuth,
+  pendingMessage,
+  clearPendingMessage,
+  onNavigateAdmin,
+}) {
   // --- User Chat Flow States ---
   const [sessions, setSessions] = useState([]);
   const [activeSessionId, setActiveSessionId] = useState("");
@@ -29,17 +65,20 @@ export default function Chatbot({ token, username, onLogout }) {
   };
 
   // ─── Chat Session API Handlers ──────────────────────────────────────────────
-  const fetchChatSessions = async () => {
+  const fetchChatSessions = async (autoSendPrompt = null) => {
     try {
       const res = await fetch(`${API_BASE}/chat/sessions`, {
-        headers: { "Authorization": `Bearer ${token}` }
+        headers: { Authorization: `Bearer ${token}` },
       });
       if (handleApiError(res)) return;
-      
+
       const data = await res.json();
       setSessions(data);
-      
-      if (data.length > 0) {
+
+      if (autoSendPrompt) {
+        // If there's a pending prompt right after login, create a new session and send it
+        createNewSessionAndSend(autoSendPrompt);
+      } else if (data.length > 0) {
         // Load latest session
         const latestSessionId = data[0].id;
         setActiveSessionId(latestSessionId);
@@ -59,10 +98,10 @@ export default function Chatbot({ token, username, onLogout }) {
     setError(null);
     try {
       const res = await fetch(`${API_BASE}/chat/sessions/${sessionId}/messages`, {
-        headers: { "Authorization": `Bearer ${token}` }
+        headers: { Authorization: `Bearer ${token}` },
       });
       if (handleApiError(res)) return;
-      
+
       const data = await res.json();
       setMessages(data);
     } catch (err) {
@@ -74,29 +113,34 @@ export default function Chatbot({ token, username, onLogout }) {
   };
 
   const createNewSession = async () => {
+    if (!token) {
+      onOpenAuth("login");
+      return;
+    }
+
     setIsLoading(true);
     try {
       const res = await fetch(`${API_BASE}/chat/sessions`, {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
-          "Authorization": `Bearer ${token}`
+          Authorization: `Bearer ${token}`,
         },
-        body: JSON.stringify({ title: "Percakapan Baru" })
+        body: JSON.stringify({ title: "Percakapan Baru" }),
       });
       if (handleApiError(res)) return;
-      
+
       const newSession = await res.json();
       setSessions((prev) => [newSession, ...prev]);
       setActiveSessionId(newSession.id);
-      
-      // Seed initial welcoming message locally to avoid extra loading time
+
+      // Seed initial welcoming message locally
       setMessages([
         {
           role: "assistant",
-          content: `Halo ${username}, saya Saka. Ada yang bisa saya bantu hari ini?`,
-          sources: []
-        }
+          content: `Halo ${username || ""}, saya Saka. Ada yang bisa saya bantu hari ini?`,
+          sources: [],
+        },
       ]);
     } catch (err) {
       console.error(err);
@@ -106,29 +150,55 @@ export default function Chatbot({ token, username, onLogout }) {
     }
   };
 
+  const createNewSessionAndSend = async (initialPrompt) => {
+    setIsLoading(true);
+    try {
+      const cleanTitle = initialPrompt.trim().replace(/\n/g, " ");
+      const sessionTitle = cleanTitle.length > 30 ? cleanTitle.substring(0, 30).trim() + "..." : cleanTitle;
+
+      const res = await fetch(`${API_BASE}/chat/sessions`, {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+          Authorization: `Bearer ${token}`,
+        },
+        body: JSON.stringify({ title: sessionTitle }),
+      });
+      if (handleApiError(res)) return;
+
+      const newSession = await res.json();
+      setSessions((prev) => [newSession, ...prev]);
+      setActiveSessionId(newSession.id);
+
+      // Send the initial prompt in this new session
+      sendMessageToSession(newSession.id, initialPrompt);
+    } catch (err) {
+      console.error(err);
+      setError("Gagal memulai percakapan.");
+      setIsLoading(false);
+    }
+  };
+
   const handleDeleteSession = async (sessionId, e) => {
-    e.stopPropagation(); // Avoid selecting deleted session
+    e.stopPropagation();
     if (!window.confirm("Hapus percakapan ini?")) return;
-    
+
     try {
       const res = await fetch(`${API_BASE}/chat/sessions/${sessionId}`, {
         method: "DELETE",
-        headers: { "Authorization": `Bearer ${token}` }
+        headers: { Authorization: `Bearer ${token}` },
       });
       if (handleApiError(res)) return;
-      
-      // Update local state
+
       const updatedSessions = sessions.filter((s) => s.id !== sessionId);
       setSessions(updatedSessions);
-      
-      // If we deleted the active session, switch to another
+
       if (activeSessionId === sessionId) {
         if (updatedSessions.length > 0) {
           const nextSessionId = updatedSessions[0].id;
           setActiveSessionId(nextSessionId);
           fetchSessionMessages(nextSessionId);
         } else {
-          // If no sessions left, create one
           createNewSession();
         }
       }
@@ -146,9 +216,27 @@ export default function Chatbot({ token, username, onLogout }) {
   };
 
   // ─── Chat Message Sending ──────────────────────────────────────────────────
-  const sendMessage = async (text) => {
+  const handleUserAction = (text) => {
     const userText = (text || input).trim();
-    if (!userText || isLoading || !activeSessionId) return;
+    if (!userText) return;
+
+    if (!token) {
+      // Unauthenticated user -> trigger auth modal & save pending message
+      onOpenAuth("login", userText);
+      return;
+    }
+
+    if (!activeSessionId) {
+      createNewSessionAndSend(userText);
+      setInput("");
+      return;
+    }
+
+    sendMessageToSession(activeSessionId, userText);
+  };
+
+  const sendMessageToSession = async (sessionId, userText) => {
+    if (!userText || isLoading) return;
 
     setInput("");
     setError(null);
@@ -158,11 +246,11 @@ export default function Chatbot({ token, username, onLogout }) {
     setIsLoading(true);
 
     try {
-      const res = await fetch(`${API_BASE}/chat/sessions/${activeSessionId}/messages`, {
+      const res = await fetch(`${API_BASE}/chat/sessions/${sessionId}/messages`, {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
-          "Authorization": `Bearer ${token}`
+          Authorization: `Bearer ${token}`,
         },
         body: JSON.stringify({ message: userText }),
       });
@@ -184,17 +272,20 @@ export default function Chatbot({ token, username, onLogout }) {
 
       setMessages((prev) => {
         const next = [...prev, botMsg];
-        setTypingIdx(next.length - 1); // Trigger typewriter
+        setTypingIdx(next.length - 1);
         return next;
       });
-      
-      // Dynamically rename session if the title is still "Percakapan Baru"
-      const activeSession = sessions.find(s => s.id === activeSessionId);
-      if (activeSession && activeSession.title === "Percakapan Baru") {
-        setSessions(prev => 
-          prev.map(s => s.id === activeSessionId ? { ...s, title: userText.substring(0, 24) + (userText.length > 24 ? "..." : "") } : s)
-        );
-      }
+
+      // Dynamically rename session if title is default
+      const cleanTitle = userText.trim().replace(/\n/g, " ");
+      const sessionTitle = cleanTitle.length > 30 ? cleanTitle.substring(0, 30).trim() + "..." : cleanTitle;
+      setSessions((prev) =>
+        prev.map((s) =>
+          s.id === sessionId && (s.title === "Percakapan Baru" || !s.title)
+            ? { ...s, title: sessionTitle }
+            : s
+        )
+      );
     } catch (err) {
       setError(err.message || "Gagal terhubung ke server.");
       setMessages((prev) => prev.filter((m) => m !== userMsg));
@@ -207,15 +298,12 @@ export default function Chatbot({ token, username, onLogout }) {
   const handleKeyDown = (e) => {
     if (e.key === "Enter" && !e.shiftKey) {
       e.preventDefault();
-      sendMessage();
+      handleUserAction();
     }
   };
 
-  // --- Effects (Placed at the bottom for lexical ordering) ---
-
-  // Check health and load statistics or chat sessions on mount
+  // ─── Effects ───────────────────────────────────────────────────────────────
   useEffect(() => {
-    // Check backend health
     fetch(`${API_BASE}/health`)
       .then((res) => res.json())
       .then((data) => {
@@ -225,25 +313,33 @@ export default function Chatbot({ token, username, onLogout }) {
       .catch(() => setBackendStatus("error"));
   }, []);
 
-  // Fetch view-specific data when logged in
   useEffect(() => {
     if (token) {
-      fetchChatSessions();
+      if (pendingMessage) {
+        const messageToSend = pendingMessage;
+        clearPendingMessage();
+        fetchChatSessions(messageToSend);
+      } else {
+        fetchChatSessions();
+      }
+    } else {
+      setSessions([]);
+      setActiveSessionId("");
+      setMessages([]);
     }
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [token]);
 
-  // Auto scroll in chat
   useEffect(() => {
     messagesEndRef.current?.scrollIntoView({ behavior: "smooth" });
   }, [messages, isLoading]);
 
   return (
     <div className="app-shell-modern">
-      {/* Mobile Drawer Overlay background */}
+      {/* Mobile Drawer Overlay */}
       {isSidebarOpen && (
-        <div 
-          className="sidebar-overlay-bg" 
+        <div
+          className="sidebar-overlay-bg"
           onClick={() => setIsSidebarOpen(false)}
         />
       )}
@@ -256,9 +352,9 @@ export default function Chatbot({ token, username, onLogout }) {
               <span className="brand-mark-icon-modern">☘</span>
               <span className="brand-mark-text-modern">SiNikah</span>
             </div>
-            <button 
-              className="sidebar-close-btn-modern" 
-              onClick={() => setIsSidebarOpen(false)} 
+            <button
+              className="sidebar-close-btn-modern"
+              onClick={() => setIsSidebarOpen(false)}
               title="Tutup Menu"
             >
               ✕
@@ -266,60 +362,139 @@ export default function Chatbot({ token, username, onLogout }) {
           </div>
 
           <div className="new-chat-button-container-modern">
-            <button 
-              className="new-chat-btn-modern" 
-              onClick={() => { createNewSession(); setIsSidebarOpen(false); }} 
+            <button
+              className="new-chat-btn-modern"
+              onClick={() => {
+                if (!token) {
+                  onOpenAuth("login");
+                } else {
+                  createNewSession();
+                }
+                setIsSidebarOpen(false);
+              }}
               disabled={isLoading}
             >
               ➕ Percakapan Baru
             </button>
           </div>
 
-          {/* Persistent Sessions History */}
+          {/* Persistent Sessions History / Guest Banner */}
           <section className="session-rail-modern">
-            <p className="session-rail-title-modern">Daftar Obrolan Anda</p>
-            <div className="session-list-modern">
-              {sessions.length > 0 ? (
-                sessions.map((s) => (
-                  <button
-                    key={s.id}
-                    className={`session-item-modern ${activeSessionId === s.id ? "active" : ""}`}
-                    onClick={() => { selectSession(s.id); setIsSidebarOpen(false); }}
-                    disabled={isLoading}
-                  >
-                    <div className="session-info-modern">
-                      <span className="session-title-modern">{s.title}</span>
-                      <span className="session-date-modern">
-                        {new Date(s.created_at).toLocaleDateString("id-ID", { hour: "2-digit", minute: "2-digit" })}
-                      </span>
-                    </div>
-                    <button
-                      className="session-delete-btn-modern"
-                      onClick={(e) => handleDeleteSession(s.id, e)}
-                      title="Hapus obrolan"
+            {token ? (
+              <>
+                <p className="session-rail-title-modern">Daftar Obrolan Anda</p>
+                <div className="session-list-modern">
+                  {sessions.length > 0 ? (
+                    sessions.map((s) => (
+                      <button
+                        key={s.id}
+                        className={`session-item-modern ${
+                          activeSessionId === s.id ? "active" : ""
+                        }`}
+                        onClick={() => {
+                          selectSession(s.id);
+                          setIsSidebarOpen(false);
+                        }}
+                        disabled={isLoading}
+                      >
+                        <div className="session-info-modern">
+                          <span className="session-title-modern">{s.title}</span>
+                          <span className="session-date-modern">
+                            {new Date(s.created_at).toLocaleDateString("id-ID", {
+                              hour: "2-digit",
+                              minute: "2-digit",
+                            })}
+                          </span>
+                        </div>
+                        <button
+                          className="session-delete-btn-modern"
+                          onClick={(e) => handleDeleteSession(s.id, e)}
+                          title="Hapus obrolan"
+                        >
+                          🗑️
+                        </button>
+                      </button>
+                    ))
+                  ) : (
+                    <p
+                      className="side-note-quote-modern"
+                      style={{ fontSize: "0.8rem", textAlign: "center" }}
                     >
-                      🗑️
-                    </button>
-                  </button>
-                ))
-              ) : (
-                <p className="side-note-quote-modern" style={{ fontSize: "0.8rem", textAlign: "center" }}>
-                  Belum ada percakapan.
+                      Belum ada percakapan.
+                    </p>
+                  )}
+                </div>
+              </>
+            ) : (
+              <div className="sidebar-guest-box">
+                <div className="sidebar-guest-icon">💬</div>
+                <h4 className="sidebar-guest-title">Simpan Riwayat Obrolan</h4>
+                <p className="sidebar-guest-desc">
+                  Masuk atau buat akun untuk menyimpan percakapan konsultasi Anda dengan SaKa.
                 </p>
-              )}
-            </div>
+                <button
+                  className="sidebar-guest-btn"
+                  onClick={() => {
+                    onOpenAuth("login");
+                    setIsSidebarOpen(false);
+                  }}
+                >
+                  Masuk / Daftar
+                </button>
+              </div>
+            )}
           </section>
 
+          {/* Sidebar Footer */}
           <div className="sidebar-footer-modern">
-            <div className="user-profile-modern">
-              <div className="avatar-user-sidebar">👤</div>
-              <div className="user-profile-info-modern">
-                <span className="user-profile-name-modern"><strong>{username}</strong></span>
+            {token ? (
+              <>
+                <div className="user-profile-modern">
+                  <div className="avatar-user-sidebar">👤</div>
+                  <div className="user-profile-info-modern">
+                    <span className="user-profile-name-modern">
+                      <strong>{username}</strong>
+                    </span>
+                    {userRole === "admin" && (
+                      <button
+                        className="admin-link-badge-btn"
+                        onClick={onNavigateAdmin}
+                      >
+                        ⚙️ Panel Admin
+                      </button>
+                    )}
+                  </div>
+                </div>
+                <button
+                  className="logout-btn-modern"
+                  onClick={onLogout}
+                  title="Log Out / Keluar"
+                >
+                  🚪 Keluar
+                </button>
+              </>
+            ) : (
+              <div className="sidebar-auth-actions">
+                <button
+                  className="sidebar-auth-login-btn"
+                  onClick={() => {
+                    onOpenAuth("login");
+                    setIsSidebarOpen(false);
+                  }}
+                >
+                  🔑 Masuk
+                </button>
+                <button
+                  className="sidebar-auth-reg-btn"
+                  onClick={() => {
+                    onOpenAuth("register");
+                    setIsSidebarOpen(false);
+                  }}
+                >
+                  ✨ Daftar
+                </button>
               </div>
-            </div>
-            <button className="logout-btn-modern" onClick={onLogout} title="Log Out / Keluar">
-              🚪 Keluar
-            </button>
+            )}
           </div>
         </aside>
 
@@ -327,9 +502,9 @@ export default function Chatbot({ token, username, onLogout }) {
         <section className="chat-card-modern">
           <header className="chat-header-modern">
             <div className="header-left-modern">
-              <button 
-                className="hamburger-btn-modern" 
-                onClick={() => setIsSidebarOpen(true)} 
+              <button
+                className="hamburger-btn-modern"
+                onClick={() => setIsSidebarOpen(true)}
                 title="Buka Menu"
               >
                 ☰
@@ -352,47 +527,106 @@ export default function Chatbot({ token, username, onLogout }) {
                   {backendStatus === "ok"
                     ? "Online"
                     : backendStatus === "checking"
-                      ? "Checking"
-                      : "Offline"}
+                    ? "Checking"
+                    : "Offline"}
                 </span>
               </div>
+
+              {!token ? (
+                <div className="header-auth-buttons">
+                  {/* <button
+                    className="header-login-btn"
+                    onClick={() => onOpenAuth("login")}
+                  >
+                    Masuk
+                  </button>
+                  <button
+                    className="header-register-btn"
+                    onClick={() => onOpenAuth("register")}
+                  >
+                    Daftar
+                  </button> */}
+                </div>
+              ) : (
+                userRole === "admin" && (
+                  <button
+                    className="header-admin-quick-btn"
+                    onClick={onNavigateAdmin}
+                    title="Buka Admin Panel"
+                  >
+                    ⚙️ Admin
+                  </button>
+                )
+              )}
             </div>
           </header>
 
           <div className="chat-main-modern">
-            <div className="messages-container-scroll-modern">
-              <div className="messages-wrapper-centered-modern">
-                {messages.map((msg, idx) => (
-                  <Message
-                    key={idx}
-                    msg={msg}
-                    isTyping={idx === typingIdx}
-                    onTypingDone={() => setTypingIdx(null)}
-                  />
-                ))}
-                {isLoading && messages.length > 0 && messages[messages.length - 1].role === "user" && (
-                  <div className="message-row bot">
-                    <div className="avatar bot-avatar">🕌</div>
-                    <div className="bubble bubble-bot">
-                      <TypingDots />
-                    </div>
-                  </div>
-                )}
-                {error && <div className="error-banner">⚠ {error}</div>}
-                <div ref={messagesEndRef} />
+            {/* If no messages (or Guest mode), show ChatGPT-style Centered Hero */}
+            {(!token || messages.length === 0) ? (
+              <div className="chat-hero-landing">
+                <div className="hero-badge-icon">🕌</div>
+                <h1 className="hero-title">
+                  Ada yang bisa saya bantu tentang info pernikahan di KUA?
+                </h1>
+                <p className="hero-subtitle">
+                  Konsultasikan syarat berkas, tarif resmi, prosedur Simkah online,
+                  wali nikah, hingga layanan KUA lainnya bersama SaKa.
+                </p>
+
+                <div className="hero-cards-grid">
+                  {SUGGESTION_CARDS.map((card, i) => (
+                    <button
+                      key={i}
+                      className="hero-suggestion-card"
+                      onClick={() => handleUserAction(card.prompt)}
+                    >
+                      <div className="hero-card-icon">{card.icon}</div>
+                      <div className="hero-card-text">
+                        <strong>{card.title}</strong>
+                        <span>{card.desc}</span>
+                      </div>
+                    </button>
+                  ))}
+                </div>
               </div>
-            </div>
+            ) : (
+              <div className="messages-container-scroll-modern">
+                <div className="messages-wrapper-centered-modern">
+                  {messages.map((msg, idx) => (
+                    <Message
+                      key={idx}
+                      msg={msg}
+                      isTyping={idx === typingIdx}
+                      onTypingDone={() => setTypingIdx(null)}
+                    />
+                  ))}
+                  {isLoading &&
+                    messages.length > 0 &&
+                    messages[messages.length - 1].role === "user" && (
+                      <div className="message-row bot">
+                        <div className="avatar bot-avatar">🕌</div>
+                        <div className="bubble bubble-bot">
+                          <TypingDots />
+                        </div>
+                      </div>
+                    )}
+                  {error && <div className="error-banner">⚠ {error}</div>}
+                  <div ref={messagesEndRef} />
+                </div>
+              </div>
+            )}
 
             <div className="chat-footer-wrapper-modern">
-              {/* suggestions list - horizontal scroll chips */}
-              {messages.length <= 1 && (
+              {/* Quick prompt chips for active chats */}
+              {token && messages.length === 1 && (
                 <div className="suggestions-chips-container-modern">
                   <div className="suggestions-scroll-modern">
                     {SUGGESTIONS.map((s, i) => (
                       <button
                         key={i}
                         className="suggestion-chip-modern"
-                        onClick={() => sendMessage(s)}
+                        onClick={() => handleUserAction(s)}
                         disabled={isLoading}
                       >
                         <span>{s}</span>
@@ -411,7 +645,11 @@ export default function Chatbot({ token, username, onLogout }) {
                     value={input}
                     onChange={(e) => setInput(e.target.value)}
                     onKeyDown={handleKeyDown}
-                    placeholder="Tanyakan sesuatu pada SaKa..."
+                    placeholder={
+                      token
+                        ? "Tanyakan sesuatu pada SaKa..."
+                        : "Ketik pertanyaan Anda di sini (login/daftar untuk mulai)..."
+                    }
                     rows={1}
                     disabled={isLoading}
                     aria-label="Kotak pesan"
@@ -419,7 +657,7 @@ export default function Chatbot({ token, username, onLogout }) {
                   <button
                     id="send-btn"
                     className={`send-btn-modern ${isLoading ? "loading" : ""}`}
-                    onClick={() => sendMessage()}
+                    onClick={() => handleUserAction()}
                     disabled={isLoading || !input.trim()}
                     aria-label="Kirim pesan"
                   >
@@ -434,3 +672,4 @@ export default function Chatbot({ token, username, onLogout }) {
     </div>
   );
 }
+

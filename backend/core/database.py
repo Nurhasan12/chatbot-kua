@@ -221,6 +221,17 @@ def get_chat_session(session_id: str) -> Optional[Dict[str, Any]]:
         row = cursor.fetchone()
         return dict(row) if row else None
 
+def update_chat_session_title(session_id: str, user_id: int, title: str) -> bool:
+    """Update title of a chat session."""
+    with get_db_connection() as conn:
+        cursor = conn.cursor()
+        cursor.execute(
+            "UPDATE chat_sessions SET title = ? WHERE id = ? AND user_id = ?",
+            (title, session_id, user_id)
+        )
+        conn.commit()
+        return cursor.rowcount > 0
+
 def delete_chat_session(session_id: str, user_id: int) -> bool:
     """Delete a chat session if it belongs to the user."""
     with get_db_connection() as conn:

@@ -2,7 +2,7 @@
 import { useState, useEffect, useRef } from "react";
 import { API_BASE } from "../config";
 
-export default function AdminPanel({ token, username, onLogout, showAlert }) {
+export default function AdminPanel({ token, username, onLogout, showAlert, onNavigateChat }) {
   // --- Admin Dashboard States ---
   const [adminStats, setAdminStats] = useState({ total_users: 0, total_dataset_items: 0 });
   const [dataset, setDataset] = useState([]);
@@ -228,6 +228,25 @@ export default function AdminPanel({ token, username, onLogout, showAlert }) {
           </span>
         </div>
         <div className="admin-user-menu">
+          {onNavigateChat && (
+            <button
+              className="admin-switch-chat-btn"
+              onClick={onNavigateChat}
+              style={{
+                marginRight: "12px",
+                padding: "8px 14px",
+                borderRadius: "8px",
+                border: "1px solid #22c55e",
+                background: "#f0fdf4",
+                color: "#16a34a",
+                fontWeight: "600",
+                fontSize: "0.85rem",
+                cursor: "pointer",
+              }}
+            >
+              💬 Buka Chat
+            </button>
+          )}
           <span className="admin-username">Administrator: <strong>{username}</strong></span>
           <button className="admin-logout-btn" onClick={onLogout}>
             Keluar

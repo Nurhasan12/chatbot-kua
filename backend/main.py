@@ -27,20 +27,23 @@ logger = logging.getLogger(__name__)
 # ─── Startup/Shutdown ─────────────────────────────────────────────────────────
 @asynccontextmanager
 async def lifespan(app: FastAPI):
-    """Pre-load database and vector store on startup."""
+    """Pre-load database on startup (vector store is lazy-loaded on first chat request)."""
     logger.info("🚀 KUA Chatbot backend starting up...")
     try:
         # Initialize SQLite database
         init_db()
         logger.info("✅ Database ready.")
-        
-        get_or_create_vectorstore()
-        logger.info("✅ Vector store ready.")
     except Exception as e:
-        logger.error(f"❌ Failed to initialize on startup: {e}")
+        logger.error(f"❌ Failed to initialize database on startup: {e}")
     yield
     logger.info("👋 KUA Chatbot backend shutting down.")
 
+
+# Initialize SQLite database on module load
+try:
+    init_db()
+except Exception as e:
+    logger.warning(f"Database auto-init: {e}")
 
 # ─── App Factory ──────────────────────────────────────────────────────────────
 settings = get_settings()
@@ -52,7 +55,10 @@ app = FastAPI(
     lifespan=lifespan,
 )
 
-# CORS - allow React dev server (all localhost/127.0.0.1 ports)
+# CORS configuration - supports local development and production domains
+cors_origins_env = os.getenv("ALLOWED_ORIGINS", "")
+custom_origins = [orig.strip() for orig in cors_origins_env.split(",") if orig.strip()]
+
 app.add_middleware(
     CORSMiddleware,
     allow_origins=[
@@ -64,8 +70,9 @@ app.add_middleware(
         "http://127.0.0.1:5174",
         "http://127.0.0.1:5175",
         "http://127.0.0.1:3000",
+        *custom_origins,
     ],
-    allow_origin_regex=r"^https?://(localhost|127\.0\.0\.1)(:[0-9]+)?$",
+    allow_origin_regex=r"^https?://.*$",
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],

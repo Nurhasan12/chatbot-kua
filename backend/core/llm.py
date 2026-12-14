@@ -31,7 +31,7 @@ def get_llm() -> BaseChatModel:
             model=model,
             api_key=settings.groq_api_key,
             temperature=0.2,
-            max_tokens=1024,
+            max_tokens=1536,
         )
 
     elif provider == "gemini":
@@ -39,7 +39,7 @@ def get_llm() -> BaseChatModel:
         return ChatGoogleGenerativeAI(
             model=model or "gemini-1.5-flash",
             temperature=0.2,
-            max_output_tokens=1024,
+            max_output_tokens=1536,
         )
 
     elif provider == "ollama":

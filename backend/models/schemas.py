@@ -76,6 +76,7 @@ class ChatSessionResponse(BaseModel):
 class AdminStatsResponse(BaseModel):
     total_users: int
     total_dataset_items: int
+    total_schedule_couples: int = 0
 
 
 class DatasetItem(BaseModel):
@@ -84,4 +85,15 @@ class DatasetItem(BaseModel):
     pertanyaan: str = Field(..., min_length=1)
     jawaban: str = Field(..., min_length=1)
     tags: List[str] = Field(default=[])
+
+
+class ScheduleDayUpdateRequest(BaseModel):
+    tanggal: str = Field(..., description="YYYY-MM-DD date string")
+    jumlah_jadwal: int = Field(default=0, ge=0, le=500)
+    status: str = Field(..., description="'ADA JADWAL' | 'KOSONG' | 'TIDAK ADA DATA'")
+    keterangan: str = ""
+
+
+class ScheduleResetRequest(BaseModel):
+    month: Optional[str] = Field(default=None, description="Optional YYYY-MM month filter")
 

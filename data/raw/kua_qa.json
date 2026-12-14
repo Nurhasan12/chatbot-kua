@@ -1,584 +1,5 @@
 [
   {
-    "id": 1,
-    "kategori": "Syarat & Dokumen",
-    "pertanyaan": "Apa syarat utama daftar nikah di KUA?",
-    "jawaban": "Syarat utama meliputi surat pengantar RT/RW, fotokopi KTP, KK, Akta Kelahiran, ijazah terakhir, pas foto latar biru (2x3 dan 4x6), dan surat kesehatan dari Puskesmas.",
-    "tags": [
-      "syarat",
-      "dokumen",
-      "pendaftaran"
-    ]
-  },
-  {
-    "id": 2,
-    "kategori": "Biaya",
-    "pertanyaan": "Berapa biaya nikah di kantor KUA?",
-    "jawaban": "Nikah di kantor KUA pada hari dan jam kerja adalah gratis atau Rp0.",
-    "tags": [
-      "biaya",
-      "gratis",
-      "pnbp"
-    ]
-  },
-  {
-    "id": 3,
-    "kategori": "Biaya",
-    "pertanyaan": "Berapa biaya nikah di luar kantor KUA atau di hari libur?",
-    "jawaban": "Nikah di luar kantor KUA atau di luar jam kerja dikenakan biaya PNBP sebesar Rp600.000 yang dibayarkan melalui bank.",
-    "tags": [
-      "biaya",
-      "luar kantor",
-      "tarif"
-    ]
-  },
-  {
-    "id": 4,
-    "kategori": "Prosedur",
-    "pertanyaan": "Kapan batas waktu paling lambat pendaftaran nikah?",
-    "jawaban": "Pendaftaran nikah paling lambat adalah 10 hari kerja sebelum tanggal pelaksanaan pernikahan.",
-    "tags": [
-      "waktu",
-      "deadline",
-      "pendaftaran"
-    ]
-  },
-  {
-    "id": 5,
-    "kategori": "Prosedur",
-    "pertanyaan": "Bagaimana jika daftar nikah kurang dari 10 hari kerja?",
-    "jawaban": "Calon mempelai wajib melampirkan surat dispensasi nikah dari Kantor Kecamatan (Camat) setempat.",
-    "tags": [
-      "dispensasi",
-      "camat",
-      "kurang 10 hari"
-    ]
-  },
-  {
-    "id": 6,
-    "kategori": "Legalitas",
-    "pertanyaan": "Berapa usia minimal untuk menikah sesuai undang-undang?",
-    "jawaban": "Berdasarkan UU No. 16 Tahun 2019, usia minimal untuk menikah bagi laki-laki dan perempuan adalah 19 tahun.",
-    "tags": [
-      "usia",
-      "umur",
-      "regulasi"
-    ]
-  },
-  {
-    "id": 7,
-    "kategori": "Legalitas",
-    "pertanyaan": "Bagaimana jika calon pengantin berusia di bawah 19 tahun?",
-    "jawaban": "Wajib mengajukan dan mendapatkan dispensasi nikah dari Pengadilan Agama setempat.",
-    "tags": [
-      "dispensasi",
-      "pengadilan",
-      "usia"
-    ]
-  },
-  {
-    "id": 8,
-    "kategori": "Wali",
-    "pertanyaan": "Siapa saja urutan wali nasab dalam pernikahan?",
-    "jawaban": "Urutan wali nasab: Ayah kandung, Kakek (ayah dari ayah), Saudara laki-laki kandung, Saudara laki-laki seayah, Paman (saudara laki-laki ayah).",
-    "tags": [
-      "wali",
-      "nasab",
-      "hukum islam"
-    ]
-  },
-  {
-    "id": 9,
-    "kategori": "Wali",
-    "pertanyaan": "Apa itu wali hakim?",
-    "jawaban": "Wali hakim adalah wali yang ditunjuk oleh menteri agama (biasanya Kepala KUA) untuk menikahkan pengantin jika wali nasab tidak ada atau berhalangan.",
-    "tags": [
-      "wali hakim",
-      "kua",
-      "pengganti wali"
-    ]
-  },
-  {
-    "id": 10,
-    "kategori": "Wali",
-    "pertanyaan": "Apa yang dimaksud dengan Wali Adhal?",
-    "jawaban": "Wali Adhal adalah wali nasab yang menolak atau keberatan untuk menikahkan calon mempelai tanpa alasan yang dibenarkan syariat.",
-    "tags": [
-      "wali adhal",
-      "masalah wali",
-      "keberatan"
-    ]
-  },
-  {
-    "id": 11,
-    "kategori": "Dokumen",
-    "pertanyaan": "Apa itu formulir N1?",
-    "jawaban": "Formulir N1 adalah Surat Pengantar Nikah yang diterbitkan oleh kantor Desa atau Kelurahan domisili.",
-    "tags": [
-      "n1",
-      "desa",
-      "kelurahan"
-    ]
-  },
-  {
-    "id": 12,
-    "kategori": "Dokumen",
-    "pertanyaan": "Apa itu formulir N2?",
-    "jawaban": "Formulir N2 adalah Permohonan Kehendak Nikah yang ditujukan kepada Kepala KUA setempat.",
-    "tags": [
-      "n2",
-      "permohonan",
-      "kua"
-    ]
-  },
-  {
-    "id": 13,
-    "kategori": "Dokumen",
-    "pertanyaan": "Apa itu formulir N4?",
-    "jawaban": "Formulir N4 adalah Surat Persetujuan kedua calon mempelai untuk melangsungkan pernikahan.",
-    "tags": [
-      "n4",
-      "persetujuan",
-      "calon pengantin"
-    ]
-  },
-  {
-    "id": 14,
-    "kategori": "Prosedur",
-    "pertanyaan": "Bolehkah nikah di KUA beda domisili KTP?",
-    "jawaban": "Boleh, asalkan membawa Surat Rekomendasi Nikah dari KUA asal sesuai alamat KTP.",
-    "tags": [
-      "rekomendasi",
-      "pindah nikah",
-      "domisili"
-    ]
-  },
-  {
-    "id": 15,
-    "kategori": "Khusus",
-    "pertanyaan": "Apa syarat nikah bagi janda atau duda cerai?",
-    "jawaban": "Wajib menyerahkan Akta Cerai asli dari Pengadilan Agama bagi cerai hidup.",
-    "tags": [
-      "janda",
-      "duda",
-      "cerai",
-      "akta cerai"
-    ]
-  },
-  {
-    "id": 16,
-    "kategori": "Khusus",
-    "pertanyaan": "Apa syarat nikah bagi janda atau duda karena pasangan meninggal?",
-    "jawaban": "Wajib menyerahkan Akta Kematian asli dari Dinas Kependudukan dan Catatan Sipil (Disdukcapil).",
-    "tags": [
-      "kematian",
-      "akta kematian",
-      "janda duda"
-    ]
-  },
-  {
-    "id": 17,
-    "kategori": "Khusus",
-    "pertanyaan": "Apa syarat nikah bagi anggota TNI atau POLRI?",
-    "jawaban": "Wajib melampirkan Surat Izin Kawin (SIK) atau izin dari komandan satuan masing-masing.",
-    "tags": [
-      "tni",
-      "polri",
-      "izin komandan"
-    ]
-  },
-  {
-    "id": 18,
-    "kategori": "Kesehatan",
-    "pertanyaan": "Apakah calon pengantin wajib tes kesehatan?",
-    "jawaban": "Iya, calon pengantin (terutama wanita) wajib melakukan imunisasi Tetanus Toxoid (TT) dan melampirkan surat keterangan dari Puskesmas.",
-    "tags": [
-      "kesehatan",
-      "puskesmas",
-      "suntik tt"
-    ]
-  },
-  {
-    "id": 19,
-    "kategori": "Teknis",
-    "pertanyaan": "Bagaimana cara daftar nikah secara online?",
-    "jawaban": "Pendaftaran dilakukan melalui situs resmi Simkah Kemenag di simkah4.kemenag.go.id dengan mengunggah berkas digital.",
-    "tags": [
-      "online",
-      "simkah",
-      "internet"
-    ]
-  },
-  {
-    "id": 20,
-    "kategori": "Administrasi",
-    "pertanyaan": "Bagaimana jika buku nikah hilang?",
-    "jawaban": "Buku nikah yang hilang dapat diterbitkan duplikatnya secara gratis dengan melampirkan surat keterangan kehilangan dari Kepolisian.",
-    "tags": [
-      "buku nikah hilang",
-      "duplikat",
-      "polisi"
-    ]
-  },
-  {
-    "id": 21,
-    "kategori": "Administrasi",
-    "pertanyaan": "Bagaimana jika buku nikah rusak?",
-    "jawaban": "Buku nikah yang rusak dapat diganti dengan duplikat secara gratis dengan membawa buku nikah yang rusak ke KUA penerbit.",
-    "tags": [
-      "buku nikah rusak",
-      "ganti buku",
-      "gratis"
-    ]
-  },
-  {
-    "id": 22,
-    "kategori": "Biaya",
-    "pertanyaan": "Apakah membayar biaya nikah boleh lewat petugas KUA?",
-    "jawaban": "Tidak boleh. Pembayaran nikah Rp600.000 dilakukan melalui bank persepsi atau kantor pos menggunakan kode billing resmi.",
-    "tags": [
-      "pembayaran",
-      "bank",
-      "kode billing"
-    ]
-  },
-  {
-    "id": 23,
-    "kategori": "Hukum",
-    "pertanyaan": "Apa itu Mahar atau Mas Kawin?",
-    "jawaban": "Mahar adalah pemberian wajib dari pengantin laki-laki kepada pengantin perempuan yang jenis dan jumlahnya disepakati kedua pihak.",
-    "tags": [
-      "mahar",
-      "mas kawin",
-      "islam"
-    ]
-  },
-  {
-    "id": 24,
-    "kategori": "Prosedur",
-    "pertanyaan": "Siapa yang wajib hadir saat pemeriksaan nikah di KUA?",
-    "jawaban": "Calon pengantin pria, calon pengantin wanita, dan wali nikah wajib hadir untuk verifikasi data di hadapan penghulu.",
-    "tags": [
-      "verifikasi",
-      "pemeriksaan",
-      "kehadiran"
-    ]
-  },
-  {
-    "id": 25,
-    "kategori": "Administrasi",
-    "pertanyaan": "Apa itu Kartu Nikah Digital?",
-    "jawaban": "Kartu Nikah Digital adalah dokumen elektronik dengan QR Code yang memuat informasi pernikahan sebagai pendamping buku nikah fisik.",
-    "tags": [
-      "kartu nikah",
-      "digital",
-      "qr code"
-    ]
-  },
-  {
-    "id": 26,
-    "kategori": "Hukum",
-    "pertanyaan": "Apa itu masa Iddah?",
-    "jawaban": "Masa tunggu bagi perempuan setelah berpisah dari suaminya (cerai/mati) sebelum diperbolehkan menikah lagi.",
-    "tags": [
-      "iddah",
-      "wanita",
-      "hukum"
-    ]
-  },
-  {
-    "id": 27,
-    "kategori": "Prosedur",
-    "pertanyaan": "Apakah saksi nikah harus dari pihak KUA?",
-    "jawaban": "Tidak, saksi nikah disiapkan oleh pihak keluarga pengantin, minimal 2 orang laki-laki yang memenuhi syarat.",
-    "tags": [
-      "saksi",
-      "syarat saksi",
-      "keluarga"
-    ]
-  },
-  {
-    "id": 28,
-    "kategori": "Hukum",
-    "pertanyaan": "Apa syarat menjadi saksi nikah?",
-    "jawaban": "Saksi harus beragama Islam, laki-laki, dewasa (baligh), berakal sehat, dan memahami prosesi akad nikah.",
-    "tags": [
-      "saksi",
-      "baligh",
-      "muslim"
-    ]
-  },
-  {
-    "id": 29,
-    "kategori": "Khusus",
-    "pertanyaan": "Apa syarat nikah dengan Warga Negara Asing (WNA)?",
-    "jawaban": "Menyertakan izin dari kedutaan negara asal, paspor, visa, dan surat keterangan domisili dari instansi terkait.",
-    "tags": [
-      "wna",
-      "asing",
-      "paspor"
-    ]
-  },
-  {
-    "id": 30,
-    "kategori": "Prosedur",
-    "pertanyaan": "Apa tujuan dari Kursus Calon Pengantin (Suscatin)?",
-    "jawaban": "Memberikan pembekalan ilmu agama, manajemen keluarga, dan kesehatan reproduksi agar pengantin siap membina keluarga sakinah.",
-    "tags": [
-      "suscatin",
-      "pembekalan",
-      "nasihat"
-    ]
-  },
-  {
-    "id": 31,
-    "kategori": "Administrasi",
-    "pertanyaan": "Kapan buku nikah bisa diambil?",
-    "jawaban": "Buku nikah biasanya diserahkan langsung kepada suami dan istri sesaat setelah akad nikah selesai dilaksanakan.",
-    "tags": [
-      "buku nikah",
-      "serah terima",
-      "akad"
-    ]
-  },
-  {
-    "id": 32,
-    "kategori": "Hukum",
-    "pertanyaan": "Apa itu Sighet Ta'liq?",
-    "jawaban": "Perjanjian yang diucapkan suami setelah akad nikah mengenai perlindungan hak istri yang tercantum dalam buku nikah.",
-    "tags": [
-      "sighet taliq",
-      "janji",
-      "hak istri"
-    ]
-  },
-  {
-    "id": 33,
-    "kategori": "Khusus",
-    "pertanyaan": "Bagaimana prosedur nikah bagi mualaf?",
-    "jawaban": "Sama dengan syarat umum, namun wajib melampirkan sertifikat atau surat keterangan masuk Islam resmi.",
-    "tags": [
-      "mualaf",
-      "islam",
-      "sertifikat"
-    ]
-  },
-  {
-    "id": 34,
-    "kategori": "Hukum",
-    "pertanyaan": "Apakah nikah siri sah secara negara?",
-    "jawaban": "Tidak. Nikah siri hanya sah secara agama namun tidak tercatat di negara dan tidak mendapatkan buku nikah.",
-    "tags": [
-      "nikah siri",
-      "hukum negara",
-      "pencatatan"
-    ]
-  },
-  {
-    "id": 35,
-    "kategori": "Administrasi",
-    "pertanyaan": "Apa konsekuensi nikah siri bagi anak?",
-    "jawaban": "Anak dari nikah siri akan kesulitan dalam pengurusan akta kelahiran yang mencantumkan nama ayah karena tidak ada buku nikah.",
-    "tags": [
-      "nikah siri",
-      "anak",
-      "akta kelahiran"
-    ]
-  },
-  {
-    "id": 36,
-    "kategori": "Prosedur",
-    "pertanyaan": "Apa itu Isbat Nikah?",
-    "jawaban": "Prosedur pengesahan pernikahan yang dilakukan siri atau belum tercatat melalui sidang di Pengadilan Agama.",
-    "tags": [
-      "isbat nikah",
-      "sidang",
-      "pengesahan"
-    ]
-  },
-  {
-    "id": 37,
-    "kategori": "Prosedur",
-    "pertanyaan": "Bagaimana cara mengurus surat pindah nikah?",
-    "jawaban": "Datang ke KUA domisili KTP membawa surat N1-N4 dari desa untuk meminta surat rekomendasi nikah ke KUA tujuan.",
-    "tags": [
-      "pindah nikah",
-      "rekomendasi",
-      "n1"
-    ]
-  },
-  {
-    "id": 38,
-    "kategori": "Dokumen",
-    "pertanyaan": "Berapa lembar pas foto yang dibutuhkan untuk buku nikah?",
-    "jawaban": "Biasanya 2x3 sebanyak 4 lembar dan 4x6 sebanyak 2 lembar dengan latar belakang biru.",
-    "tags": [
-      "foto",
-      "pas foto",
-      "biru"
-    ]
-  },
-  {
-    "id": 39,
-    "kategori": "Administrasi",
-    "pertanyaan": "Apakah boleh foto buku nikah menggunakan kacamata?",
-    "jawaban": "Disarankan tidak menggunakan kacamata agar wajah terlihat jelas dan sesuai dengan standar dokumen negara.",
-    "tags": [
-      "foto",
-      "kacamata",
-      "aturan"
-    ]
-  },
-  {
-    "id": 40,
-    "kategori": "Hukum",
-    "pertanyaan": "Siapa yang berhak mengisi khutbah nikah?",
-    "jawaban": "Bisa dari petugas KUA (penghulu), wali nikah, atau tokoh agama yang ditunjuk oleh keluarga.",
-    "tags": [
-      "khutbah",
-      "nasihat",
-      "penghulu"
-    ]
-  },
-  {
-    "id": 41,
-    "kategori": "Khusus",
-    "pertanyaan": "Apa syarat poligami di KUA?",
-    "jawaban": "Wajib memiliki surat izin atau putusan dari Pengadilan Agama yang memperbolehkan poligami.",
-    "tags": [
-      "poligami",
-      "pengadilan",
-      "izin istri"
-    ]
-  },
-  {
-    "id": 42,
-    "kategori": "Prosedur",
-    "pertanyaan": "Apakah pendaftaran nikah bisa diwakilkan?",
-    "jawaban": "Boleh diwakilkan untuk penyerahan berkas awal, namun saat pemeriksaan data (verifikasi) calon pengantin dan wali wajib hadir.",
-    "tags": [
-      "wakil",
-      "pendaftaran",
-      "kehadiran"
-    ]
-  },
-  {
-    "id": 43,
-    "kategori": "Kesehatan",
-    "pertanyaan": "Berapa lama masa berlaku surat kesehatan puskesmas untuk nikah?",
-    "jawaban": "Masa berlaku surat kesehatan umumnya adalah satu hingga tiga bulan sejak tanggal dikeluarkan.",
-    "tags": [
-      "kesehatan",
-      "kadaluarsa",
-      "puskesmas"
-    ]
-  },
-  {
-    "id": 44,
-    "kategori": "Teknis",
-    "pertanyaan": "Apa yang dilakukan jika terjadi salah ketik di buku nikah?",
-    "jawaban": "Bawa buku nikah ke KUA penerbit untuk dilakukan perbaikan dan penandatanganan ulang atau penerbitan duplikat jika perlu.",
-    "tags": [
-      "salah ketik",
-      "revisi",
-      "kua"
-    ]
-  },
-  {
-    "id": 45,
-    "kategori": "Biaya",
-    "pertanyaan": "Apakah biaya Rp600.000 sudah termasuk sewa tenda dan dekorasi?",
-    "jawaban": "Tidak. Biaya Rp600.000 murni adalah biaya PNBP untuk negara, bukan untuk fasilitas tambahan seperti tenda atau dekorasi.",
-    "tags": [
-      "biaya",
-      "pnbp",
-      "fasilitas"
-    ]
-  },
-  {
-    "id": 46,
-    "kategori": "Hukum",
-    "pertanyaan": "Bagaimana jika wali nasab menolak hadir saat hari H?",
-    "jawaban": "KUA akan menyarankan mediasi. Jika tetap menolak tanpa alasan sah, mempelai wanita dapat mengajukan permohonan Wali Hakim ke Pengadilan.",
-    "tags": [
-      "wali nasab",
-      "absen",
-      "wali hakim"
-    ]
-  },
-  {
-    "id": 47,
-    "kategori": "Hukum",
-    "pertanyaan": "Apa itu Perjanjian Pra Nikah?",
-    "jawaban": "Kesepakatan tertulis mengenai harta atau hal lain yang disahkan notaris sebelum akad nikah dilangsungkan.",
-    "tags": [
-      "perjanjian",
-      "notaris",
-      "harta"
-    ]
-  },
-  {
-    "id": 48,
-    "kategori": "Prosedur",
-    "pertanyaan": "Berapa lama proses pendaftaran hingga hari H?",
-    "jawaban": "Idealnya pendaftaran dilakukan 1-2 bulan sebelumnya untuk memastikan ketersediaan jadwal penghulu.",
-    "tags": [
-      "waktu",
-      "jadwal",
-      "antrian"
-    ]
-  },
-  {
-    "id": 49,
-    "kategori": "Administrasi",
-    "pertanyaan": "Di mana letak nomor registrasi pada buku nikah?",
-    "jawaban": "Nomor registrasi atau nomor perforasi biasanya terletak di halaman pertama atau bagian bawah setiap halaman buku nikah.",
-    "tags": [
-      "nomor nikah",
-      "registrasi",
-      "cek asli"
-    ]
-  },
-  {
-    "id": 50,
-    "kategori": "Hukum",
-    "pertanyaan": "Bolehkah saksi nikah dari pihak perempuan?",
-    "jawaban": "Berdasarkan syariat Islam yang berlaku di KUA, saksi nikah harus laki-laki.",
-    "tags": [
-      "saksi",
-      "laki-laki",
-      "syarat"
-    ]
-  },
-  {
-    "kategori": "tes",
-    "pertanyaan": "apa itu tes",
-    "jawaban": "ini adalah untuk mengetes saja",
-    "tags": [
-      "tes. Test"
-    ],
-    "id": 51
-  },
-  {
-    "kategori": "Nama",
-    "pertanyaan": "Siapa yang membuat chatbot",
-    "jawaban": "Nurhasan yang paling ganteng",
-    "tags": [
-      "Cihuy",
-      "Anjay"
-    ],
-    "id": 52
-  },
-  {
-    "id": 54,
-    "kategori": "Hukum",
-    "pertanyaan": "Apakah Nikah Beda Agama Bisa Dilakukan?",
-    "jawaban": "Secara hukum positif di Indonesia, pernikahan beda agama tidak diizinkan. Berdasarkan Undang-Undang Nomor 1 Tahun 1974 tentang Perkawinan, perkawinan hanya sah jika dilakukan menurut hukum masing-masing agama dan kepercayaan",
-    "tags": [
-      "Hukum"
-    ]
-  },
-  {
     "kategori": "Pengertian & Tujuan",
     "pertanyaan": "Apa yang dimaksud dengan perkawinan menurut UU Perkawinan?",
     "jawaban": "Perkawinan adalah ikatan lahir batin antara seorang pria dan seorang wanita sebagai suami istri dengan tujuan membentuk keluarga yang bahagia dan kekal berdasarkan Ketuhanan Yang Maha Esa. Dasar hukum: Pasal 1 UU No. 1 Tahun 1974.",
@@ -588,7 +9,7 @@
       "tujuan",
       "uu perkawinan"
     ],
-    "id": 55
+    "id": 1
   },
   {
     "kategori": "Pengertian & Tujuan",
@@ -600,7 +21,7 @@
       "keluarga",
       "uu perkawinan"
     ],
-    "id": 56
+    "id": 2
   },
   {
     "kategori": "Pengertian & Tujuan",
@@ -612,7 +33,7 @@
       "pencatatan",
       "sah"
     ],
-    "id": 57
+    "id": 3
   },
   {
     "kategori": "Pengertian & Tujuan",
@@ -624,7 +45,7 @@
       "kua",
       "kepastian hukum"
     ],
-    "id": 58
+    "id": 4
   },
   {
     "kategori": "Pengertian & Tujuan",
@@ -635,7 +56,7 @@
       "buku nikah",
       "administrasi"
     ],
-    "id": 59
+    "id": 5
   },
   {
     "kategori": "Pengertian & Tujuan",
@@ -647,7 +68,7 @@
       "nikah",
       "kemenag"
     ],
-    "id": 60
+    "id": 6
   },
   {
     "kategori": "Pengertian & Tujuan",
@@ -658,7 +79,7 @@
       "hukum islam",
       "perkawinan"
     ],
-    "id": 61
+    "id": 7
   },
   {
     "kategori": "Pengertian & Tujuan",
@@ -669,7 +90,7 @@
       "pencatatan",
       "nikah"
     ],
-    "id": 62
+    "id": 8
   },
   {
     "kategori": "Pengertian & Tujuan",
@@ -680,7 +101,7 @@
       "pma 30 2024",
       "pencatatan"
     ],
-    "id": 63
+    "id": 9
   },
   {
     "kategori": "Syarat Sah Perkawinan",
@@ -692,7 +113,7 @@
       "agama",
       "pencatatan"
     ],
-    "id": 64
+    "id": 10
   },
   {
     "kategori": "Syarat Sah Perkawinan",
@@ -703,7 +124,7 @@
       "pencatatan",
       "kua"
     ],
-    "id": 65
+    "id": 11
   },
   {
     "kategori": "Syarat Sah Perkawinan",
@@ -715,7 +136,7 @@
       "sah",
       "nikah"
     ],
-    "id": 66
+    "id": 12
   },
   {
     "kategori": "Syarat Sah Perkawinan",
@@ -727,7 +148,7 @@
       "syarat",
       "perkawinan"
     ],
-    "id": 67
+    "id": 13
   },
   {
     "kategori": "Syarat Sah Perkawinan",
@@ -739,7 +160,7 @@
       "perkawinan",
       "dispensasi"
     ],
-    "id": 68
+    "id": 14
   },
   {
     "kategori": "Syarat Sah Perkawinan",
@@ -750,7 +171,7 @@
       "calon mempelai",
       "khi"
     ],
-    "id": 69
+    "id": 15
   },
   {
     "kategori": "Syarat Sah Perkawinan",
@@ -762,7 +183,7 @@
       "perkawinan",
       "khi"
     ],
-    "id": 70
+    "id": 16
   },
   {
     "kategori": "Syarat Sah Perkawinan",
@@ -773,7 +194,7 @@
       "rukun",
       "akad nikah"
     ],
-    "id": 71
+    "id": 17
   },
   {
     "kategori": "Syarat Sah Perkawinan",
@@ -784,7 +205,7 @@
       "rukun",
       "akad"
     ],
-    "id": 72
+    "id": 18
   },
   {
     "kategori": "Rukun & Syarat",
@@ -796,7 +217,7 @@
       "calon suami",
       "calon istri"
     ],
-    "id": 73
+    "id": 19
   },
   {
     "kategori": "Rukun & Syarat",
@@ -807,7 +228,7 @@
       "rukun",
       "nikah"
     ],
-    "id": 74
+    "id": 20
   },
   {
     "kategori": "Rukun & Syarat",
@@ -818,7 +239,7 @@
       "rukun",
       "nikah"
     ],
-    "id": 75
+    "id": 21
   },
   {
     "kategori": "Rukun & Syarat",
@@ -829,7 +250,7 @@
       "rukun nikah",
       "khi"
     ],
-    "id": 76
+    "id": 22
   },
   {
     "kategori": "Rukun & Syarat",
@@ -840,7 +261,7 @@
       "dua orang",
       "akad"
     ],
-    "id": 77
+    "id": 23
   },
   {
     "kategori": "Rukun & Syarat",
@@ -852,7 +273,7 @@
       "khi",
       "baligh"
     ],
-    "id": 78
+    "id": 24
   },
   {
     "kategori": "Rukun & Syarat",
@@ -864,7 +285,7 @@
       "wali",
       "khi"
     ],
-    "id": 79
+    "id": 25
   },
   {
     "kategori": "Rukun & Syarat",
@@ -875,7 +296,7 @@
       "akad",
       "calon suami"
     ],
-    "id": 80
+    "id": 26
   },
   {
     "kategori": "Rukun & Syarat",
@@ -886,7 +307,7 @@
       "ijab kabul",
       "khi"
     ],
-    "id": 81
+    "id": 27
   },
   {
     "kategori": "Usia Perkawinan",
@@ -897,7 +318,7 @@
       "laki-laki",
       "19 tahun"
     ],
-    "id": 82
+    "id": 28
   },
   {
     "kategori": "Usia Perkawinan",
@@ -908,7 +329,7 @@
       "perempuan",
       "19 tahun"
     ],
-    "id": 83
+    "id": 29
   },
   {
     "kategori": "Usia Perkawinan",
@@ -920,7 +341,7 @@
       "wanita",
       "19 tahun"
     ],
-    "id": 84
+    "id": 30
   },
   {
     "kategori": "Usia Perkawinan",
@@ -931,7 +352,7 @@
       "dispensasi",
       "usia"
     ],
-    "id": 85
+    "id": 31
   },
   {
     "kategori": "Usia Perkawinan",
@@ -942,7 +363,7 @@
       "tanggal lahir",
       "usia"
     ],
-    "id": 86
+    "id": 32
   },
   {
     "kategori": "Usia Perkawinan",
@@ -953,7 +374,7 @@
       "batas usia",
       "dispensasi"
     ],
-    "id": 87
+    "id": 33
   },
   {
     "kategori": "Usia Perkawinan",
@@ -964,7 +385,7 @@
       "usia",
       "pengadilan"
     ],
-    "id": 88
+    "id": 34
   },
   {
     "kategori": "Usia Perkawinan",
@@ -975,7 +396,7 @@
       "uu perkawinan",
       "nasional"
     ],
-    "id": 89
+    "id": 35
   },
   {
     "kategori": "Usia Perkawinan",
@@ -986,7 +407,7 @@
       "usia",
       "perlindungan anak"
     ],
-    "id": 90
+    "id": 36
   },
   {
     "kategori": "Persetujuan Calon Mempelai",
@@ -997,7 +418,7 @@
       "calon mempelai",
       "khi"
     ],
-    "id": 91
+    "id": 37
   },
   {
     "kategori": "Persetujuan Calon Mempelai",
@@ -1008,7 +429,7 @@
       "dokumen",
       "kua"
     ],
-    "id": 92
+    "id": 38
   },
   {
     "kategori": "Persetujuan Calon Mempelai",
@@ -1019,7 +440,7 @@
       "orang tua",
       "calon pengantin"
     ],
-    "id": 93
+    "id": 39
   },
   {
     "kategori": "Persetujuan Calon Mempelai",
@@ -1030,7 +451,7 @@
       "izin orang tua",
       "21 tahun"
     ],
-    "id": 94
+    "id": 40
   },
   {
     "kategori": "Persetujuan Calon Mempelai",
@@ -1041,7 +462,7 @@
       "izin orang tua",
       "dokumen"
     ],
-    "id": 95
+    "id": 41
   },
   {
     "kategori": "Persetujuan Calon Mempelai",
@@ -1052,7 +473,7 @@
       "akad",
       "calon mempelai"
     ],
-    "id": 96
+    "id": 42
   },
   {
     "kategori": "Persetujuan Calon Mempelai",
@@ -1063,7 +484,7 @@
       "persetujuan",
       "pasal 16"
     ],
-    "id": 97
+    "id": 43
   },
   {
     "kategori": "Persetujuan Calon Mempelai",
@@ -1074,7 +495,7 @@
       "akad",
       "pencatatan"
     ],
-    "id": 98
+    "id": 44
   },
   {
     "kategori": "Persetujuan Calon Mempelai",
@@ -1085,7 +506,7 @@
       "persetujuan",
       "kua"
     ],
-    "id": 99
+    "id": 45
   },
   {
     "kategori": "Wali Nikah",
@@ -1096,7 +517,7 @@
       "rukun",
       "khi"
     ],
-    "id": 100
+    "id": 46
   },
   {
     "kategori": "Wali Nikah",
@@ -1107,7 +528,7 @@
       "wali",
       "khi"
     ],
-    "id": 101
+    "id": 47
   },
   {
     "kategori": "Wali Nikah",
@@ -1118,7 +539,7 @@
       "kua",
       "khi"
     ],
-    "id": 102
+    "id": 48
   },
   {
     "kategori": "Wali Nikah",
@@ -1129,7 +550,7 @@
       "wali nasab",
       "syarat"
     ],
-    "id": 103
+    "id": 49
   },
   {
     "kategori": "Wali Nikah",
@@ -1140,7 +561,7 @@
       "wali nasab",
       "akad"
     ],
-    "id": 104
+    "id": 50
   },
   {
     "kategori": "Wali Nikah",
@@ -1151,7 +572,7 @@
       "laki-laki",
       "khi"
     ],
-    "id": 105
+    "id": 51
   },
   {
     "kategori": "Wali Nikah",
@@ -1162,7 +583,7 @@
       "tidak hadir",
       "kua"
     ],
-    "id": 106
+    "id": 52
   },
   {
     "kategori": "Wali Nikah",
@@ -1173,7 +594,7 @@
       "akad",
       "wakalah"
     ],
-    "id": 107
+    "id": 53
   },
   {
     "kategori": "Wali Nikah",
@@ -1184,7 +605,7 @@
       "akad",
       "wali"
     ],
-    "id": 108
+    "id": 54
   },
   {
     "kategori": "Saksi Nikah",
@@ -1195,7 +616,7 @@
       "dua orang",
       "akad"
     ],
-    "id": 109
+    "id": 55
   },
   {
     "kategori": "Saksi Nikah",
@@ -1206,7 +627,7 @@
       "syarat",
       "khi"
     ],
-    "id": 110
+    "id": 56
   },
   {
     "kategori": "Saksi Nikah",
@@ -1217,7 +638,7 @@
       "muslim",
       "khi"
     ],
-    "id": 111
+    "id": 57
   },
   {
     "kategori": "Saksi Nikah",
@@ -1228,7 +649,7 @@
       "laki-laki",
       "khi"
     ],
-    "id": 112
+    "id": 58
   },
   {
     "kategori": "Saksi Nikah",
@@ -1239,7 +660,7 @@
       "baligh",
       "syarat"
     ],
-    "id": 113
+    "id": 59
   },
   {
     "kategori": "Saksi Nikah",
@@ -1250,7 +671,7 @@
       "aqil",
       "khi"
     ],
-    "id": 114
+    "id": 60
   },
   {
     "kategori": "Saksi Nikah",
@@ -1261,7 +682,7 @@
       "adil",
       "khi"
     ],
-    "id": 115
+    "id": 61
   },
   {
     "kategori": "Saksi Nikah",
@@ -1272,7 +693,7 @@
       "keluarga",
       "akad"
     ],
-    "id": 116
+    "id": 62
   },
   {
     "kategori": "Saksi Nikah",
@@ -1283,7 +704,7 @@
       "ktp",
       "administrasi"
     ],
-    "id": 117
+    "id": 63
   },
   {
     "kategori": "Mahar",
@@ -1294,7 +715,7 @@
       "mas kawin",
       "khi"
     ],
-    "id": 118
+    "id": 64
   },
   {
     "kategori": "Mahar",
@@ -1305,7 +726,7 @@
       "calon suami",
       "calon istri"
     ],
-    "id": 119
+    "id": 65
   },
   {
     "kategori": "Mahar",
@@ -1316,7 +737,7 @@
       "kua",
       "kesepakatan"
     ],
-    "id": 120
+    "id": 66
   },
   {
     "kategori": "Mahar",
@@ -1327,7 +748,7 @@
       "uang",
       "bentuk mahar"
     ],
-    "id": 121
+    "id": 67
   },
   {
     "kategori": "Mahar",
@@ -1338,7 +759,7 @@
       "barang",
       "mas kawin"
     ],
-    "id": 122
+    "id": 68
   },
   {
     "kategori": "Mahar",
@@ -1349,7 +770,7 @@
       "akad",
       "khi"
     ],
-    "id": 123
+    "id": 69
   },
   {
     "kategori": "Mahar",
@@ -1360,7 +781,7 @@
       "ditunda",
       "pelunasan"
     ],
-    "id": 124
+    "id": 70
   },
   {
     "kategori": "Mahar",
@@ -1371,7 +792,7 @@
       "hak istri",
       "khi"
     ],
-    "id": 125
+    "id": 71
   },
   {
     "kategori": "Mahar",
@@ -1382,7 +803,7 @@
       "kesepakatan",
       "perubahan"
     ],
-    "id": 126
+    "id": 72
   },
   {
     "kategori": "Ijab & Kabul",
@@ -1393,7 +814,7 @@
       "akad",
       "rukun"
     ],
-    "id": 127
+    "id": 73
   },
   {
     "kategori": "Ijab & Kabul",
@@ -1404,7 +825,7 @@
       "wali",
       "akad"
     ],
-    "id": 128
+    "id": 74
   },
   {
     "kategori": "Ijab & Kabul",
@@ -1415,7 +836,7 @@
       "calon suami",
       "akad"
     ],
-    "id": 129
+    "id": 75
   },
   {
     "kategori": "Ijab & Kabul",
@@ -1427,7 +848,7 @@
       "satu majelis",
       "khi"
     ],
-    "id": 130
+    "id": 76
   },
   {
     "kategori": "Ijab & Kabul",
@@ -1439,7 +860,7 @@
       "waktu",
       "khi"
     ],
-    "id": 131
+    "id": 77
   },
   {
     "kategori": "Ijab & Kabul",
@@ -1450,7 +871,7 @@
       "akad",
       "ijab kabul"
     ],
-    "id": 132
+    "id": 78
   },
   {
     "kategori": "Ijab & Kabul",
@@ -1461,7 +882,7 @@
       "salah ucapan",
       "penghulu"
     ],
-    "id": 133
+    "id": 79
   },
   {
     "kategori": "Ijab & Kabul",
@@ -1472,7 +893,7 @@
       "akad",
       "kua"
     ],
-    "id": 134
+    "id": 80
   },
   {
     "kategori": "Ijab & Kabul",
@@ -1483,7 +904,7 @@
       "luar kua",
       "pma 30 2024"
     ],
-    "id": 135
+    "id": 81
   },
   {
     "kategori": "Larangan Perkawinan",
@@ -1494,7 +915,7 @@
       "perkawinan",
       "khi"
     ],
-    "id": 136
+    "id": 82
   },
   {
     "kategori": "Larangan Perkawinan",
@@ -1505,7 +926,7 @@
       "saudara kandung",
       "khi"
     ],
-    "id": 137
+    "id": 83
   },
   {
     "kategori": "Larangan Perkawinan",
@@ -1516,7 +937,7 @@
       "hubungan darah",
       "khi"
     ],
-    "id": 138
+    "id": 84
   },
   {
     "kategori": "Larangan Perkawinan",
@@ -1527,7 +948,7 @@
       "anak",
       "hubungan darah"
     ],
-    "id": 139
+    "id": 85
   },
   {
     "kategori": "Larangan Perkawinan",
@@ -1539,7 +960,7 @@
       "menantu",
       "larangan"
     ],
-    "id": 140
+    "id": 86
   },
   {
     "kategori": "Larangan Perkawinan",
@@ -1550,7 +971,7 @@
       "larangan",
       "khi"
     ],
-    "id": 141
+    "id": 87
   },
   {
     "kategori": "Larangan Perkawinan",
@@ -1561,7 +982,7 @@
       "larangan",
       "khi"
     ],
-    "id": 142
+    "id": 88
   },
   {
     "kategori": "Larangan Perkawinan",
@@ -1572,7 +993,7 @@
       "larangan",
       "perkawinan"
     ],
-    "id": 143
+    "id": 89
   },
   {
     "kategori": "Larangan Perkawinan",
@@ -1584,7 +1005,7 @@
       "sementara",
       "khi"
     ],
-    "id": 144
+    "id": 90
   },
   {
     "kategori": "Beda Agama",
@@ -1595,7 +1016,7 @@
       "kua",
       "khi"
     ],
-    "id": 145
+    "id": 91
   },
   {
     "kategori": "Beda Agama",
@@ -1606,7 +1027,7 @@
       "laki-laki muslim",
       "pasal 40"
     ],
-    "id": 146
+    "id": 92
   },
   {
     "kategori": "Beda Agama",
@@ -1617,7 +1038,7 @@
       "perempuan muslim",
       "pasal 44"
     ],
-    "id": 147
+    "id": 93
   },
   {
     "kategori": "Beda Agama",
@@ -1628,7 +1049,7 @@
       "pencatatan",
       "kua"
     ],
-    "id": 148
+    "id": 94
   },
   {
     "kategori": "Beda Agama",
@@ -1639,7 +1060,7 @@
       "beda agama",
       "larangan"
     ],
-    "id": 149
+    "id": 95
   },
   {
     "kategori": "Beda Agama",
@@ -1650,7 +1071,7 @@
       "surat pernyataan",
       "hukum"
     ],
-    "id": 150
+    "id": 96
   },
   {
     "kategori": "Beda Agama",
@@ -1661,7 +1082,7 @@
       "perubahan data",
       "kua"
     ],
-    "id": 151
+    "id": 97
   },
   {
     "kategori": "Beda Agama",
@@ -1672,7 +1093,7 @@
       "kua",
       "pencatatan"
     ],
-    "id": 152
+    "id": 98
   },
   {
     "kategori": "Beda Agama",
@@ -1683,7 +1104,7 @@
       "konsultasi",
       "pengadilan agama"
     ],
-    "id": 153
+    "id": 99
   },
   {
     "kategori": "Poligami",
@@ -1694,7 +1115,7 @@
       "monogami",
       "uu perkawinan"
     ],
-    "id": 154
+    "id": 100
   },
   {
     "kategori": "Poligami",
@@ -1705,7 +1126,7 @@
       "izin pengadilan",
       "pasal 4"
     ],
-    "id": 155
+    "id": 101
   },
   {
     "kategori": "Poligami",
@@ -1716,7 +1137,7 @@
       "kua",
       "pengadilan"
     ],
-    "id": 156
+    "id": 102
   },
   {
     "kategori": "Poligami",
@@ -1727,7 +1148,7 @@
       "alasan",
       "uu perkawinan"
     ],
-    "id": 157
+    "id": 103
   },
   {
     "kategori": "Poligami",
@@ -1738,7 +1159,7 @@
       "nafkah",
       "syarat"
     ],
-    "id": 158
+    "id": 104
   },
   {
     "kategori": "Poligami",
@@ -1749,7 +1170,7 @@
       "persetujuan istri",
       "pengadilan"
     ],
-    "id": 159
+    "id": 105
   },
   {
     "kategori": "Poligami",
@@ -1760,7 +1181,7 @@
       "khi",
       "pasal 55"
     ],
-    "id": 160
+    "id": 106
   },
   {
     "kategori": "Poligami",
@@ -1771,7 +1192,7 @@
       "empat istri",
       "khi"
     ],
-    "id": 161
+    "id": 107
   },
   {
     "kategori": "Poligami",
@@ -1782,7 +1203,7 @@
       "adil",
       "khi"
     ],
-    "id": 162
+    "id": 108
   },
   {
     "kategori": "Janda/Duda",
@@ -1794,7 +1215,7 @@
       "akta cerai",
       "nikah"
     ],
-    "id": 163
+    "id": 109
   },
   {
     "kategori": "Janda/Duda",
@@ -1806,7 +1227,7 @@
       "kematian",
       "dokumen"
     ],
-    "id": 164
+    "id": 110
   },
   {
     "kategori": "Janda/Duda",
@@ -1817,7 +1238,7 @@
       "akta cerai",
       "dokumen"
     ],
-    "id": 165
+    "id": 111
   },
   {
     "kategori": "Janda/Duda",
@@ -1828,7 +1249,7 @@
       "cerai",
       "nikah kembali"
     ],
-    "id": 166
+    "id": 112
   },
   {
     "kategori": "Janda/Duda",
@@ -1839,7 +1260,7 @@
       "iddah",
       "kematian"
     ],
-    "id": 167
+    "id": 113
   },
   {
     "kategori": "Janda/Duda",
@@ -1850,7 +1271,7 @@
       "hamil",
       "iddah"
     ],
-    "id": 168
+    "id": 114
   },
   {
     "kategori": "Janda/Duda",
@@ -1861,7 +1282,7 @@
       "iddah",
       "perceraian"
     ],
-    "id": 169
+    "id": 115
   },
   {
     "kategori": "Janda/Duda",
@@ -1872,7 +1293,7 @@
       "status perkawinan",
       "dokumen"
     ],
-    "id": 170
+    "id": 116
   },
   {
     "kategori": "Janda/Duda",
@@ -1883,7 +1304,7 @@
       "nikah kedua",
       "pencatatan"
     ],
-    "id": 171
+    "id": 117
   },
   {
     "kategori": "Perceraian",
@@ -1894,7 +1315,7 @@
       "pengadilan agama",
       "muslim"
     ],
-    "id": 172
+    "id": 118
   },
   {
     "kategori": "Perceraian",
@@ -1905,7 +1326,7 @@
       "khi",
       "pengadilan agama"
     ],
-    "id": 173
+    "id": 119
   },
   {
     "kategori": "Perceraian",
@@ -1916,7 +1337,7 @@
       "istri",
       "pengadilan"
     ],
-    "id": 174
+    "id": 120
   },
   {
     "kategori": "Perceraian",
@@ -1927,7 +1348,7 @@
       "pengadilan agama",
       "perceraian"
     ],
-    "id": 175
+    "id": 121
   },
   {
     "kategori": "Perceraian",
@@ -1938,7 +1359,7 @@
       "perceraian",
       "pengadilan"
     ],
-    "id": 176
+    "id": 122
   },
   {
     "kategori": "Perceraian",
@@ -1949,7 +1370,7 @@
       "khi",
       "pasal 116"
     ],
-    "id": 177
+    "id": 123
   },
   {
     "kategori": "Perceraian",
@@ -1960,7 +1381,7 @@
       "perceraian",
       "khi"
     ],
-    "id": 178
+    "id": 124
   },
   {
     "kategori": "Perceraian",
@@ -1971,7 +1392,7 @@
       "perceraian",
       "khi"
     ],
-    "id": 179
+    "id": 125
   },
   {
     "kategori": "Perceraian",
@@ -1982,7 +1403,7 @@
       "nikah kembali",
       "janda duda"
     ],
-    "id": 180
+    "id": 126
   },
   {
     "kategori": "Masa Iddah",
@@ -1993,7 +1414,7 @@
       "masa tunggu",
       "khi"
     ],
-    "id": 181
+    "id": 127
   },
   {
     "kategori": "Masa Iddah",
@@ -2004,7 +1425,7 @@
       "kematian",
       "empat bulan sepuluh hari"
     ],
-    "id": 182
+    "id": 128
   },
   {
     "kategori": "Masa Iddah",
@@ -2016,7 +1437,7 @@
       "haid",
       "khi"
     ],
-    "id": 183
+    "id": 129
   },
   {
     "kategori": "Masa Iddah",
@@ -2027,7 +1448,7 @@
       "90 hari",
       "khi"
     ],
-    "id": 184
+    "id": 130
   },
   {
     "kategori": "Masa Iddah",
@@ -2038,7 +1459,7 @@
       "hamil",
       "melahirkan"
     ],
-    "id": 185
+    "id": 131
   },
   {
     "kategori": "Masa Iddah",
@@ -2049,7 +1470,7 @@
       "janda",
       "nikah kembali"
     ],
-    "id": 186
+    "id": 132
   },
   {
     "kategori": "Masa Iddah",
@@ -2060,7 +1481,7 @@
       "kua",
       "konsultasi"
     ],
-    "id": 187
+    "id": 133
   },
   {
     "kategori": "Masa Iddah",
@@ -2071,7 +1492,7 @@
       "kematian suami",
       "khi"
     ],
-    "id": 188
+    "id": 134
   },
   {
     "kategori": "Masa Iddah",
@@ -2082,7 +1503,7 @@
       "perceraian",
       "khi"
     ],
-    "id": 189
+    "id": 135
   },
   {
     "kategori": "Administrasi",
@@ -2094,7 +1515,7 @@
       "pendaftaran",
       "kua"
     ],
-    "id": 190
+    "id": 136
   },
   {
     "kategori": "Administrasi",
@@ -2105,7 +1526,7 @@
       "dokumen",
       "nikah"
     ],
-    "id": 191
+    "id": 137
   },
   {
     "kategori": "Administrasi",
@@ -2116,7 +1537,7 @@
       "dokumen",
       "pendaftaran"
     ],
-    "id": 192
+    "id": 138
   },
   {
     "kategori": "Administrasi",
@@ -2127,7 +1548,7 @@
       "dokumen",
       "kua"
     ],
-    "id": 193
+    "id": 139
   },
   {
     "kategori": "Administrasi",
@@ -2138,7 +1559,7 @@
       "kesehatan",
       "nikah"
     ],
-    "id": 194
+    "id": 140
   },
   {
     "kategori": "Administrasi",
@@ -2149,7 +1570,7 @@
       "dokumen",
       "nikah"
     ],
-    "id": 195
+    "id": 141
   },
   {
     "kategori": "Administrasi",
@@ -2160,7 +1581,7 @@
       "n1",
       "kelurahan"
     ],
-    "id": 196
+    "id": 142
   },
   {
     "kategori": "Administrasi",
@@ -2171,7 +1592,7 @@
       "wali",
       "dokumen"
     ],
-    "id": 197
+    "id": 143
   },
   {
     "kategori": "Administrasi",
@@ -2182,7 +1603,7 @@
       "ktp",
       "dokumen"
     ],
-    "id": 198
+    "id": 144
   },
   {
     "kategori": "Dokumen Pernikahan",
@@ -2193,7 +1614,7 @@
       "kelurahan",
       "dokumen"
     ],
-    "id": 199
+    "id": 145
   },
   {
     "kategori": "Dokumen Pernikahan",
@@ -2204,7 +1625,7 @@
       "janda",
       "duda"
     ],
-    "id": 200
+    "id": 146
   },
   {
     "kategori": "Dokumen Pernikahan",
@@ -2215,7 +1636,7 @@
       "janda",
       "duda"
     ],
-    "id": 201
+    "id": 147
   },
   {
     "kategori": "Dokumen Pernikahan",
@@ -2226,7 +1647,7 @@
       "nikah",
       "luar kecamatan"
     ],
-    "id": 202
+    "id": 148
   },
   {
     "kategori": "Dokumen Pernikahan",
@@ -2237,7 +1658,7 @@
       "21 tahun",
       "dokumen"
     ],
-    "id": 203
+    "id": 149
   },
   {
     "kategori": "Dokumen Pernikahan",
@@ -2248,7 +1669,7 @@
       "pengadilan",
       "19 tahun"
     ],
-    "id": 204
+    "id": 150
   },
   {
     "kategori": "Dokumen Pernikahan",
@@ -2259,7 +1680,7 @@
       "pengadilan",
       "dokumen"
     ],
-    "id": 205
+    "id": 151
   },
   {
     "kategori": "Dokumen Pernikahan",
@@ -2271,7 +1692,7 @@
       "izin",
       "dokumen"
     ],
-    "id": 206
+    "id": 152
   },
   {
     "kategori": "Dokumen Pernikahan",
@@ -2282,7 +1703,7 @@
       "perkawinan campuran",
       "dokumen"
     ],
-    "id": 207
+    "id": 153
   },
   {
     "kategori": "Prosedur",
@@ -2293,7 +1714,7 @@
       "pendaftaran",
       "kua"
     ],
-    "id": 208
+    "id": 154
   },
   {
     "kategori": "Prosedur",
@@ -2304,7 +1725,7 @@
       "pendaftaran",
       "nikah"
     ],
-    "id": 209
+    "id": 155
   },
   {
     "kategori": "Prosedur",
@@ -2315,7 +1736,7 @@
       "kua",
       "pendaftaran"
     ],
-    "id": 210
+    "id": 156
   },
   {
     "kategori": "Prosedur",
@@ -2326,7 +1747,7 @@
       "simkah",
       "kua"
     ],
-    "id": 211
+    "id": 157
   },
   {
     "kategori": "Prosedur",
@@ -2337,7 +1758,7 @@
       "lengkap",
       "kua"
     ],
-    "id": 212
+    "id": 158
   },
   {
     "kategori": "Prosedur",
@@ -2348,7 +1769,7 @@
       "kua",
       "akad"
     ],
-    "id": 213
+    "id": 159
   },
   {
     "kategori": "Prosedur",
@@ -2359,7 +1780,7 @@
       "pendaftaran",
       "kua"
     ],
-    "id": 214
+    "id": 160
   },
   {
     "kategori": "Prosedur",
@@ -2370,7 +1791,7 @@
       "pendaftaran",
       "kua"
     ],
-    "id": 215
+    "id": 161
   },
   {
     "kategori": "Prosedur",
@@ -2381,7 +1802,7 @@
       "akad",
       "kua"
     ],
-    "id": 216
+    "id": 162
   },
   {
     "kategori": "SIMKAH",
@@ -2392,7 +1813,7 @@
       "aplikasi",
       "nikah"
     ],
-    "id": 217
+    "id": 163
   },
   {
     "kategori": "SIMKAH",
@@ -2403,7 +1824,7 @@
       "daftar nikah",
       "online"
     ],
-    "id": 218
+    "id": 164
   },
   {
     "kategori": "SIMKAH",
@@ -2414,7 +1835,7 @@
       "akun",
       "pendaftaran"
     ],
-    "id": 219
+    "id": 165
   },
   {
     "kategori": "SIMKAH",
@@ -2425,7 +1846,7 @@
       "data",
       "calon pengantin"
     ],
-    "id": 220
+    "id": 166
   },
   {
     "kategori": "SIMKAH",
@@ -2436,7 +1857,7 @@
       "upload",
       "dokumen"
     ],
-    "id": 221
+    "id": 167
   },
   {
     "kategori": "SIMKAH",
@@ -2447,7 +1868,7 @@
       "verifikasi",
       "kua"
     ],
-    "id": 222
+    "id": 168
   },
   {
     "kategori": "SIMKAH",
@@ -2458,7 +1879,7 @@
       "koreksi",
       "data"
     ],
-    "id": 223
+    "id": 169
   },
   {
     "kategori": "SIMKAH",
@@ -2469,7 +1890,7 @@
       "bukti pendaftaran",
       "dokumen"
     ],
-    "id": 224
+    "id": 170
   },
   {
     "kategori": "SIMKAH",
@@ -2480,7 +1901,7 @@
       "luar wilayah",
       "rekomendasi"
     ],
-    "id": 225
+    "id": 171
   },
   {
     "kategori": "Pendaftaran Langsung KUA",
@@ -2491,7 +1912,7 @@
       "kua",
       "nikah"
     ],
-    "id": 226
+    "id": 172
   },
   {
     "kategori": "Pendaftaran Langsung KUA",
@@ -2502,7 +1923,7 @@
       "dokumen",
       "kua"
     ],
-    "id": 227
+    "id": 173
   },
   {
     "kategori": "Pendaftaran Langsung KUA",
@@ -2513,7 +1934,7 @@
       "hadir",
       "kua"
     ],
-    "id": 228
+    "id": 174
   },
   {
     "kategori": "Pendaftaran Langsung KUA",
@@ -2524,7 +1945,7 @@
       "lengkap",
       "kua"
     ],
-    "id": 229
+    "id": 175
   },
   {
     "kategori": "Pendaftaran Langsung KUA",
@@ -2535,7 +1956,7 @@
       "daftar nikah",
       "kua"
     ],
-    "id": 230
+    "id": 176
   },
   {
     "kategori": "Pendaftaran Langsung KUA",
@@ -2546,7 +1967,7 @@
       "kua",
       "nikah"
     ],
-    "id": 231
+    "id": 177
   },
   {
     "kategori": "Pendaftaran Langsung KUA",
@@ -2557,7 +1978,7 @@
       "pemeriksaan",
       "kua"
     ],
-    "id": 232
+    "id": 178
   },
   {
     "kategori": "Pendaftaran Langsung KUA",
@@ -2568,7 +1989,7 @@
       "kua",
       "rekomendasi"
     ],
-    "id": 233
+    "id": 179
   },
   {
     "kategori": "Pendaftaran Langsung KUA",
@@ -2579,7 +2000,7 @@
       "kua",
       "pnbp"
     ],
-    "id": 234
+    "id": 180
   },
   {
     "kategori": "Pernikahan di Luar KUA",
@@ -2590,7 +2011,7 @@
       "akad",
       "pma 30 2024"
     ],
-    "id": 235
+    "id": 181
   },
   {
     "kategori": "Pernikahan di Luar KUA",
@@ -2601,7 +2022,7 @@
       "akad",
       "luar kua"
     ],
-    "id": 236
+    "id": 182
   },
   {
     "kategori": "Pernikahan di Luar KUA",
@@ -2612,7 +2033,7 @@
       "akad",
       "pencatatan"
     ],
-    "id": 237
+    "id": 183
   },
   {
     "kategori": "Pernikahan di Luar KUA",
@@ -2623,7 +2044,7 @@
       "akad",
       "luar kua"
     ],
-    "id": 238
+    "id": 184
   },
   {
     "kategori": "Pernikahan di Luar KUA",
@@ -2634,7 +2055,7 @@
       "luar kua",
       "pnbp"
     ],
-    "id": 239
+    "id": 185
   },
   {
     "kategori": "Pernikahan di Luar KUA",
@@ -2645,7 +2066,7 @@
       "pnbp",
       "luar kua"
     ],
-    "id": 240
+    "id": 186
   },
   {
     "kategori": "Pernikahan di Luar KUA",
@@ -2656,7 +2077,7 @@
       "tidak mampu",
       "pma 14 2024"
     ],
-    "id": 241
+    "id": 187
   },
   {
     "kategori": "Pernikahan di Luar KUA",
@@ -2667,7 +2088,7 @@
       "syarat",
       "pnbp"
     ],
-    "id": 242
+    "id": 188
   },
   {
     "kategori": "Pernikahan di Luar KUA",
@@ -2678,7 +2099,7 @@
       "sponsor",
       "pnbp"
     ],
-    "id": 243
+    "id": 189
   },
   {
     "kategori": "Biaya & PNBP",
@@ -2690,7 +2111,7 @@
       "kua",
       "gratis"
     ],
-    "id": 244
+    "id": 190
   },
   {
     "kategori": "Biaya & PNBP",
@@ -2701,7 +2122,7 @@
       "600000",
       "luar kua"
     ],
-    "id": 245
+    "id": 191
   },
   {
     "kategori": "Biaya & PNBP",
@@ -2712,7 +2133,7 @@
       "pembayaran",
       "penghulu"
     ],
-    "id": 246
+    "id": 192
   },
   {
     "kategori": "Biaya & PNBP",
@@ -2723,7 +2144,7 @@
       "pnbp",
       "tarif"
     ],
-    "id": 247
+    "id": 193
   },
   {
     "kategori": "Biaya & PNBP",
@@ -2734,7 +2155,7 @@
       "tarif nol",
       "pma 14"
     ],
-    "id": 248
+    "id": 194
   },
   {
     "kategori": "Biaya & PNBP",
@@ -2745,7 +2166,7 @@
       "tarif nol",
       "dokumen"
     ],
-    "id": 249
+    "id": 195
   },
   {
     "kategori": "Biaya & PNBP",
@@ -2756,7 +2177,7 @@
       "tarif nol",
       "bencana"
     ],
-    "id": 250
+    "id": 196
   },
   {
     "kategori": "Biaya & PNBP",
@@ -2767,7 +2188,7 @@
       "sponsor",
       "tarif"
     ],
-    "id": 251
+    "id": 197
   },
   {
     "kategori": "Biaya & PNBP",
@@ -2778,7 +2199,7 @@
       "tarif nol",
       "pnbp"
     ],
-    "id": 252
+    "id": 198
   },
   {
     "kategori": "Waktu Pendaftaran",
@@ -2789,7 +2210,7 @@
       "pendaftaran",
       "akad"
     ],
-    "id": 253
+    "id": 199
   },
   {
     "kategori": "Waktu Pendaftaran",
@@ -2800,7 +2221,7 @@
       "dispensasi",
       "kua"
     ],
-    "id": 254
+    "id": 200
   },
   {
     "kategori": "Waktu Pendaftaran",
@@ -2811,7 +2232,7 @@
       "kepala kua",
       "10 hari"
     ],
-    "id": 255
+    "id": 201
   },
   {
     "kategori": "Waktu Pendaftaran",
@@ -2822,7 +2243,7 @@
       "perhitungan",
       "pendaftaran"
     ],
-    "id": 256
+    "id": 202
   },
   {
     "kategori": "Waktu Pendaftaran",
@@ -2834,7 +2255,7 @@
       "minggu",
       "kua"
     ],
-    "id": 257
+    "id": 203
   },
   {
     "kategori": "Waktu Pendaftaran",
@@ -2845,7 +2266,7 @@
       "akad",
       "kua"
     ],
-    "id": 258
+    "id": 204
   },
   {
     "kategori": "Waktu Pendaftaran",
@@ -2856,7 +2277,7 @@
       "pendaftaran",
       "kua"
     ],
-    "id": 259
+    "id": 205
   },
   {
     "kategori": "Waktu Pendaftaran",
@@ -2867,7 +2288,7 @@
       "akad",
       "kua"
     ],
-    "id": 260
+    "id": 206
   },
   {
     "kategori": "Waktu Pendaftaran",
@@ -2878,7 +2299,7 @@
       "terlambat",
       "pendaftaran"
     ],
-    "id": 261
+    "id": 207
   },
   {
     "kategori": "Rekomendasi Nikah",
@@ -2889,7 +2310,7 @@
       "luar kecamatan",
       "dokumen"
     ],
-    "id": 262
+    "id": 208
   },
   {
     "kategori": "Rekomendasi Nikah",
@@ -2900,7 +2321,7 @@
       "luar wilayah",
       "kua"
     ],
-    "id": 263
+    "id": 209
   },
   {
     "kategori": "Rekomendasi Nikah",
@@ -2911,7 +2332,7 @@
       "kua asal",
       "dokumen"
     ],
-    "id": 264
+    "id": 210
   },
   {
     "kategori": "Rekomendasi Nikah",
@@ -2922,7 +2343,7 @@
       "surat pengantar",
       "beda"
     ],
-    "id": 265
+    "id": 211
   },
   {
     "kategori": "Rekomendasi Nikah",
@@ -2933,7 +2354,7 @@
       "domisili",
       "kua"
     ],
-    "id": 266
+    "id": 212
   },
   {
     "kategori": "Rekomendasi Nikah",
@@ -2944,7 +2365,7 @@
       "kua tujuan",
       "prosedur"
     ],
-    "id": 267
+    "id": 213
   },
   {
     "kategori": "Rekomendasi Nikah",
@@ -2955,7 +2376,7 @@
       "isi",
       "nikah"
     ],
-    "id": 268
+    "id": 214
   },
   {
     "kategori": "Rekomendasi Nikah",
@@ -2966,7 +2387,7 @@
       "calon pengantin",
       "kua"
     ],
-    "id": 269
+    "id": 215
   },
   {
     "kategori": "Rekomendasi Nikah",
@@ -2977,7 +2398,7 @@
       "rekomendasi",
       "kua"
     ],
-    "id": 270
+    "id": 216
   },
   {
     "kategori": "Pernikahan di Luar Wilayah",
@@ -2988,7 +2409,7 @@
       "domisili",
       "kua"
     ],
-    "id": 271
+    "id": 217
   },
   {
     "kategori": "Pernikahan di Luar Wilayah",
@@ -2999,7 +2420,7 @@
       "luar kecamatan",
       "rekomendasi"
     ],
-    "id": 272
+    "id": 218
   },
   {
     "kategori": "Pernikahan di Luar Wilayah",
@@ -3010,7 +2431,7 @@
       "akad",
       "kua"
     ],
-    "id": 273
+    "id": 219
   },
   {
     "kategori": "Pernikahan di Luar Wilayah",
@@ -3021,7 +2442,7 @@
       "rekomendasi",
       "calon pengantin"
     ],
-    "id": 274
+    "id": 220
   },
   {
     "kategori": "Pernikahan di Luar Wilayah",
@@ -3032,7 +2453,7 @@
       "rekomendasi",
       "kua"
     ],
-    "id": 275
+    "id": 221
   },
   {
     "kategori": "Pernikahan di Luar Wilayah",
@@ -3043,7 +2464,7 @@
       "warga luar",
       "kua"
     ],
-    "id": 276
+    "id": 222
   },
   {
     "kategori": "Pernikahan di Luar Wilayah",
@@ -3054,7 +2475,7 @@
       "persiapan",
       "rekomendasi"
     ],
-    "id": 277
+    "id": 223
   },
   {
     "kategori": "Pernikahan di Luar Wilayah",
@@ -3065,7 +2486,7 @@
       "luar kecamatan",
       "luar kua"
     ],
-    "id": 278
+    "id": 224
   },
   {
     "kategori": "Pernikahan di Luar Wilayah",
@@ -3076,7 +2497,7 @@
       "lokasi",
       "kua tujuan"
     ],
-    "id": 279
+    "id": 225
   },
   {
     "kategori": "TNI/Polri",
@@ -3088,7 +2509,7 @@
       "dokumen",
       "nikah"
     ],
-    "id": 280
+    "id": 226
   },
   {
     "kategori": "TNI/Polri",
@@ -3099,7 +2520,7 @@
       "izin",
       "dokumen"
     ],
-    "id": 281
+    "id": 227
   },
   {
     "kategori": "TNI/Polri",
@@ -3111,7 +2532,7 @@
       "dokumen",
       "kua"
     ],
-    "id": 282
+    "id": 228
   },
   {
     "kategori": "TNI/Polri",
@@ -3123,7 +2544,7 @@
       "kua",
       "administrasi"
     ],
-    "id": 283
+    "id": 229
   },
   {
     "kategori": "TNI/Polri",
@@ -3134,7 +2555,7 @@
       "izin kesatuan",
       "administrasi"
     ],
-    "id": 284
+    "id": 230
   },
   {
     "kategori": "TNI/Polri",
@@ -3146,7 +2567,7 @@
       "dokumen",
       "syarat"
     ],
-    "id": 285
+    "id": 231
   },
   {
     "kategori": "TNI/Polri",
@@ -3158,7 +2579,7 @@
       "polri",
       "pengadilan"
     ],
-    "id": 286
+    "id": 232
   },
   {
     "kategori": "TNI/Polri",
@@ -3170,7 +2591,7 @@
       "kua",
       "izin"
     ],
-    "id": 287
+    "id": 233
   },
   {
     "kategori": "TNI/Polri",
@@ -3182,7 +2603,7 @@
       "polri",
       "jadwal"
     ],
-    "id": 288
+    "id": 234
   },
   {
     "kategori": "WNA & Perkawinan Campuran",
@@ -3193,7 +2614,7 @@
       "wni",
       "perkawinan campuran"
     ],
-    "id": 289
+    "id": 235
   },
   {
     "kategori": "WNA & Perkawinan Campuran",
@@ -3205,7 +2626,7 @@
       "kedutaan",
       "nikah"
     ],
-    "id": 290
+    "id": 236
   },
   {
     "kategori": "WNA & Perkawinan Campuran",
@@ -3216,7 +2637,7 @@
       "kedutaan",
       "dokumen"
     ],
-    "id": 291
+    "id": 237
   },
   {
     "kategori": "WNA & Perkawinan Campuran",
@@ -3227,7 +2648,7 @@
       "status perkawinan",
       "dokumen"
     ],
-    "id": 292
+    "id": 238
   },
   {
     "kategori": "WNA & Perkawinan Campuran",
@@ -3238,7 +2659,7 @@
       "terjemahan",
       "dokumen"
     ],
-    "id": 293
+    "id": 239
   },
   {
     "kategori": "WNA & Perkawinan Campuran",
@@ -3249,7 +2670,7 @@
       "paspor",
       "identitas"
     ],
-    "id": 294
+    "id": 240
   },
   {
     "kategori": "WNA & Perkawinan Campuran",
@@ -3260,7 +2681,7 @@
       "wna",
       "wni"
     ],
-    "id": 295
+    "id": 241
   },
   {
     "kategori": "WNA & Perkawinan Campuran",
@@ -3271,7 +2692,7 @@
       "legalisasi",
       "terjemahan"
     ],
-    "id": 296
+    "id": 242
   },
   {
     "kategori": "WNA & Perkawinan Campuran",
@@ -3282,7 +2703,7 @@
       "pemeriksaan",
       "kua"
     ],
-    "id": 297
+    "id": 243
   },
   {
     "kategori": "Dispensasi Nikah",
@@ -3293,7 +2714,7 @@
       "kawin",
       "pengadilan"
     ],
-    "id": 298
+    "id": 244
   },
   {
     "kategori": "Dispensasi Nikah",
@@ -3304,7 +2725,7 @@
       "19 tahun",
       "pengadilan"
     ],
-    "id": 299
+    "id": 245
   },
   {
     "kategori": "Dispensasi Nikah",
@@ -3315,7 +2736,7 @@
       "kua",
       "pengadilan"
     ],
-    "id": 300
+    "id": 246
   },
   {
     "kategori": "Dispensasi Nikah",
@@ -3326,7 +2747,7 @@
       "izin orang tua",
       "usia"
     ],
-    "id": 301
+    "id": 247
   },
   {
     "kategori": "Dispensasi Nikah",
@@ -3337,7 +2758,7 @@
       "dispensasi",
       "usia"
     ],
-    "id": 302
+    "id": 248
   },
   {
     "kategori": "Dispensasi Nikah",
@@ -3348,7 +2769,7 @@
       "pengadilan",
       "izin"
     ],
-    "id": 303
+    "id": 249
   },
   {
     "kategori": "Dispensasi Nikah",
@@ -3359,7 +2780,7 @@
       "penetapan",
       "kua"
     ],
-    "id": 304
+    "id": 250
   },
   {
     "kategori": "Dispensasi Nikah",
@@ -3370,7 +2791,7 @@
       "syarat",
       "perkawinan"
     ],
-    "id": 305
+    "id": 251
   },
   {
     "kategori": "Dispensasi Nikah",
@@ -3381,7 +2802,7 @@
       "dispensasi",
       "pengadilan"
     ],
-    "id": 306
+    "id": 252
   },
   {
     "kategori": "Pencatatan Nikah",
@@ -3392,7 +2813,7 @@
       "perkawinan",
       "administrasi"
     ],
-    "id": 307
+    "id": 253
   },
   {
     "kategori": "Pencatatan Nikah",
@@ -3403,7 +2824,7 @@
       "pencatatan",
       "umat islam"
     ],
-    "id": 308
+    "id": 254
   },
   {
     "kategori": "Pencatatan Nikah",
@@ -3414,7 +2835,7 @@
       "pencatatan",
       "produk layanan"
     ],
-    "id": 309
+    "id": 255
   },
   {
     "kategori": "Pencatatan Nikah",
@@ -3425,7 +2846,7 @@
       "pencatatan",
       "buku nikah"
     ],
-    "id": 310
+    "id": 256
   },
   {
     "kategori": "Pencatatan Nikah",
@@ -3436,7 +2857,7 @@
       "dokumen",
       "kua"
     ],
-    "id": 311
+    "id": 257
   },
   {
     "kategori": "Pencatatan Nikah",
@@ -3447,7 +2868,7 @@
       "buku nikah",
       "itsbat"
     ],
-    "id": 312
+    "id": 258
   },
   {
     "kategori": "Pencatatan Nikah",
@@ -3458,7 +2879,7 @@
       "pengadilan agama",
       "khi"
     ],
-    "id": 313
+    "id": 259
   },
   {
     "kategori": "Pencatatan Nikah",
@@ -3469,7 +2890,7 @@
       "pemohon",
       "khi"
     ],
-    "id": 314
+    "id": 260
   },
   {
     "kategori": "Pencatatan Nikah",
@@ -3480,7 +2901,7 @@
       "kua",
       "pengadilan"
     ],
-    "id": 315
+    "id": 261
   },
   {
     "kategori": "Buku Nikah",
@@ -3491,7 +2912,7 @@
       "dokumen",
       "kua"
     ],
-    "id": 316
+    "id": 262
   },
   {
     "kategori": "Buku Nikah",
@@ -3502,7 +2923,7 @@
       "penyerahan",
       "kua"
     ],
-    "id": 317
+    "id": 263
   },
   {
     "kategori": "Buku Nikah",
@@ -3513,7 +2934,7 @@
       "bukti",
       "perkawinan"
     ],
-    "id": 318
+    "id": 264
   },
   {
     "kategori": "Buku Nikah",
@@ -3524,7 +2945,7 @@
       "hilang",
       "pengganti"
     ],
-    "id": 319
+    "id": 265
   },
   {
     "kategori": "Buku Nikah",
@@ -3535,7 +2956,7 @@
       "rusak",
       "pengganti"
     ],
-    "id": 320
+    "id": 266
   },
   {
     "kategori": "Buku Nikah",
@@ -3546,7 +2967,7 @@
       "dokumen",
       "pengamanan"
     ],
-    "id": 321
+    "id": 267
   },
   {
     "kategori": "Buku Nikah",
@@ -3557,7 +2978,7 @@
       "buku nikah",
       "pma 30 2024"
     ],
-    "id": 322
+    "id": 268
   },
   {
     "kategori": "Buku Nikah",
@@ -3568,7 +2989,7 @@
       "koreksi",
       "perubahan data"
     ],
-    "id": 323
+    "id": 269
   },
   {
     "kategori": "Buku Nikah",
@@ -3579,7 +3000,7 @@
       "verifikasi",
       "nomor"
     ],
-    "id": 324
+    "id": 270
   },
   {
     "kategori": "Kartu Nikah Digital",
@@ -3590,7 +3011,7 @@
       "dokumen",
       "digital"
     ],
-    "id": 325
+    "id": 271
   },
   {
     "kategori": "Kartu Nikah Digital",
@@ -3601,7 +3022,7 @@
       "buku nikah",
       "perbedaan"
     ],
-    "id": 326
+    "id": 272
   },
   {
     "kategori": "Kartu Nikah Digital",
@@ -3612,7 +3033,7 @@
       "buku nikah",
       "fungsi"
     ],
-    "id": 327
+    "id": 273
   },
   {
     "kategori": "Kartu Nikah Digital",
@@ -3623,7 +3044,7 @@
       "kua",
       "layanan digital"
     ],
-    "id": 328
+    "id": 274
   },
   {
     "kategori": "Kartu Nikah Digital",
@@ -3634,7 +3055,7 @@
       "kemenag",
       "layanan"
     ],
-    "id": 329
+    "id": 275
   },
   {
     "kategori": "Kartu Nikah Digital",
@@ -3645,7 +3066,7 @@
       "data",
       "koreksi"
     ],
-    "id": 330
+    "id": 276
   },
   {
     "kategori": "Kartu Nikah Digital",
@@ -3656,7 +3077,7 @@
       "salah data",
       "kua"
     ],
-    "id": 331
+    "id": 277
   },
   {
     "kategori": "Kartu Nikah Digital",
@@ -3667,7 +3088,7 @@
       "cetak",
       "layanan"
     ],
-    "id": 332
+    "id": 278
   },
   {
     "kategori": "Kartu Nikah Digital",
@@ -3678,7 +3099,7 @@
       "kua",
       "layanan"
     ],
-    "id": 333
+    "id": 279
   },
   {
     "kategori": "Perubahan Data",
@@ -3689,7 +3110,7 @@
       "buku nikah",
       "nama"
     ],
-    "id": 334
+    "id": 280
   },
   {
     "kategori": "Perubahan Data",
@@ -3700,7 +3121,7 @@
       "koreksi",
       "buku nikah"
     ],
-    "id": 335
+    "id": 281
   },
   {
     "kategori": "Perubahan Data",
@@ -3711,7 +3132,7 @@
       "perubahan data",
       "buku nikah"
     ],
-    "id": 336
+    "id": 282
   },
   {
     "kategori": "Perubahan Data",
@@ -3722,7 +3143,7 @@
       "dokumen",
       "koreksi"
     ],
-    "id": 337
+    "id": 283
   },
   {
     "kategori": "Perubahan Data",
@@ -3733,7 +3154,7 @@
       "kesalahan",
       "pma 30"
     ],
-    "id": 338
+    "id": 284
   },
   {
     "kategori": "Perubahan Data",
@@ -3744,7 +3165,7 @@
       "kua",
       "pma 30"
     ],
-    "id": 339
+    "id": 285
   },
   {
     "kategori": "Perubahan Data",
@@ -3755,7 +3176,7 @@
       "buku nikah",
       "data berbeda"
     ],
-    "id": 340
+    "id": 286
   },
   {
     "kategori": "Perubahan Data",
@@ -3766,7 +3187,7 @@
       "online",
       "kua"
     ],
-    "id": 341
+    "id": 287
   },
   {
     "kategori": "Perubahan Data",
@@ -3777,7 +3198,7 @@
       "dukcapil",
       "kua"
     ],
-    "id": 342
+    "id": 288
   },
   {
     "kategori": "Pembatalan Perkawinan",
@@ -3788,7 +3209,7 @@
       "perkawinan",
       "hukum"
     ],
-    "id": 343
+    "id": 289
   },
   {
     "kategori": "Pembatalan Perkawinan",
@@ -3799,7 +3220,7 @@
       "pengadilan",
       "kua"
     ],
-    "id": 344
+    "id": 290
   },
   {
     "kategori": "Pembatalan Perkawinan",
@@ -3810,7 +3231,7 @@
       "pembatalan",
       "kua"
     ],
-    "id": 345
+    "id": 291
   },
   {
     "kategori": "Pembatalan Perkawinan",
@@ -3821,7 +3242,7 @@
       "syarat",
       "pengadilan"
     ],
-    "id": 346
+    "id": 292
   },
   {
     "kategori": "Pembatalan Perkawinan",
@@ -3832,7 +3253,7 @@
       "perceraian",
       "perbedaan"
     ],
-    "id": 347
+    "id": 293
   },
   {
     "kategori": "Pembatalan Perkawinan",
@@ -3843,7 +3264,7 @@
       "pencatatan",
       "putusan"
     ],
-    "id": 348
+    "id": 294
   },
   {
     "kategori": "Pembatalan Perkawinan",
@@ -3854,7 +3275,7 @@
       "pembatalan",
       "pasal 70"
     ],
-    "id": 349
+    "id": 295
   },
   {
     "kategori": "Pembatalan Perkawinan",
@@ -3865,7 +3286,7 @@
       "keluarga",
       "pengadilan"
     ],
-    "id": 350
+    "id": 296
   },
   {
     "kategori": "Pembatalan Perkawinan",
@@ -3876,7 +3297,7 @@
       "pembatalan",
       "kua"
     ],
-    "id": 351
+    "id": 297
   },
   {
     "kategori": "Prosedur",
@@ -3887,7 +3308,7 @@
       "akad",
       "persyaratan"
     ],
-    "id": 352
+    "id": 298
   },
   {
     "kategori": "SIMKAH",
@@ -3898,7 +3319,7 @@
       "kendala",
       "bantuan"
     ],
-    "id": 353
+    "id": 299
   },
   {
     "kategori": "Pencatatan Nikah",
@@ -3909,6 +3330,2206 @@
       "keluarga",
       "kepastian hukum"
     ],
+    "id": 300
+  },
+  {
+    "kategori": "Jadwal Bulanan",
+    "pertanyaan": "Di bulan September 2026 ada jadwal nikah nggak? Berapa total jadwalnya?",
+    "jawaban": "Ya, ada. Berdasarkan data yang tersedia, pada bulan September 2026 tercatat total 48 jadwal akad nikah yang tersebar di 20 tanggal. Rincian tanggal yang ada jadwal: 4 September 2026 (Jumat: 1 jadwal), 5 September 2026 (Sabtu: 2 jadwal), 6 September 2026 (Minggu: 4 jadwal), 7 September 2026 (Senin: 2 jadwal), 8 September 2026 (Selasa: 1 jadwal), 9 September 2026 (Rabu: 1 jadwal), 11 September 2026 (Jumat: 1 jadwal), 13 September 2026 (Minggu: 4 jadwal), 14 September 2026 (Senin: 1 jadwal), 17 September 2026 (Kamis: 2 jadwal), 18 September 2026 (Jumat: 5 jadwal), 19 September 2026 (Sabtu: 4 jadwal), 20 September 2026 (Minggu: 4 jadwal), 22 September 2026 (Selasa: 1 jadwal), 25 September 2026 (Jumat: 1 jadwal), 26 September 2026 (Sabtu: 1 jadwal), 27 September 2026 (Minggu: 8 jadwal), 28 September 2026 (Senin: 2 jadwal), 29 September 2026 (Selasa: 2 jadwal), 30 September 2026 (Rabu: 1 jadwal). Tanggal yang masih kosong (0 jadwal, sebanyak 10 hari): 1 September 2026 (Selasa), 2 September 2026 (Rabu), 3 September 2026 (Kamis), 10 September 2026 (Kamis), 12 September 2026 (Sabtu), 15 September 2026 (Selasa), 16 September 2026 (Rabu), 21 September 2026 (Senin), 23 September 2026 (Rabu), 24 September 2026 (Kamis). Untuk kepastian jam akad, kuota, dan pendaftaran, silakan menghubungi KUA bersangkutan.",
+    "tags": [
+      "jadwal bulanan",
+      "bulan september",
+      "september 2026",
+      "ada jadwal nikah",
+      "total jadwal",
+      "tanggal kosong"
+    ],
+    "id": 301
+  },
+  {
+    "kategori": "Tanggal Kosong Bulanan",
+    "pertanyaan": "Tanggal berapa saja yang masih kosong atau tidak ada jadwal nikah di bulan September 2026?",
+    "jawaban": "Berdasarkan data bulan September 2026, terdapat 10 tanggal yang belum ada jadwal tercatat (0 jadwal), yaitu: 1 September 2026 (Selasa), 2 September 2026 (Rabu), 3 September 2026 (Kamis), 10 September 2026 (Kamis), 12 September 2026 (Sabtu), 15 September 2026 (Selasa), 16 September 2026 (Rabu), 21 September 2026 (Senin), 23 September 2026 (Rabu), 24 September 2026 (Kamis). Untuk memastikan ketersediaan slot pendaftaran pada tanggal tersebut, silakan menghubungi KUA bersangkutan.",
+    "tags": [
+      "tanggal kosong",
+      "jadwal kosong",
+      "bulan september",
+      "september 2026",
+      "masih kosong",
+      "0 jadwal"
+    ],
+    "id": 302
+  },
+  {
+    "kategori": "Jadwal Bulanan",
+    "pertanyaan": "Di bulan Oktober 2026 ada jadwal nikah nggak? Berapa total jadwalnya?",
+    "jawaban": "Ya, ada. Berdasarkan data yang tersedia, pada bulan Oktober 2026 tercatat total 49 jadwal akad nikah yang tersebar di 19 tanggal. Rincian tanggal yang ada jadwal: 2 Oktober 2026 (Jumat: 1 jadwal), 3 Oktober 2026 (Sabtu: 2 jadwal), 4 Oktober 2026 (Minggu: 11 jadwal), 5 Oktober 2026 (Senin: 2 jadwal), 7 Oktober 2026 (Rabu: 1 jadwal), 8 Oktober 2026 (Kamis: 1 jadwal), 9 Oktober 2026 (Jumat: 3 jadwal), 10 Oktober 2026 (Sabtu: 3 jadwal), 11 Oktober 2026 (Minggu: 4 jadwal), 14 Oktober 2026 (Rabu: 1 jadwal), 15 Oktober 2026 (Kamis: 1 jadwal), 17 Oktober 2026 (Sabtu: 3 jadwal), 18 Oktober 2026 (Minggu: 6 jadwal), 19 Oktober 2026 (Senin: 2 jadwal), 21 Oktober 2026 (Rabu: 1 jadwal), 24 Oktober 2026 (Sabtu: 1 jadwal), 25 Oktober 2026 (Minggu: 3 jadwal), 30 Oktober 2026 (Jumat: 2 jadwal), 31 Oktober 2026 (Sabtu: 1 jadwal). Tanggal yang masih kosong (0 jadwal, sebanyak 12 hari): 1 Oktober 2026 (Kamis), 6 Oktober 2026 (Selasa), 12 Oktober 2026 (Senin), 13 Oktober 2026 (Selasa), 16 Oktober 2026 (Jumat), 20 Oktober 2026 (Selasa), 22 Oktober 2026 (Kamis), 23 Oktober 2026 (Jumat), 26 Oktober 2026 (Senin), 27 Oktober 2026 (Selasa), 28 Oktober 2026 (Rabu), 29 Oktober 2026 (Kamis). Untuk kepastian jam akad, kuota, dan pendaftaran, silakan menghubungi KUA bersangkutan.",
+    "tags": [
+      "jadwal bulanan",
+      "bulan oktober",
+      "oktober 2026",
+      "ada jadwal nikah",
+      "total jadwal",
+      "tanggal kosong"
+    ],
+    "id": 303
+  },
+  {
+    "kategori": "Tanggal Kosong Bulanan",
+    "pertanyaan": "Tanggal berapa saja yang masih kosong atau tidak ada jadwal nikah di bulan Oktober 2026?",
+    "jawaban": "Berdasarkan data bulan Oktober 2026, terdapat 12 tanggal yang belum ada jadwal tercatat (0 jadwal), yaitu: 1 Oktober 2026 (Kamis), 6 Oktober 2026 (Selasa), 12 Oktober 2026 (Senin), 13 Oktober 2026 (Selasa), 16 Oktober 2026 (Jumat), 20 Oktober 2026 (Selasa), 22 Oktober 2026 (Kamis), 23 Oktober 2026 (Jumat), 26 Oktober 2026 (Senin), 27 Oktober 2026 (Selasa), 28 Oktober 2026 (Rabu), 29 Oktober 2026 (Kamis). Untuk memastikan ketersediaan slot pendaftaran pada tanggal tersebut, silakan menghubungi KUA bersangkutan.",
+    "tags": [
+      "tanggal kosong",
+      "jadwal kosong",
+      "bulan oktober",
+      "oktober 2026",
+      "masih kosong",
+      "0 jadwal"
+    ],
+    "id": 304
+  },
+  {
+    "kategori": "Jadwal Bulanan",
+    "pertanyaan": "Di bulan November 2026 ada jadwal nikah nggak? Berapa total jadwalnya?",
+    "jawaban": "Ya, ada. Berdasarkan data yang tersedia, pada bulan November 2026 tercatat total 41 jadwal akad nikah yang tersebar di 15 tanggal. Rincian tanggal yang ada jadwal: 1 November 2026 (Minggu: 5 jadwal), 2 November 2026 (Senin: 1 jadwal), 4 November 2026 (Rabu: 1 jadwal), 6 November 2026 (Jumat: 3 jadwal), 7 November 2026 (Sabtu: 7 jadwal), 8 November 2026 (Minggu: 4 jadwal), 9 November 2026 (Senin: 1 jadwal), 10 November 2026 (Selasa: 1 jadwal), 11 November 2026 (Rabu: 1 jadwal), 12 November 2026 (Kamis: 2 jadwal), 13 November 2026 (Jumat: 2 jadwal), 14 November 2026 (Sabtu: 1 jadwal), 15 November 2026 (Minggu: 6 jadwal), 16 November 2026 (Senin: 4 jadwal), 20 November 2026 (Jumat: 2 jadwal). Tanggal yang masih kosong (0 jadwal, sebanyak 5 hari): 3 November 2026 (Selasa), 5 November 2026 (Kamis), 17 November 2026 (Selasa), 18 November 2026 (Rabu), 19 November 2026 (Kamis). Untuk tanggal 21–30 November 2026 data belum tersedia, silakan menghubungi KUA bersangkutan secara langsung. Untuk kepastian jam akad, kuota, dan pendaftaran, silakan menghubungi KUA bersangkutan.",
+    "tags": [
+      "jadwal bulanan",
+      "bulan november",
+      "november 2026",
+      "ada jadwal nikah",
+      "total jadwal",
+      "tanggal kosong"
+    ],
+    "id": 305
+  },
+  {
+    "kategori": "Tanggal Kosong Bulanan",
+    "pertanyaan": "Tanggal berapa saja yang masih kosong atau tidak ada jadwal nikah di bulan November 2026?",
+    "jawaban": "Berdasarkan data bulan November 2026, terdapat 5 tanggal yang belum ada jadwal tercatat (0 jadwal), yaitu: 3 November 2026 (Selasa), 5 November 2026 (Kamis), 17 November 2026 (Selasa), 18 November 2026 (Rabu), 19 November 2026 (Kamis). Untuk tanggal 21–30 November 2026 data belum tersedia, silakan menghubungi KUA bersangkutan secara langsung. Untuk memastikan ketersediaan slot pendaftaran pada tanggal tersebut, silakan menghubungi KUA bersangkutan.",
+    "tags": [
+      "tanggal kosong",
+      "jadwal kosong",
+      "bulan november",
+      "november 2026",
+      "masih kosong",
+      "0 jadwal"
+    ],
+    "id": 306
+  },
+  {
+    "kategori": "Ringkasan Jadwal",
+    "pertanyaan": "Ada jadwal nikah bulan apa saja yang tersedia di data ini dan berapa total keseluruhannya?",
+    "jawaban": "Berdasarkan data yang tersedia, jadwal akad nikah tercatat untuk 3 bulan yaitu September 2026 (48 jadwal), Oktober 2026 (49 jadwal), dan November 2026 s/d tanggal 20 (41 jadwal), dengan total keseluruhan 138 jadwal akad nikah pada 54 tanggal terisi dan 27 tanggal kosong. Untuk bulan lain di luar periode tersebut atau pengecekan jadwal di atas tanggal 20 November 2026, data belum tersedia — silakan menghubungi KUA bersangkutan.",
+    "tags": [
+      "ringkasan jadwal",
+      "total jadwal",
+      "september 2026",
+      "oktober 2026",
+      "november 2026",
+      "cakupan data"
+    ],
+    "id": 307
+  },
+  {
+    "kategori": "Ringkasan Jadwal",
+    "pertanyaan": "Sepanjang September sampai November 2026, hari Sabtu atau Minggu mana saja yang masih kosong?",
+    "jawaban": "Berdasarkan data terdata (01 September – 20 November 2026), hanya ada 1 hari akhir pekan yang tercatat kosong (0 jadwal), yaitu Sabtu, 12 September 2026. Seluruh hari Sabtu lainnya dan semua hari Minggu hingga 15 November 2026 sudah memiliki jadwal akad. Untuk akhir pekan 21–22 November dan 28–29 November 2026 data belum tersedia, silakan menghubungi KUA bersangkutan.",
+    "tags": [
+      "akhir pekan",
+      "sabtu kosong",
+      "minggu kosong",
+      "weekend",
+      "12 september 2026",
+      "ketersediaan"
+    ],
+    "id": 308
+  },
+  {
+    "kategori": "Informasi KUA & Fallback",
+    "pertanyaan": "Apakah ada informasi jam akad, lokasi gedung, kuota slot, atau perbedaan jadwal antar KUA (Cilincing, Kelapa Gading, Koja)?",
+    "jawaban": "Data jadwal yang tersedia saat ini hanya memuat tanggal dan jumlah jadwal akad per hari, belum mencakup jam pelaksanaan akad, sisa kuota penghulu, alamat lokasi, maupun pemisahan data yang berbeda antar KUA Cilincing, Kelapa Gading, dan Koja. Untuk informasi jam, lokasi, dan kepastian slot di KUA tujuan, silakan menghubungi KUA bersangkutan secara langsung.",
+    "tags": [
+      "jam akad",
+      "kuota slot",
+      "cilincing",
+      "kelapa gading",
+      "koja",
+      "hubungi kua",
+      "lokasi akad"
+    ],
+    "id": 309
+  },
+  {
+    "kategori": "Informasi KUA & Fallback",
+    "pertanyaan": "Bagaimana jika jadwal nikah untuk tanggal, bulan, atau KUA yang saya cari tidak ada datanya?",
+    "jawaban": "Jika jadwal akad nikah untuk tanggal, bulan, atau wilayah KUA yang Anda cari tidak ditemukan dalam data yang tersedia, silakan menghubungi KUA bersangkutan secara langsung agar mendapatkan informasi jadwal dan ketersediaan slot terbaru.",
+    "tags": [
+      "tidak ada data",
+      "data tidak ditemukan",
+      "hubungi kua",
+      "fallback",
+      "cek jadwal",
+      "kua bersangkutan"
+    ],
+    "id": 310
+  },
+  {
+    "kategori": "Bulan Tanpa Data",
+    "pertanyaan": "Di bulan Januari 2026 ada jadwal nikah nggak? Berapa total jadwalnya?",
+    "jawaban": "Mohon maaf, data jadwal akad nikah untuk bulan Januari 2026 belum tersedia di sistem (data saat ini hanya mencakup September, Oktober, hingga 20 November 2026). Silakan menghubungi KUA bersangkutan secara langsung untuk menanyakan ketersediaan jadwal pada bulan Januari 2026.",
+    "tags": [
+      "tidak ada data",
+      "hubungi kua",
+      "bulan januari",
+      "januari 2026",
+      "jadwal bulanan",
+      "belum tersedia"
+    ],
+    "id": 311
+  },
+  {
+    "kategori": "Bulan Tanpa Data",
+    "pertanyaan": "Di bulan Februari 2026 ada jadwal nikah nggak? Berapa total jadwalnya?",
+    "jawaban": "Mohon maaf, data jadwal akad nikah untuk bulan Februari 2026 belum tersedia di sistem (data saat ini hanya mencakup September, Oktober, hingga 20 November 2026). Silakan menghubungi KUA bersangkutan secara langsung untuk menanyakan ketersediaan jadwal pada bulan Februari 2026.",
+    "tags": [
+      "tidak ada data",
+      "hubungi kua",
+      "bulan februari",
+      "februari 2026",
+      "jadwal bulanan",
+      "belum tersedia"
+    ],
+    "id": 312
+  },
+  {
+    "kategori": "Bulan Tanpa Data",
+    "pertanyaan": "Di bulan Maret 2026 ada jadwal nikah nggak? Berapa total jadwalnya?",
+    "jawaban": "Mohon maaf, data jadwal akad nikah untuk bulan Maret 2026 belum tersedia di sistem (data saat ini hanya mencakup September, Oktober, hingga 20 November 2026). Silakan menghubungi KUA bersangkutan secara langsung untuk menanyakan ketersediaan jadwal pada bulan Maret 2026.",
+    "tags": [
+      "tidak ada data",
+      "hubungi kua",
+      "bulan maret",
+      "maret 2026",
+      "jadwal bulanan",
+      "belum tersedia"
+    ],
+    "id": 313
+  },
+  {
+    "kategori": "Bulan Tanpa Data",
+    "pertanyaan": "Di bulan April 2026 ada jadwal nikah nggak? Berapa total jadwalnya?",
+    "jawaban": "Mohon maaf, data jadwal akad nikah untuk bulan April 2026 belum tersedia di sistem (data saat ini hanya mencakup September, Oktober, hingga 20 November 2026). Silakan menghubungi KUA bersangkutan secara langsung untuk menanyakan ketersediaan jadwal pada bulan April 2026.",
+    "tags": [
+      "tidak ada data",
+      "hubungi kua",
+      "bulan april",
+      "april 2026",
+      "jadwal bulanan",
+      "belum tersedia"
+    ],
+    "id": 314
+  },
+  {
+    "kategori": "Bulan Tanpa Data",
+    "pertanyaan": "Di bulan Mei 2026 ada jadwal nikah nggak? Berapa total jadwalnya?",
+    "jawaban": "Mohon maaf, data jadwal akad nikah untuk bulan Mei 2026 belum tersedia di sistem (data saat ini hanya mencakup September, Oktober, hingga 20 November 2026). Silakan menghubungi KUA bersangkutan secara langsung untuk menanyakan ketersediaan jadwal pada bulan Mei 2026.",
+    "tags": [
+      "tidak ada data",
+      "hubungi kua",
+      "bulan mei",
+      "mei 2026",
+      "jadwal bulanan",
+      "belum tersedia"
+    ],
+    "id": 315
+  },
+  {
+    "kategori": "Bulan Tanpa Data",
+    "pertanyaan": "Di bulan Juni 2026 ada jadwal nikah nggak? Berapa total jadwalnya?",
+    "jawaban": "Mohon maaf, data jadwal akad nikah untuk bulan Juni 2026 belum tersedia di sistem (data saat ini hanya mencakup September, Oktober, hingga 20 November 2026). Silakan menghubungi KUA bersangkutan secara langsung untuk menanyakan ketersediaan jadwal pada bulan Juni 2026.",
+    "tags": [
+      "tidak ada data",
+      "hubungi kua",
+      "bulan juni",
+      "juni 2026",
+      "jadwal bulanan",
+      "belum tersedia"
+    ],
+    "id": 316
+  },
+  {
+    "kategori": "Bulan Tanpa Data",
+    "pertanyaan": "Di bulan Juli 2026 ada jadwal nikah nggak? Berapa total jadwalnya?",
+    "jawaban": "Mohon maaf, data jadwal akad nikah untuk bulan Juli 2026 belum tersedia di sistem (data saat ini hanya mencakup September, Oktober, hingga 20 November 2026). Silakan menghubungi KUA bersangkutan secara langsung untuk menanyakan ketersediaan jadwal pada bulan Juli 2026.",
+    "tags": [
+      "tidak ada data",
+      "hubungi kua",
+      "bulan juli",
+      "juli 2026",
+      "jadwal bulanan",
+      "belum tersedia"
+    ],
+    "id": 317
+  },
+  {
+    "kategori": "Bulan Tanpa Data",
+    "pertanyaan": "Di bulan Agustus 2026 ada jadwal nikah nggak? Berapa total jadwalnya?",
+    "jawaban": "Mohon maaf, data jadwal akad nikah untuk bulan Agustus 2026 belum tersedia di sistem (data saat ini hanya mencakup September, Oktober, hingga 20 November 2026). Silakan menghubungi KUA bersangkutan secara langsung untuk menanyakan ketersediaan jadwal pada bulan Agustus 2026.",
+    "tags": [
+      "tidak ada data",
+      "hubungi kua",
+      "bulan agustus",
+      "agustus 2026",
+      "jadwal bulanan",
+      "belum tersedia"
+    ],
+    "id": 318
+  },
+  {
+    "kategori": "Bulan Tanpa Data",
+    "pertanyaan": "Di bulan Desember 2026 ada jadwal nikah nggak? Berapa total jadwalnya?",
+    "jawaban": "Mohon maaf, data jadwal akad nikah untuk bulan Desember 2026 belum tersedia di sistem (data saat ini hanya mencakup September, Oktober, hingga 20 November 2026). Silakan menghubungi KUA bersangkutan secara langsung untuk menanyakan ketersediaan jadwal pada bulan Desember 2026.",
+    "tags": [
+      "tidak ada data",
+      "hubungi kua",
+      "bulan desember",
+      "desember 2026",
+      "jadwal bulanan",
+      "belum tersedia"
+    ],
+    "id": 319
+  },
+  {
+    "kategori": "Jadwal Mingguan",
+    "pertanyaan": "Jadwal minggu tanggal 1 September 2026 sampai 6 September 2026 ada berapa total jadwal dan ada tanggal yang kosong nggak?",
+    "jawaban": "Berdasarkan data pada rentang 1 September 2026 sampai 6 September 2026, terdapat total 7 jadwal akad nikah di 3 hari terisi: Jumat 4 September 2026 (1 jadwal), Sabtu 5 September 2026 (2 jadwal), Minggu 6 September 2026 (4 jadwal). Hari yang masih kosong (0 jadwal, sebanyak 3 hari): Selasa 1 September 2026, Rabu 2 September 2026, Kamis 3 September 2026. Untuk kepastian ketersediaan jam dan slot pendaftaran, silakan menghubungi KUA bersangkutan.",
+    "tags": [
+      "jadwal mingguan",
+      "rentang tanggal",
+      "berapa jadwal",
+      "ada yang kosong",
+      "01-09-2026",
+      "06-09-2026",
+      "1-6 september 2026",
+      "september 2026"
+    ],
+    "id": 320
+  },
+  {
+    "kategori": "Jadwal Mingguan",
+    "pertanyaan": "Jadwal minggu tanggal 7 September 2026 sampai 13 September 2026 ada berapa total jadwal dan ada tanggal yang kosong nggak?",
+    "jawaban": "Berdasarkan data pada rentang 7 September 2026 sampai 13 September 2026, terdapat total 9 jadwal akad nikah di 5 hari terisi: Senin 7 September 2026 (2 jadwal), Selasa 8 September 2026 (1 jadwal), Rabu 9 September 2026 (1 jadwal), Jumat 11 September 2026 (1 jadwal), Minggu 13 September 2026 (4 jadwal). Hari yang masih kosong (0 jadwal, sebanyak 2 hari): Kamis 10 September 2026, Sabtu 12 September 2026. Untuk kepastian ketersediaan jam dan slot pendaftaran, silakan menghubungi KUA bersangkutan.",
+    "tags": [
+      "jadwal mingguan",
+      "rentang tanggal",
+      "berapa jadwal",
+      "ada yang kosong",
+      "07-09-2026",
+      "13-09-2026",
+      "7-13 september 2026",
+      "september 2026"
+    ],
+    "id": 321
+  },
+  {
+    "kategori": "Jadwal Mingguan",
+    "pertanyaan": "Jadwal minggu tanggal 14 September 2026 sampai 20 September 2026 ada berapa total jadwal dan ada tanggal yang kosong nggak?",
+    "jawaban": "Berdasarkan data pada rentang 14 September 2026 sampai 20 September 2026, terdapat total 16 jadwal akad nikah di 5 hari terisi: Senin 14 September 2026 (1 jadwal), Kamis 17 September 2026 (2 jadwal), Jumat 18 September 2026 (5 jadwal), Sabtu 19 September 2026 (4 jadwal), Minggu 20 September 2026 (4 jadwal). Hari yang masih kosong (0 jadwal, sebanyak 2 hari): Selasa 15 September 2026, Rabu 16 September 2026. Untuk kepastian ketersediaan jam dan slot pendaftaran, silakan menghubungi KUA bersangkutan.",
+    "tags": [
+      "jadwal mingguan",
+      "rentang tanggal",
+      "berapa jadwal",
+      "ada yang kosong",
+      "14-09-2026",
+      "20-09-2026",
+      "14-20 september 2026",
+      "september 2026"
+    ],
+    "id": 322
+  },
+  {
+    "kategori": "Jadwal Mingguan",
+    "pertanyaan": "Jadwal minggu tanggal 21 September 2026 sampai 27 September 2026 ada berapa total jadwal dan ada tanggal yang kosong nggak?",
+    "jawaban": "Berdasarkan data pada rentang 21 September 2026 sampai 27 September 2026, terdapat total 11 jadwal akad nikah di 4 hari terisi: Selasa 22 September 2026 (1 jadwal), Jumat 25 September 2026 (1 jadwal), Sabtu 26 September 2026 (1 jadwal), Minggu 27 September 2026 (8 jadwal). Hari yang masih kosong (0 jadwal, sebanyak 3 hari): Senin 21 September 2026, Rabu 23 September 2026, Kamis 24 September 2026. Untuk kepastian ketersediaan jam dan slot pendaftaran, silakan menghubungi KUA bersangkutan.",
+    "tags": [
+      "jadwal mingguan",
+      "rentang tanggal",
+      "berapa jadwal",
+      "ada yang kosong",
+      "21-09-2026",
+      "27-09-2026",
+      "21-27 september 2026",
+      "september 2026"
+    ],
+    "id": 323
+  },
+  {
+    "kategori": "Jadwal Mingguan",
+    "pertanyaan": "Jadwal minggu tanggal 28 September 2026 sampai 4 Oktober 2026 ada berapa total jadwal dan ada tanggal yang kosong nggak?",
+    "jawaban": "Berdasarkan data pada rentang 28 September 2026 sampai 4 Oktober 2026, terdapat total 19 jadwal akad nikah di 6 hari terisi: Senin 28 September 2026 (2 jadwal), Selasa 29 September 2026 (2 jadwal), Rabu 30 September 2026 (1 jadwal), Jumat 2 Oktober 2026 (1 jadwal), Sabtu 3 Oktober 2026 (2 jadwal), Minggu 4 Oktober 2026 (11 jadwal). Hari yang masih kosong (0 jadwal, sebanyak 1 hari): Kamis 1 Oktober 2026. Untuk kepastian ketersediaan jam dan slot pendaftaran, silakan menghubungi KUA bersangkutan.",
+    "tags": [
+      "jadwal mingguan",
+      "rentang tanggal",
+      "berapa jadwal",
+      "ada yang kosong",
+      "28-09-2026",
+      "04-10-2026",
+      "28 september 2026 - 4 oktober 2026",
+      "oktober 2026",
+      "september 2026"
+    ],
+    "id": 324
+  },
+  {
+    "kategori": "Jadwal Mingguan",
+    "pertanyaan": "Jadwal minggu tanggal 5 Oktober 2026 sampai 11 Oktober 2026 ada berapa total jadwal dan ada tanggal yang kosong nggak?",
+    "jawaban": "Berdasarkan data pada rentang 5 Oktober 2026 sampai 11 Oktober 2026, terdapat total 14 jadwal akad nikah di 6 hari terisi: Senin 5 Oktober 2026 (2 jadwal), Rabu 7 Oktober 2026 (1 jadwal), Kamis 8 Oktober 2026 (1 jadwal), Jumat 9 Oktober 2026 (3 jadwal), Sabtu 10 Oktober 2026 (3 jadwal), Minggu 11 Oktober 2026 (4 jadwal). Hari yang masih kosong (0 jadwal, sebanyak 1 hari): Selasa 6 Oktober 2026. Untuk kepastian ketersediaan jam dan slot pendaftaran, silakan menghubungi KUA bersangkutan.",
+    "tags": [
+      "jadwal mingguan",
+      "rentang tanggal",
+      "berapa jadwal",
+      "ada yang kosong",
+      "05-10-2026",
+      "11-10-2026",
+      "5-11 oktober 2026",
+      "oktober 2026"
+    ],
+    "id": 325
+  },
+  {
+    "kategori": "Jadwal Mingguan",
+    "pertanyaan": "Jadwal minggu tanggal 12 Oktober 2026 sampai 18 Oktober 2026 ada berapa total jadwal dan ada tanggal yang kosong nggak?",
+    "jawaban": "Berdasarkan data pada rentang 12 Oktober 2026 sampai 18 Oktober 2026, terdapat total 11 jadwal akad nikah di 4 hari terisi: Rabu 14 Oktober 2026 (1 jadwal), Kamis 15 Oktober 2026 (1 jadwal), Sabtu 17 Oktober 2026 (3 jadwal), Minggu 18 Oktober 2026 (6 jadwal). Hari yang masih kosong (0 jadwal, sebanyak 3 hari): Senin 12 Oktober 2026, Selasa 13 Oktober 2026, Jumat 16 Oktober 2026. Untuk kepastian ketersediaan jam dan slot pendaftaran, silakan menghubungi KUA bersangkutan.",
+    "tags": [
+      "jadwal mingguan",
+      "rentang tanggal",
+      "berapa jadwal",
+      "ada yang kosong",
+      "12-10-2026",
+      "18-10-2026",
+      "12-18 oktober 2026",
+      "oktober 2026"
+    ],
+    "id": 326
+  },
+  {
+    "kategori": "Jadwal Mingguan",
+    "pertanyaan": "Jadwal minggu tanggal 19 Oktober 2026 sampai 25 Oktober 2026 ada berapa total jadwal dan ada tanggal yang kosong nggak?",
+    "jawaban": "Berdasarkan data pada rentang 19 Oktober 2026 sampai 25 Oktober 2026, terdapat total 7 jadwal akad nikah di 4 hari terisi: Senin 19 Oktober 2026 (2 jadwal), Rabu 21 Oktober 2026 (1 jadwal), Sabtu 24 Oktober 2026 (1 jadwal), Minggu 25 Oktober 2026 (3 jadwal). Hari yang masih kosong (0 jadwal, sebanyak 3 hari): Selasa 20 Oktober 2026, Kamis 22 Oktober 2026, Jumat 23 Oktober 2026. Untuk kepastian ketersediaan jam dan slot pendaftaran, silakan menghubungi KUA bersangkutan.",
+    "tags": [
+      "jadwal mingguan",
+      "rentang tanggal",
+      "berapa jadwal",
+      "ada yang kosong",
+      "19-10-2026",
+      "25-10-2026",
+      "19-25 oktober 2026",
+      "oktober 2026"
+    ],
+    "id": 327
+  },
+  {
+    "kategori": "Jadwal Mingguan",
+    "pertanyaan": "Jadwal minggu tanggal 26 Oktober 2026 sampai 1 November 2026 ada berapa total jadwal dan ada tanggal yang kosong nggak?",
+    "jawaban": "Berdasarkan data pada rentang 26 Oktober 2026 sampai 1 November 2026, terdapat total 8 jadwal akad nikah di 3 hari terisi: Jumat 30 Oktober 2026 (2 jadwal), Sabtu 31 Oktober 2026 (1 jadwal), Minggu 1 November 2026 (5 jadwal). Hari yang masih kosong (0 jadwal, sebanyak 4 hari): Senin 26 Oktober 2026, Selasa 27 Oktober 2026, Rabu 28 Oktober 2026, Kamis 29 Oktober 2026. Untuk kepastian ketersediaan jam dan slot pendaftaran, silakan menghubungi KUA bersangkutan.",
+    "tags": [
+      "jadwal mingguan",
+      "rentang tanggal",
+      "berapa jadwal",
+      "ada yang kosong",
+      "26-10-2026",
+      "01-11-2026",
+      "26 oktober 2026 - 1 november 2026",
+      "november 2026",
+      "oktober 2026"
+    ],
+    "id": 328
+  },
+  {
+    "kategori": "Jadwal Mingguan",
+    "pertanyaan": "Jadwal minggu tanggal 2 November 2026 sampai 8 November 2026 ada berapa total jadwal dan ada tanggal yang kosong nggak?",
+    "jawaban": "Berdasarkan data pada rentang 2 November 2026 sampai 8 November 2026, terdapat total 16 jadwal akad nikah di 5 hari terisi: Senin 2 November 2026 (1 jadwal), Rabu 4 November 2026 (1 jadwal), Jumat 6 November 2026 (3 jadwal), Sabtu 7 November 2026 (7 jadwal), Minggu 8 November 2026 (4 jadwal). Hari yang masih kosong (0 jadwal, sebanyak 2 hari): Selasa 3 November 2026, Kamis 5 November 2026. Untuk kepastian ketersediaan jam dan slot pendaftaran, silakan menghubungi KUA bersangkutan.",
+    "tags": [
+      "jadwal mingguan",
+      "rentang tanggal",
+      "berapa jadwal",
+      "ada yang kosong",
+      "02-11-2026",
+      "08-11-2026",
+      "2-8 november 2026",
+      "november 2026"
+    ],
+    "id": 329
+  },
+  {
+    "kategori": "Jadwal Mingguan",
+    "pertanyaan": "Jadwal minggu tanggal 9 November 2026 sampai 15 November 2026 ada berapa total jadwal dan ada tanggal yang kosong nggak?",
+    "jawaban": "Berdasarkan data pada rentang 9 November 2026 sampai 15 November 2026, terdapat total 14 jadwal akad nikah di 7 hari terisi: Senin 9 November 2026 (1 jadwal), Selasa 10 November 2026 (1 jadwal), Rabu 11 November 2026 (1 jadwal), Kamis 12 November 2026 (2 jadwal), Jumat 13 November 2026 (2 jadwal), Sabtu 14 November 2026 (1 jadwal), Minggu 15 November 2026 (6 jadwal). Tidak ada hari yang kosong pada rentang minggu ini (seluruh hari terisi jadwal). Untuk kepastian ketersediaan jam dan slot pendaftaran, silakan menghubungi KUA bersangkutan.",
+    "tags": [
+      "jadwal mingguan",
+      "rentang tanggal",
+      "berapa jadwal",
+      "ada yang kosong",
+      "09-11-2026",
+      "15-11-2026",
+      "9-15 november 2026",
+      "november 2026"
+    ],
+    "id": 330
+  },
+  {
+    "kategori": "Jadwal Mingguan",
+    "pertanyaan": "Jadwal minggu tanggal 16 November 2026 sampai 22 November 2026 ada berapa total jadwal dan ada tanggal yang kosong nggak?",
+    "jawaban": "Berdasarkan data pada rentang 16 November 2026 sampai 22 November 2026, terdapat total 6 jadwal akad nikah di 2 hari terisi: Senin 16 November 2026 (4 jadwal), Jumat 20 November 2026 (2 jadwal). Hari yang masih kosong (0 jadwal, sebanyak 3 hari): Selasa 17 November 2026, Rabu 18 November 2026, Kamis 19 November 2026. Untuk tanggal Sabtu 21 November 2026, Minggu 22 November 2026 data belum tersedia; silakan menghubungi KUA bersangkutan.",
+    "tags": [
+      "jadwal mingguan",
+      "rentang tanggal",
+      "berapa jadwal",
+      "ada yang kosong",
+      "16-11-2026",
+      "22-11-2026",
+      "16-22 november 2026",
+      "november 2026",
+      "tidak ada data",
+      "hubungi kua"
+    ],
+    "id": 331
+  },
+  {
+    "kategori": "Jadwal Mingguan",
+    "pertanyaan": "Jadwal minggu tanggal 23 November 2026 sampai 30 November 2026 ada berapa total jadwal dan ada tanggal yang kosong nggak?",
+    "jawaban": "Mohon maaf, data jadwal akad nikah untuk rentang tanggal 23 November 2026 sampai 30 November 2026 belum tersedia di sistem (data November 2026 hanya sampai 20 November 2026). Silakan menghubungi KUA bersangkutan secara langsung untuk pengecekan jadwal.",
+    "tags": [
+      "jadwal mingguan",
+      "rentang tanggal",
+      "berapa jadwal",
+      "ada yang kosong",
+      "23-11-2026",
+      "30-11-2026",
+      "23-30 november 2026",
+      "november 2026",
+      "tidak ada data",
+      "hubungi kua"
+    ],
+    "id": 332
+  },
+  {
+    "kategori": "Cek Jadwal Harian",
+    "pertanyaan": "Apakah pada hari Selasa, tanggal 1 September 2026 (01-09-2026) ada jadwal nikah?",
+    "jawaban": "Berdasarkan data yang tersedia, tidak ada jadwal akad nikah yang tercatat pada hari Selasa, 01 September 2026 (01-09-2026) (0 jadwal / masih kosong). Untuk kepastian ketersediaan slot dan pendaftaran, silakan menghubungi KUA bersangkutan.",
+    "tags": [
+      "cek tanggal",
+      "jadwal harian",
+      "selasa",
+      "hari kerja",
+      "01-09-2026",
+      "1 september 2026",
+      "01 september 2026",
+      "september 2026",
+      "kosong",
+      "tidak ada jadwal",
+      "0 jadwal",
+      "masih kosong",
+      "hubungi kua"
+    ],
+    "id": 333
+  },
+  {
+    "kategori": "Cek Jadwal Harian",
+    "pertanyaan": "Apakah pada hari Rabu, tanggal 2 September 2026 (02-09-2026) ada jadwal nikah?",
+    "jawaban": "Berdasarkan data yang tersedia, tidak ada jadwal akad nikah yang tercatat pada hari Rabu, 02 September 2026 (02-09-2026) (0 jadwal / masih kosong). Untuk kepastian ketersediaan slot dan pendaftaran, silakan menghubungi KUA bersangkutan.",
+    "tags": [
+      "cek tanggal",
+      "jadwal harian",
+      "rabu",
+      "hari kerja",
+      "02-09-2026",
+      "2 september 2026",
+      "02 september 2026",
+      "september 2026",
+      "kosong",
+      "tidak ada jadwal",
+      "0 jadwal",
+      "masih kosong",
+      "hubungi kua"
+    ],
+    "id": 334
+  },
+  {
+    "kategori": "Cek Jadwal Harian",
+    "pertanyaan": "Apakah pada hari Kamis, tanggal 3 September 2026 (03-09-2026) ada jadwal nikah?",
+    "jawaban": "Berdasarkan data yang tersedia, tidak ada jadwal akad nikah yang tercatat pada hari Kamis, 03 September 2026 (03-09-2026) (0 jadwal / masih kosong). Untuk kepastian ketersediaan slot dan pendaftaran, silakan menghubungi KUA bersangkutan.",
+    "tags": [
+      "cek tanggal",
+      "jadwal harian",
+      "kamis",
+      "hari kerja",
+      "03-09-2026",
+      "3 september 2026",
+      "03 september 2026",
+      "september 2026",
+      "kosong",
+      "tidak ada jadwal",
+      "0 jadwal",
+      "masih kosong",
+      "hubungi kua"
+    ],
+    "id": 335
+  },
+  {
+    "kategori": "Cek Jadwal Harian",
+    "pertanyaan": "Apakah pada hari Jumat, tanggal 4 September 2026 (04-09-2026) ada jadwal nikah?",
+    "jawaban": "Ya, ada jadwal. Berdasarkan data, pada hari Jumat, 04 September 2026 (04-09-2026) tercatat ada 1 jadwal akad nikah. Untuk menanyakan apakah masih tersedia jam akad atau slot kosong pada tanggal tersebut, silakan menghubungi KUA bersangkutan.",
+    "tags": [
+      "cek tanggal",
+      "jadwal harian",
+      "jumat",
+      "hari kerja",
+      "04-09-2026",
+      "4 september 2026",
+      "04 september 2026",
+      "september 2026",
+      "ada jadwal",
+      "1 jadwal",
+      "terisi"
+    ],
+    "id": 336
+  },
+  {
+    "kategori": "Cek Jadwal Harian",
+    "pertanyaan": "Apakah pada hari Sabtu, tanggal 5 September 2026 (05-09-2026) ada jadwal nikah?",
+    "jawaban": "Ya, ada jadwal. Berdasarkan data, pada hari Sabtu, 05 September 2026 (05-09-2026) tercatat ada 2 jadwal akad nikah. Untuk menanyakan apakah masih tersedia jam akad atau slot kosong pada tanggal tersebut, silakan menghubungi KUA bersangkutan.",
+    "tags": [
+      "cek tanggal",
+      "jadwal harian",
+      "sabtu",
+      "akhir pekan",
+      "05-09-2026",
+      "5 september 2026",
+      "05 september 2026",
+      "september 2026",
+      "ada jadwal",
+      "2 jadwal",
+      "terisi"
+    ],
+    "id": 337
+  },
+  {
+    "kategori": "Cek Jadwal Harian",
+    "pertanyaan": "Apakah pada hari Minggu, tanggal 6 September 2026 (06-09-2026) ada jadwal nikah?",
+    "jawaban": "Ya, ada jadwal. Berdasarkan data, pada hari Minggu, 06 September 2026 (06-09-2026) tercatat ada 4 jadwal akad nikah. Untuk menanyakan apakah masih tersedia jam akad atau slot kosong pada tanggal tersebut, silakan menghubungi KUA bersangkutan.",
+    "tags": [
+      "cek tanggal",
+      "jadwal harian",
+      "minggu",
+      "akhir pekan",
+      "06-09-2026",
+      "6 september 2026",
+      "06 september 2026",
+      "september 2026",
+      "ada jadwal",
+      "4 jadwal",
+      "terisi"
+    ],
+    "id": 338
+  },
+  {
+    "kategori": "Cek Jadwal Harian",
+    "pertanyaan": "Apakah pada hari Senin, tanggal 7 September 2026 (07-09-2026) ada jadwal nikah?",
+    "jawaban": "Ya, ada jadwal. Berdasarkan data, pada hari Senin, 07 September 2026 (07-09-2026) tercatat ada 2 jadwal akad nikah. Untuk menanyakan apakah masih tersedia jam akad atau slot kosong pada tanggal tersebut, silakan menghubungi KUA bersangkutan.",
+    "tags": [
+      "cek tanggal",
+      "jadwal harian",
+      "senin",
+      "hari kerja",
+      "07-09-2026",
+      "7 september 2026",
+      "07 september 2026",
+      "september 2026",
+      "ada jadwal",
+      "2 jadwal",
+      "terisi"
+    ],
+    "id": 339
+  },
+  {
+    "kategori": "Cek Jadwal Harian",
+    "pertanyaan": "Apakah pada hari Selasa, tanggal 8 September 2026 (08-09-2026) ada jadwal nikah?",
+    "jawaban": "Ya, ada jadwal. Berdasarkan data, pada hari Selasa, 08 September 2026 (08-09-2026) tercatat ada 1 jadwal akad nikah. Untuk menanyakan apakah masih tersedia jam akad atau slot kosong pada tanggal tersebut, silakan menghubungi KUA bersangkutan.",
+    "tags": [
+      "cek tanggal",
+      "jadwal harian",
+      "selasa",
+      "hari kerja",
+      "08-09-2026",
+      "8 september 2026",
+      "08 september 2026",
+      "september 2026",
+      "ada jadwal",
+      "1 jadwal",
+      "terisi"
+    ],
+    "id": 340
+  },
+  {
+    "kategori": "Cek Jadwal Harian",
+    "pertanyaan": "Apakah pada hari Rabu, tanggal 9 September 2026 (09-09-2026) ada jadwal nikah?",
+    "jawaban": "Ya, ada jadwal. Berdasarkan data, pada hari Rabu, 09 September 2026 (09-09-2026) tercatat ada 1 jadwal akad nikah. Untuk menanyakan apakah masih tersedia jam akad atau slot kosong pada tanggal tersebut, silakan menghubungi KUA bersangkutan.",
+    "tags": [
+      "cek tanggal",
+      "jadwal harian",
+      "rabu",
+      "hari kerja",
+      "09-09-2026",
+      "9 september 2026",
+      "09 september 2026",
+      "september 2026",
+      "ada jadwal",
+      "1 jadwal",
+      "terisi"
+    ],
+    "id": 341
+  },
+  {
+    "kategori": "Cek Jadwal Harian",
+    "pertanyaan": "Apakah pada hari Kamis, tanggal 10 September 2026 (10-09-2026) ada jadwal nikah?",
+    "jawaban": "Berdasarkan data yang tersedia, tidak ada jadwal akad nikah yang tercatat pada hari Kamis, 10 September 2026 (10-09-2026) (0 jadwal / masih kosong). Untuk kepastian ketersediaan slot dan pendaftaran, silakan menghubungi KUA bersangkutan.",
+    "tags": [
+      "cek tanggal",
+      "jadwal harian",
+      "kamis",
+      "hari kerja",
+      "10-09-2026",
+      "10 september 2026",
+      "september 2026",
+      "kosong",
+      "tidak ada jadwal",
+      "0 jadwal",
+      "masih kosong",
+      "hubungi kua"
+    ],
+    "id": 342
+  },
+  {
+    "kategori": "Cek Jadwal Harian",
+    "pertanyaan": "Apakah pada hari Jumat, tanggal 11 September 2026 (11-09-2026) ada jadwal nikah?",
+    "jawaban": "Ya, ada jadwal. Berdasarkan data, pada hari Jumat, 11 September 2026 (11-09-2026) tercatat ada 1 jadwal akad nikah. Untuk menanyakan apakah masih tersedia jam akad atau slot kosong pada tanggal tersebut, silakan menghubungi KUA bersangkutan.",
+    "tags": [
+      "cek tanggal",
+      "jadwal harian",
+      "jumat",
+      "hari kerja",
+      "11-09-2026",
+      "11 september 2026",
+      "september 2026",
+      "ada jadwal",
+      "1 jadwal",
+      "terisi"
+    ],
+    "id": 343
+  },
+  {
+    "kategori": "Cek Jadwal Harian",
+    "pertanyaan": "Apakah pada hari Sabtu, tanggal 12 September 2026 (12-09-2026) ada jadwal nikah?",
+    "jawaban": "Berdasarkan data yang tersedia, tidak ada jadwal akad nikah yang tercatat pada hari Sabtu, 12 September 2026 (12-09-2026) (0 jadwal / masih kosong). Untuk kepastian ketersediaan slot dan pendaftaran, silakan menghubungi KUA bersangkutan.",
+    "tags": [
+      "cek tanggal",
+      "jadwal harian",
+      "sabtu",
+      "akhir pekan",
+      "12-09-2026",
+      "12 september 2026",
+      "september 2026",
+      "kosong",
+      "tidak ada jadwal",
+      "0 jadwal",
+      "masih kosong",
+      "hubungi kua"
+    ],
+    "id": 344
+  },
+  {
+    "kategori": "Cek Jadwal Harian",
+    "pertanyaan": "Apakah pada hari Minggu, tanggal 13 September 2026 (13-09-2026) ada jadwal nikah?",
+    "jawaban": "Ya, ada jadwal. Berdasarkan data, pada hari Minggu, 13 September 2026 (13-09-2026) tercatat ada 4 jadwal akad nikah. Untuk menanyakan apakah masih tersedia jam akad atau slot kosong pada tanggal tersebut, silakan menghubungi KUA bersangkutan.",
+    "tags": [
+      "cek tanggal",
+      "jadwal harian",
+      "minggu",
+      "akhir pekan",
+      "13-09-2026",
+      "13 september 2026",
+      "september 2026",
+      "ada jadwal",
+      "4 jadwal",
+      "terisi"
+    ],
+    "id": 345
+  },
+  {
+    "kategori": "Cek Jadwal Harian",
+    "pertanyaan": "Apakah pada hari Senin, tanggal 14 September 2026 (14-09-2026) ada jadwal nikah?",
+    "jawaban": "Ya, ada jadwal. Berdasarkan data, pada hari Senin, 14 September 2026 (14-09-2026) tercatat ada 1 jadwal akad nikah. Untuk menanyakan apakah masih tersedia jam akad atau slot kosong pada tanggal tersebut, silakan menghubungi KUA bersangkutan.",
+    "tags": [
+      "cek tanggal",
+      "jadwal harian",
+      "senin",
+      "hari kerja",
+      "14-09-2026",
+      "14 september 2026",
+      "september 2026",
+      "ada jadwal",
+      "1 jadwal",
+      "terisi"
+    ],
+    "id": 346
+  },
+  {
+    "kategori": "Cek Jadwal Harian",
+    "pertanyaan": "Apakah pada hari Selasa, tanggal 15 September 2026 (15-09-2026) ada jadwal nikah?",
+    "jawaban": "Berdasarkan data yang tersedia, tidak ada jadwal akad nikah yang tercatat pada hari Selasa, 15 September 2026 (15-09-2026) (0 jadwal / masih kosong). Untuk kepastian ketersediaan slot dan pendaftaran, silakan menghubungi KUA bersangkutan.",
+    "tags": [
+      "cek tanggal",
+      "jadwal harian",
+      "selasa",
+      "hari kerja",
+      "15-09-2026",
+      "15 september 2026",
+      "september 2026",
+      "kosong",
+      "tidak ada jadwal",
+      "0 jadwal",
+      "masih kosong",
+      "hubungi kua"
+    ],
+    "id": 347
+  },
+  {
+    "kategori": "Cek Jadwal Harian",
+    "pertanyaan": "Apakah pada hari Rabu, tanggal 16 September 2026 (16-09-2026) ada jadwal nikah?",
+    "jawaban": "Berdasarkan data yang tersedia, tidak ada jadwal akad nikah yang tercatat pada hari Rabu, 16 September 2026 (16-09-2026) (0 jadwal / masih kosong). Untuk kepastian ketersediaan slot dan pendaftaran, silakan menghubungi KUA bersangkutan.",
+    "tags": [
+      "cek tanggal",
+      "jadwal harian",
+      "rabu",
+      "hari kerja",
+      "16-09-2026",
+      "16 september 2026",
+      "september 2026",
+      "kosong",
+      "tidak ada jadwal",
+      "0 jadwal",
+      "masih kosong",
+      "hubungi kua"
+    ],
+    "id": 348
+  },
+  {
+    "kategori": "Cek Jadwal Harian",
+    "pertanyaan": "Apakah pada hari Kamis, tanggal 17 September 2026 (17-09-2026) ada jadwal nikah?",
+    "jawaban": "Ya, ada jadwal. Berdasarkan data, pada hari Kamis, 17 September 2026 (17-09-2026) tercatat ada 2 jadwal akad nikah. Untuk menanyakan apakah masih tersedia jam akad atau slot kosong pada tanggal tersebut, silakan menghubungi KUA bersangkutan.",
+    "tags": [
+      "cek tanggal",
+      "jadwal harian",
+      "kamis",
+      "hari kerja",
+      "17-09-2026",
+      "17 september 2026",
+      "september 2026",
+      "ada jadwal",
+      "2 jadwal",
+      "terisi"
+    ],
+    "id": 349
+  },
+  {
+    "kategori": "Cek Jadwal Harian",
+    "pertanyaan": "Apakah pada hari Jumat, tanggal 18 September 2026 (18-09-2026) ada jadwal nikah?",
+    "jawaban": "Ya, ada jadwal. Berdasarkan data, pada hari Jumat, 18 September 2026 (18-09-2026) tercatat ada 5 jadwal akad nikah. Untuk menanyakan apakah masih tersedia jam akad atau slot kosong pada tanggal tersebut, silakan menghubungi KUA bersangkutan.",
+    "tags": [
+      "cek tanggal",
+      "jadwal harian",
+      "jumat",
+      "hari kerja",
+      "18-09-2026",
+      "18 september 2026",
+      "september 2026",
+      "ada jadwal",
+      "5 jadwal",
+      "terisi"
+    ],
+    "id": 350
+  },
+  {
+    "kategori": "Cek Jadwal Harian",
+    "pertanyaan": "Apakah pada hari Sabtu, tanggal 19 September 2026 (19-09-2026) ada jadwal nikah?",
+    "jawaban": "Ya, ada jadwal. Berdasarkan data, pada hari Sabtu, 19 September 2026 (19-09-2026) tercatat ada 4 jadwal akad nikah. Untuk menanyakan apakah masih tersedia jam akad atau slot kosong pada tanggal tersebut, silakan menghubungi KUA bersangkutan.",
+    "tags": [
+      "cek tanggal",
+      "jadwal harian",
+      "sabtu",
+      "akhir pekan",
+      "19-09-2026",
+      "19 september 2026",
+      "september 2026",
+      "ada jadwal",
+      "4 jadwal",
+      "terisi"
+    ],
+    "id": 351
+  },
+  {
+    "kategori": "Cek Jadwal Harian",
+    "pertanyaan": "Apakah pada hari Minggu, tanggal 20 September 2026 (20-09-2026) ada jadwal nikah?",
+    "jawaban": "Ya, ada jadwal. Berdasarkan data, pada hari Minggu, 20 September 2026 (20-09-2026) tercatat ada 4 jadwal akad nikah. Untuk menanyakan apakah masih tersedia jam akad atau slot kosong pada tanggal tersebut, silakan menghubungi KUA bersangkutan.",
+    "tags": [
+      "cek tanggal",
+      "jadwal harian",
+      "minggu",
+      "akhir pekan",
+      "20-09-2026",
+      "20 september 2026",
+      "september 2026",
+      "ada jadwal",
+      "4 jadwal",
+      "terisi"
+    ],
+    "id": 352
+  },
+  {
+    "kategori": "Cek Jadwal Harian",
+    "pertanyaan": "Apakah pada hari Senin, tanggal 21 September 2026 (21-09-2026) ada jadwal nikah?",
+    "jawaban": "Berdasarkan data yang tersedia, tidak ada jadwal akad nikah yang tercatat pada hari Senin, 21 September 2026 (21-09-2026) (0 jadwal / masih kosong). Untuk kepastian ketersediaan slot dan pendaftaran, silakan menghubungi KUA bersangkutan.",
+    "tags": [
+      "cek tanggal",
+      "jadwal harian",
+      "senin",
+      "hari kerja",
+      "21-09-2026",
+      "21 september 2026",
+      "september 2026",
+      "kosong",
+      "tidak ada jadwal",
+      "0 jadwal",
+      "masih kosong",
+      "hubungi kua"
+    ],
+    "id": 353
+  },
+  {
+    "kategori": "Cek Jadwal Harian",
+    "pertanyaan": "Apakah pada hari Selasa, tanggal 22 September 2026 (22-09-2026) ada jadwal nikah?",
+    "jawaban": "Ya, ada jadwal. Berdasarkan data, pada hari Selasa, 22 September 2026 (22-09-2026) tercatat ada 1 jadwal akad nikah. Untuk menanyakan apakah masih tersedia jam akad atau slot kosong pada tanggal tersebut, silakan menghubungi KUA bersangkutan.",
+    "tags": [
+      "cek tanggal",
+      "jadwal harian",
+      "selasa",
+      "hari kerja",
+      "22-09-2026",
+      "22 september 2026",
+      "september 2026",
+      "ada jadwal",
+      "1 jadwal",
+      "terisi"
+    ],
     "id": 354
+  },
+  {
+    "kategori": "Cek Jadwal Harian",
+    "pertanyaan": "Apakah pada hari Rabu, tanggal 23 September 2026 (23-09-2026) ada jadwal nikah?",
+    "jawaban": "Berdasarkan data yang tersedia, tidak ada jadwal akad nikah yang tercatat pada hari Rabu, 23 September 2026 (23-09-2026) (0 jadwal / masih kosong). Untuk kepastian ketersediaan slot dan pendaftaran, silakan menghubungi KUA bersangkutan.",
+    "tags": [
+      "cek tanggal",
+      "jadwal harian",
+      "rabu",
+      "hari kerja",
+      "23-09-2026",
+      "23 september 2026",
+      "september 2026",
+      "kosong",
+      "tidak ada jadwal",
+      "0 jadwal",
+      "masih kosong",
+      "hubungi kua"
+    ],
+    "id": 355
+  },
+  {
+    "kategori": "Cek Jadwal Harian",
+    "pertanyaan": "Apakah pada hari Kamis, tanggal 24 September 2026 (24-09-2026) ada jadwal nikah?",
+    "jawaban": "Berdasarkan data yang tersedia, tidak ada jadwal akad nikah yang tercatat pada hari Kamis, 24 September 2026 (24-09-2026) (0 jadwal / masih kosong). Untuk kepastian ketersediaan slot dan pendaftaran, silakan menghubungi KUA bersangkutan.",
+    "tags": [
+      "cek tanggal",
+      "jadwal harian",
+      "kamis",
+      "hari kerja",
+      "24-09-2026",
+      "24 september 2026",
+      "september 2026",
+      "kosong",
+      "tidak ada jadwal",
+      "0 jadwal",
+      "masih kosong",
+      "hubungi kua"
+    ],
+    "id": 356
+  },
+  {
+    "kategori": "Cek Jadwal Harian",
+    "pertanyaan": "Apakah pada hari Jumat, tanggal 25 September 2026 (25-09-2026) ada jadwal nikah?",
+    "jawaban": "Ya, ada jadwal. Berdasarkan data, pada hari Jumat, 25 September 2026 (25-09-2026) tercatat ada 1 jadwal akad nikah. Untuk menanyakan apakah masih tersedia jam akad atau slot kosong pada tanggal tersebut, silakan menghubungi KUA bersangkutan.",
+    "tags": [
+      "cek tanggal",
+      "jadwal harian",
+      "jumat",
+      "hari kerja",
+      "25-09-2026",
+      "25 september 2026",
+      "september 2026",
+      "ada jadwal",
+      "1 jadwal",
+      "terisi"
+    ],
+    "id": 357
+  },
+  {
+    "kategori": "Cek Jadwal Harian",
+    "pertanyaan": "Apakah pada hari Sabtu, tanggal 26 September 2026 (26-09-2026) ada jadwal nikah?",
+    "jawaban": "Ya, ada jadwal. Berdasarkan data, pada hari Sabtu, 26 September 2026 (26-09-2026) tercatat ada 1 jadwal akad nikah. Untuk menanyakan apakah masih tersedia jam akad atau slot kosong pada tanggal tersebut, silakan menghubungi KUA bersangkutan.",
+    "tags": [
+      "cek tanggal",
+      "jadwal harian",
+      "sabtu",
+      "akhir pekan",
+      "26-09-2026",
+      "26 september 2026",
+      "september 2026",
+      "ada jadwal",
+      "1 jadwal",
+      "terisi"
+    ],
+    "id": 358
+  },
+  {
+    "kategori": "Cek Jadwal Harian",
+    "pertanyaan": "Apakah pada hari Minggu, tanggal 27 September 2026 (27-09-2026) ada jadwal nikah?",
+    "jawaban": "Ya, ada jadwal. Berdasarkan data, pada hari Minggu, 27 September 2026 (27-09-2026) tercatat ada 8 jadwal akad nikah. Untuk menanyakan apakah masih tersedia jam akad atau slot kosong pada tanggal tersebut, silakan menghubungi KUA bersangkutan.",
+    "tags": [
+      "cek tanggal",
+      "jadwal harian",
+      "minggu",
+      "akhir pekan",
+      "27-09-2026",
+      "27 september 2026",
+      "september 2026",
+      "ada jadwal",
+      "8 jadwal",
+      "terisi"
+    ],
+    "id": 359
+  },
+  {
+    "kategori": "Cek Jadwal Harian",
+    "pertanyaan": "Apakah pada hari Senin, tanggal 28 September 2026 (28-09-2026) ada jadwal nikah?",
+    "jawaban": "Ya, ada jadwal. Berdasarkan data, pada hari Senin, 28 September 2026 (28-09-2026) tercatat ada 2 jadwal akad nikah. Untuk menanyakan apakah masih tersedia jam akad atau slot kosong pada tanggal tersebut, silakan menghubungi KUA bersangkutan.",
+    "tags": [
+      "cek tanggal",
+      "jadwal harian",
+      "senin",
+      "hari kerja",
+      "28-09-2026",
+      "28 september 2026",
+      "september 2026",
+      "ada jadwal",
+      "2 jadwal",
+      "terisi"
+    ],
+    "id": 360
+  },
+  {
+    "kategori": "Cek Jadwal Harian",
+    "pertanyaan": "Apakah pada hari Selasa, tanggal 29 September 2026 (29-09-2026) ada jadwal nikah?",
+    "jawaban": "Ya, ada jadwal. Berdasarkan data, pada hari Selasa, 29 September 2026 (29-09-2026) tercatat ada 2 jadwal akad nikah. Untuk menanyakan apakah masih tersedia jam akad atau slot kosong pada tanggal tersebut, silakan menghubungi KUA bersangkutan.",
+    "tags": [
+      "cek tanggal",
+      "jadwal harian",
+      "selasa",
+      "hari kerja",
+      "29-09-2026",
+      "29 september 2026",
+      "september 2026",
+      "ada jadwal",
+      "2 jadwal",
+      "terisi"
+    ],
+    "id": 361
+  },
+  {
+    "kategori": "Cek Jadwal Harian",
+    "pertanyaan": "Apakah pada hari Rabu, tanggal 30 September 2026 (30-09-2026) ada jadwal nikah?",
+    "jawaban": "Ya, ada jadwal. Berdasarkan data, pada hari Rabu, 30 September 2026 (30-09-2026) tercatat ada 1 jadwal akad nikah. Untuk menanyakan apakah masih tersedia jam akad atau slot kosong pada tanggal tersebut, silakan menghubungi KUA bersangkutan.",
+    "tags": [
+      "cek tanggal",
+      "jadwal harian",
+      "rabu",
+      "hari kerja",
+      "30-09-2026",
+      "30 september 2026",
+      "september 2026",
+      "ada jadwal",
+      "1 jadwal",
+      "terisi"
+    ],
+    "id": 362
+  },
+  {
+    "kategori": "Cek Jadwal Harian",
+    "pertanyaan": "Apakah pada hari Kamis, tanggal 1 Oktober 2026 (01-10-2026) ada jadwal nikah?",
+    "jawaban": "Berdasarkan data yang tersedia, tidak ada jadwal akad nikah yang tercatat pada hari Kamis, 01 Oktober 2026 (01-10-2026) (0 jadwal / masih kosong). Untuk kepastian ketersediaan slot dan pendaftaran, silakan menghubungi KUA bersangkutan.",
+    "tags": [
+      "cek tanggal",
+      "jadwal harian",
+      "kamis",
+      "hari kerja",
+      "01-10-2026",
+      "1 oktober 2026",
+      "01 oktober 2026",
+      "oktober 2026",
+      "kosong",
+      "tidak ada jadwal",
+      "0 jadwal",
+      "masih kosong",
+      "hubungi kua"
+    ],
+    "id": 363
+  },
+  {
+    "kategori": "Cek Jadwal Harian",
+    "pertanyaan": "Apakah pada hari Jumat, tanggal 2 Oktober 2026 (02-10-2026) ada jadwal nikah?",
+    "jawaban": "Ya, ada jadwal. Berdasarkan data, pada hari Jumat, 02 Oktober 2026 (02-10-2026) tercatat ada 1 jadwal akad nikah. Untuk menanyakan apakah masih tersedia jam akad atau slot kosong pada tanggal tersebut, silakan menghubungi KUA bersangkutan.",
+    "tags": [
+      "cek tanggal",
+      "jadwal harian",
+      "jumat",
+      "hari kerja",
+      "02-10-2026",
+      "2 oktober 2026",
+      "02 oktober 2026",
+      "oktober 2026",
+      "ada jadwal",
+      "1 jadwal",
+      "terisi"
+    ],
+    "id": 364
+  },
+  {
+    "kategori": "Cek Jadwal Harian",
+    "pertanyaan": "Apakah pada hari Sabtu, tanggal 3 Oktober 2026 (03-10-2026) ada jadwal nikah?",
+    "jawaban": "Ya, ada jadwal. Berdasarkan data, pada hari Sabtu, 03 Oktober 2026 (03-10-2026) tercatat ada 2 jadwal akad nikah. Untuk menanyakan apakah masih tersedia jam akad atau slot kosong pada tanggal tersebut, silakan menghubungi KUA bersangkutan.",
+    "tags": [
+      "cek tanggal",
+      "jadwal harian",
+      "sabtu",
+      "akhir pekan",
+      "03-10-2026",
+      "3 oktober 2026",
+      "03 oktober 2026",
+      "oktober 2026",
+      "ada jadwal",
+      "2 jadwal",
+      "terisi"
+    ],
+    "id": 365
+  },
+  {
+    "kategori": "Cek Jadwal Harian",
+    "pertanyaan": "Apakah pada hari Minggu, tanggal 4 Oktober 2026 (04-10-2026) ada jadwal nikah?",
+    "jawaban": "Ya, ada jadwal. Berdasarkan data, pada hari Minggu, 04 Oktober 2026 (04-10-2026) tercatat ada 11 jadwal akad nikah. Untuk menanyakan apakah masih tersedia jam akad atau slot kosong pada tanggal tersebut, silakan menghubungi KUA bersangkutan.",
+    "tags": [
+      "cek tanggal",
+      "jadwal harian",
+      "minggu",
+      "akhir pekan",
+      "04-10-2026",
+      "4 oktober 2026",
+      "04 oktober 2026",
+      "oktober 2026",
+      "ada jadwal",
+      "11 jadwal",
+      "terisi"
+    ],
+    "id": 366
+  },
+  {
+    "kategori": "Cek Jadwal Harian",
+    "pertanyaan": "Apakah pada hari Senin, tanggal 5 Oktober 2026 (05-10-2026) ada jadwal nikah?",
+    "jawaban": "Ya, ada jadwal. Berdasarkan data, pada hari Senin, 05 Oktober 2026 (05-10-2026) tercatat ada 2 jadwal akad nikah. Untuk menanyakan apakah masih tersedia jam akad atau slot kosong pada tanggal tersebut, silakan menghubungi KUA bersangkutan.",
+    "tags": [
+      "cek tanggal",
+      "jadwal harian",
+      "senin",
+      "hari kerja",
+      "05-10-2026",
+      "5 oktober 2026",
+      "05 oktober 2026",
+      "oktober 2026",
+      "ada jadwal",
+      "2 jadwal",
+      "terisi"
+    ],
+    "id": 367
+  },
+  {
+    "kategori": "Cek Jadwal Harian",
+    "pertanyaan": "Apakah pada hari Selasa, tanggal 6 Oktober 2026 (06-10-2026) ada jadwal nikah?",
+    "jawaban": "Berdasarkan data yang tersedia, tidak ada jadwal akad nikah yang tercatat pada hari Selasa, 06 Oktober 2026 (06-10-2026) (0 jadwal / masih kosong). Untuk kepastian ketersediaan slot dan pendaftaran, silakan menghubungi KUA bersangkutan.",
+    "tags": [
+      "cek tanggal",
+      "jadwal harian",
+      "selasa",
+      "hari kerja",
+      "06-10-2026",
+      "6 oktober 2026",
+      "06 oktober 2026",
+      "oktober 2026",
+      "kosong",
+      "tidak ada jadwal",
+      "0 jadwal",
+      "masih kosong",
+      "hubungi kua"
+    ],
+    "id": 368
+  },
+  {
+    "kategori": "Cek Jadwal Harian",
+    "pertanyaan": "Apakah pada hari Rabu, tanggal 7 Oktober 2026 (07-10-2026) ada jadwal nikah?",
+    "jawaban": "Ya, ada jadwal. Berdasarkan data, pada hari Rabu, 07 Oktober 2026 (07-10-2026) tercatat ada 1 jadwal akad nikah. Untuk menanyakan apakah masih tersedia jam akad atau slot kosong pada tanggal tersebut, silakan menghubungi KUA bersangkutan.",
+    "tags": [
+      "cek tanggal",
+      "jadwal harian",
+      "rabu",
+      "hari kerja",
+      "07-10-2026",
+      "7 oktober 2026",
+      "07 oktober 2026",
+      "oktober 2026",
+      "ada jadwal",
+      "1 jadwal",
+      "terisi"
+    ],
+    "id": 369
+  },
+  {
+    "kategori": "Cek Jadwal Harian",
+    "pertanyaan": "Apakah pada hari Kamis, tanggal 8 Oktober 2026 (08-10-2026) ada jadwal nikah?",
+    "jawaban": "Ya, ada jadwal. Berdasarkan data, pada hari Kamis, 08 Oktober 2026 (08-10-2026) tercatat ada 1 jadwal akad nikah. Untuk menanyakan apakah masih tersedia jam akad atau slot kosong pada tanggal tersebut, silakan menghubungi KUA bersangkutan.",
+    "tags": [
+      "cek tanggal",
+      "jadwal harian",
+      "kamis",
+      "hari kerja",
+      "08-10-2026",
+      "8 oktober 2026",
+      "08 oktober 2026",
+      "oktober 2026",
+      "ada jadwal",
+      "1 jadwal",
+      "terisi"
+    ],
+    "id": 370
+  },
+  {
+    "kategori": "Cek Jadwal Harian",
+    "pertanyaan": "Apakah pada hari Jumat, tanggal 9 Oktober 2026 (09-10-2026) ada jadwal nikah?",
+    "jawaban": "Ya, ada jadwal. Berdasarkan data, pada hari Jumat, 09 Oktober 2026 (09-10-2026) tercatat ada 3 jadwal akad nikah. Untuk menanyakan apakah masih tersedia jam akad atau slot kosong pada tanggal tersebut, silakan menghubungi KUA bersangkutan.",
+    "tags": [
+      "cek tanggal",
+      "jadwal harian",
+      "jumat",
+      "hari kerja",
+      "09-10-2026",
+      "9 oktober 2026",
+      "09 oktober 2026",
+      "oktober 2026",
+      "ada jadwal",
+      "3 jadwal",
+      "terisi"
+    ],
+    "id": 371
+  },
+  {
+    "kategori": "Cek Jadwal Harian",
+    "pertanyaan": "Apakah pada hari Sabtu, tanggal 10 Oktober 2026 (10-10-2026) ada jadwal nikah?",
+    "jawaban": "Ya, ada jadwal. Berdasarkan data, pada hari Sabtu, 10 Oktober 2026 (10-10-2026) tercatat ada 3 jadwal akad nikah. Untuk menanyakan apakah masih tersedia jam akad atau slot kosong pada tanggal tersebut, silakan menghubungi KUA bersangkutan.",
+    "tags": [
+      "cek tanggal",
+      "jadwal harian",
+      "sabtu",
+      "akhir pekan",
+      "10-10-2026",
+      "10 oktober 2026",
+      "oktober 2026",
+      "ada jadwal",
+      "3 jadwal",
+      "terisi"
+    ],
+    "id": 372
+  },
+  {
+    "kategori": "Cek Jadwal Harian",
+    "pertanyaan": "Apakah pada hari Minggu, tanggal 11 Oktober 2026 (11-10-2026) ada jadwal nikah?",
+    "jawaban": "Ya, ada jadwal. Berdasarkan data, pada hari Minggu, 11 Oktober 2026 (11-10-2026) tercatat ada 4 jadwal akad nikah. Untuk menanyakan apakah masih tersedia jam akad atau slot kosong pada tanggal tersebut, silakan menghubungi KUA bersangkutan.",
+    "tags": [
+      "cek tanggal",
+      "jadwal harian",
+      "minggu",
+      "akhir pekan",
+      "11-10-2026",
+      "11 oktober 2026",
+      "oktober 2026",
+      "ada jadwal",
+      "4 jadwal",
+      "terisi"
+    ],
+    "id": 373
+  },
+  {
+    "kategori": "Cek Jadwal Harian",
+    "pertanyaan": "Apakah pada hari Senin, tanggal 12 Oktober 2026 (12-10-2026) ada jadwal nikah?",
+    "jawaban": "Berdasarkan data yang tersedia, tidak ada jadwal akad nikah yang tercatat pada hari Senin, 12 Oktober 2026 (12-10-2026) (0 jadwal / masih kosong). Untuk kepastian ketersediaan slot dan pendaftaran, silakan menghubungi KUA bersangkutan.",
+    "tags": [
+      "cek tanggal",
+      "jadwal harian",
+      "senin",
+      "hari kerja",
+      "12-10-2026",
+      "12 oktober 2026",
+      "oktober 2026",
+      "kosong",
+      "tidak ada jadwal",
+      "0 jadwal",
+      "masih kosong",
+      "hubungi kua"
+    ],
+    "id": 374
+  },
+  {
+    "kategori": "Cek Jadwal Harian",
+    "pertanyaan": "Apakah pada hari Selasa, tanggal 13 Oktober 2026 (13-10-2026) ada jadwal nikah?",
+    "jawaban": "Berdasarkan data yang tersedia, tidak ada jadwal akad nikah yang tercatat pada hari Selasa, 13 Oktober 2026 (13-10-2026) (0 jadwal / masih kosong). Untuk kepastian ketersediaan slot dan pendaftaran, silakan menghubungi KUA bersangkutan.",
+    "tags": [
+      "cek tanggal",
+      "jadwal harian",
+      "selasa",
+      "hari kerja",
+      "13-10-2026",
+      "13 oktober 2026",
+      "oktober 2026",
+      "kosong",
+      "tidak ada jadwal",
+      "0 jadwal",
+      "masih kosong",
+      "hubungi kua"
+    ],
+    "id": 375
+  },
+  {
+    "kategori": "Cek Jadwal Harian",
+    "pertanyaan": "Apakah pada hari Rabu, tanggal 14 Oktober 2026 (14-10-2026) ada jadwal nikah?",
+    "jawaban": "Ya, ada jadwal. Berdasarkan data, pada hari Rabu, 14 Oktober 2026 (14-10-2026) tercatat ada 1 jadwal akad nikah. Untuk menanyakan apakah masih tersedia jam akad atau slot kosong pada tanggal tersebut, silakan menghubungi KUA bersangkutan.",
+    "tags": [
+      "cek tanggal",
+      "jadwal harian",
+      "rabu",
+      "hari kerja",
+      "14-10-2026",
+      "14 oktober 2026",
+      "oktober 2026",
+      "ada jadwal",
+      "1 jadwal",
+      "terisi"
+    ],
+    "id": 376
+  },
+  {
+    "kategori": "Cek Jadwal Harian",
+    "pertanyaan": "Apakah pada hari Kamis, tanggal 15 Oktober 2026 (15-10-2026) ada jadwal nikah?",
+    "jawaban": "Ya, ada jadwal. Berdasarkan data, pada hari Kamis, 15 Oktober 2026 (15-10-2026) tercatat ada 1 jadwal akad nikah. Untuk menanyakan apakah masih tersedia jam akad atau slot kosong pada tanggal tersebut, silakan menghubungi KUA bersangkutan.",
+    "tags": [
+      "cek tanggal",
+      "jadwal harian",
+      "kamis",
+      "hari kerja",
+      "15-10-2026",
+      "15 oktober 2026",
+      "oktober 2026",
+      "ada jadwal",
+      "1 jadwal",
+      "terisi"
+    ],
+    "id": 377
+  },
+  {
+    "kategori": "Cek Jadwal Harian",
+    "pertanyaan": "Apakah pada hari Jumat, tanggal 16 Oktober 2026 (16-10-2026) ada jadwal nikah?",
+    "jawaban": "Berdasarkan data yang tersedia, tidak ada jadwal akad nikah yang tercatat pada hari Jumat, 16 Oktober 2026 (16-10-2026) (0 jadwal / masih kosong). Untuk kepastian ketersediaan slot dan pendaftaran, silakan menghubungi KUA bersangkutan.",
+    "tags": [
+      "cek tanggal",
+      "jadwal harian",
+      "jumat",
+      "hari kerja",
+      "16-10-2026",
+      "16 oktober 2026",
+      "oktober 2026",
+      "kosong",
+      "tidak ada jadwal",
+      "0 jadwal",
+      "masih kosong",
+      "hubungi kua"
+    ],
+    "id": 378
+  },
+  {
+    "kategori": "Cek Jadwal Harian",
+    "pertanyaan": "Apakah pada hari Sabtu, tanggal 17 Oktober 2026 (17-10-2026) ada jadwal nikah?",
+    "jawaban": "Ya, ada jadwal. Berdasarkan data, pada hari Sabtu, 17 Oktober 2026 (17-10-2026) tercatat ada 3 jadwal akad nikah. Untuk menanyakan apakah masih tersedia jam akad atau slot kosong pada tanggal tersebut, silakan menghubungi KUA bersangkutan.",
+    "tags": [
+      "cek tanggal",
+      "jadwal harian",
+      "sabtu",
+      "akhir pekan",
+      "17-10-2026",
+      "17 oktober 2026",
+      "oktober 2026",
+      "ada jadwal",
+      "3 jadwal",
+      "terisi"
+    ],
+    "id": 379
+  },
+  {
+    "kategori": "Cek Jadwal Harian",
+    "pertanyaan": "Apakah pada hari Minggu, tanggal 18 Oktober 2026 (18-10-2026) ada jadwal nikah?",
+    "jawaban": "Ya, ada jadwal. Berdasarkan data, pada hari Minggu, 18 Oktober 2026 (18-10-2026) tercatat ada 6 jadwal akad nikah. Untuk menanyakan apakah masih tersedia jam akad atau slot kosong pada tanggal tersebut, silakan menghubungi KUA bersangkutan.",
+    "tags": [
+      "cek tanggal",
+      "jadwal harian",
+      "minggu",
+      "akhir pekan",
+      "18-10-2026",
+      "18 oktober 2026",
+      "oktober 2026",
+      "ada jadwal",
+      "6 jadwal",
+      "terisi"
+    ],
+    "id": 380
+  },
+  {
+    "kategori": "Cek Jadwal Harian",
+    "pertanyaan": "Apakah pada hari Senin, tanggal 19 Oktober 2026 (19-10-2026) ada jadwal nikah?",
+    "jawaban": "Ya, ada jadwal. Berdasarkan data, pada hari Senin, 19 Oktober 2026 (19-10-2026) tercatat ada 2 jadwal akad nikah. Untuk menanyakan apakah masih tersedia jam akad atau slot kosong pada tanggal tersebut, silakan menghubungi KUA bersangkutan.",
+    "tags": [
+      "cek tanggal",
+      "jadwal harian",
+      "senin",
+      "hari kerja",
+      "19-10-2026",
+      "19 oktober 2026",
+      "oktober 2026",
+      "ada jadwal",
+      "2 jadwal",
+      "terisi"
+    ],
+    "id": 381
+  },
+  {
+    "kategori": "Cek Jadwal Harian",
+    "pertanyaan": "Apakah pada hari Selasa, tanggal 20 Oktober 2026 (20-10-2026) ada jadwal nikah?",
+    "jawaban": "Berdasarkan data yang tersedia, tidak ada jadwal akad nikah yang tercatat pada hari Selasa, 20 Oktober 2026 (20-10-2026) (0 jadwal / masih kosong). Untuk kepastian ketersediaan slot dan pendaftaran, silakan menghubungi KUA bersangkutan.",
+    "tags": [
+      "cek tanggal",
+      "jadwal harian",
+      "selasa",
+      "hari kerja",
+      "20-10-2026",
+      "20 oktober 2026",
+      "oktober 2026",
+      "kosong",
+      "tidak ada jadwal",
+      "0 jadwal",
+      "masih kosong",
+      "hubungi kua"
+    ],
+    "id": 382
+  },
+  {
+    "kategori": "Cek Jadwal Harian",
+    "pertanyaan": "Apakah pada hari Rabu, tanggal 21 Oktober 2026 (21-10-2026) ada jadwal nikah?",
+    "jawaban": "Ya, ada jadwal. Berdasarkan data, pada hari Rabu, 21 Oktober 2026 (21-10-2026) tercatat ada 1 jadwal akad nikah. Untuk menanyakan apakah masih tersedia jam akad atau slot kosong pada tanggal tersebut, silakan menghubungi KUA bersangkutan.",
+    "tags": [
+      "cek tanggal",
+      "jadwal harian",
+      "rabu",
+      "hari kerja",
+      "21-10-2026",
+      "21 oktober 2026",
+      "oktober 2026",
+      "ada jadwal",
+      "1 jadwal",
+      "terisi"
+    ],
+    "id": 383
+  },
+  {
+    "kategori": "Cek Jadwal Harian",
+    "pertanyaan": "Apakah pada hari Kamis, tanggal 22 Oktober 2026 (22-10-2026) ada jadwal nikah?",
+    "jawaban": "Berdasarkan data yang tersedia, tidak ada jadwal akad nikah yang tercatat pada hari Kamis, 22 Oktober 2026 (22-10-2026) (0 jadwal / masih kosong). Untuk kepastian ketersediaan slot dan pendaftaran, silakan menghubungi KUA bersangkutan.",
+    "tags": [
+      "cek tanggal",
+      "jadwal harian",
+      "kamis",
+      "hari kerja",
+      "22-10-2026",
+      "22 oktober 2026",
+      "oktober 2026",
+      "kosong",
+      "tidak ada jadwal",
+      "0 jadwal",
+      "masih kosong",
+      "hubungi kua"
+    ],
+    "id": 384
+  },
+  {
+    "kategori": "Cek Jadwal Harian",
+    "pertanyaan": "Apakah pada hari Jumat, tanggal 23 Oktober 2026 (23-10-2026) ada jadwal nikah?",
+    "jawaban": "Berdasarkan data yang tersedia, tidak ada jadwal akad nikah yang tercatat pada hari Jumat, 23 Oktober 2026 (23-10-2026) (0 jadwal / masih kosong). Untuk kepastian ketersediaan slot dan pendaftaran, silakan menghubungi KUA bersangkutan.",
+    "tags": [
+      "cek tanggal",
+      "jadwal harian",
+      "jumat",
+      "hari kerja",
+      "23-10-2026",
+      "23 oktober 2026",
+      "oktober 2026",
+      "kosong",
+      "tidak ada jadwal",
+      "0 jadwal",
+      "masih kosong",
+      "hubungi kua"
+    ],
+    "id": 385
+  },
+  {
+    "kategori": "Cek Jadwal Harian",
+    "pertanyaan": "Apakah pada hari Sabtu, tanggal 24 Oktober 2026 (24-10-2026) ada jadwal nikah?",
+    "jawaban": "Ya, ada jadwal. Berdasarkan data, pada hari Sabtu, 24 Oktober 2026 (24-10-2026) tercatat ada 1 jadwal akad nikah. Untuk menanyakan apakah masih tersedia jam akad atau slot kosong pada tanggal tersebut, silakan menghubungi KUA bersangkutan.",
+    "tags": [
+      "cek tanggal",
+      "jadwal harian",
+      "sabtu",
+      "akhir pekan",
+      "24-10-2026",
+      "24 oktober 2026",
+      "oktober 2026",
+      "ada jadwal",
+      "1 jadwal",
+      "terisi"
+    ],
+    "id": 386
+  },
+  {
+    "kategori": "Cek Jadwal Harian",
+    "pertanyaan": "Apakah pada hari Minggu, tanggal 25 Oktober 2026 (25-10-2026) ada jadwal nikah?",
+    "jawaban": "Ya, ada jadwal. Berdasarkan data, pada hari Minggu, 25 Oktober 2026 (25-10-2026) tercatat ada 3 jadwal akad nikah. Untuk menanyakan apakah masih tersedia jam akad atau slot kosong pada tanggal tersebut, silakan menghubungi KUA bersangkutan.",
+    "tags": [
+      "cek tanggal",
+      "jadwal harian",
+      "minggu",
+      "akhir pekan",
+      "25-10-2026",
+      "25 oktober 2026",
+      "oktober 2026",
+      "ada jadwal",
+      "3 jadwal",
+      "terisi"
+    ],
+    "id": 387
+  },
+  {
+    "kategori": "Cek Jadwal Harian",
+    "pertanyaan": "Apakah pada hari Senin, tanggal 26 Oktober 2026 (26-10-2026) ada jadwal nikah?",
+    "jawaban": "Berdasarkan data yang tersedia, tidak ada jadwal akad nikah yang tercatat pada hari Senin, 26 Oktober 2026 (26-10-2026) (0 jadwal / masih kosong). Untuk kepastian ketersediaan slot dan pendaftaran, silakan menghubungi KUA bersangkutan.",
+    "tags": [
+      "cek tanggal",
+      "jadwal harian",
+      "senin",
+      "hari kerja",
+      "26-10-2026",
+      "26 oktober 2026",
+      "oktober 2026",
+      "kosong",
+      "tidak ada jadwal",
+      "0 jadwal",
+      "masih kosong",
+      "hubungi kua"
+    ],
+    "id": 388
+  },
+  {
+    "kategori": "Cek Jadwal Harian",
+    "pertanyaan": "Apakah pada hari Selasa, tanggal 27 Oktober 2026 (27-10-2026) ada jadwal nikah?",
+    "jawaban": "Berdasarkan data yang tersedia, tidak ada jadwal akad nikah yang tercatat pada hari Selasa, 27 Oktober 2026 (27-10-2026) (0 jadwal / masih kosong). Untuk kepastian ketersediaan slot dan pendaftaran, silakan menghubungi KUA bersangkutan.",
+    "tags": [
+      "cek tanggal",
+      "jadwal harian",
+      "selasa",
+      "hari kerja",
+      "27-10-2026",
+      "27 oktober 2026",
+      "oktober 2026",
+      "kosong",
+      "tidak ada jadwal",
+      "0 jadwal",
+      "masih kosong",
+      "hubungi kua"
+    ],
+    "id": 389
+  },
+  {
+    "kategori": "Cek Jadwal Harian",
+    "pertanyaan": "Apakah pada hari Rabu, tanggal 28 Oktober 2026 (28-10-2026) ada jadwal nikah?",
+    "jawaban": "Berdasarkan data yang tersedia, tidak ada jadwal akad nikah yang tercatat pada hari Rabu, 28 Oktober 2026 (28-10-2026) (0 jadwal / masih kosong). Untuk kepastian ketersediaan slot dan pendaftaran, silakan menghubungi KUA bersangkutan.",
+    "tags": [
+      "cek tanggal",
+      "jadwal harian",
+      "rabu",
+      "hari kerja",
+      "28-10-2026",
+      "28 oktober 2026",
+      "oktober 2026",
+      "kosong",
+      "tidak ada jadwal",
+      "0 jadwal",
+      "masih kosong",
+      "hubungi kua"
+    ],
+    "id": 390
+  },
+  {
+    "kategori": "Cek Jadwal Harian",
+    "pertanyaan": "Apakah pada hari Kamis, tanggal 29 Oktober 2026 (29-10-2026) ada jadwal nikah?",
+    "jawaban": "Berdasarkan data yang tersedia, tidak ada jadwal akad nikah yang tercatat pada hari Kamis, 29 Oktober 2026 (29-10-2026) (0 jadwal / masih kosong). Untuk kepastian ketersediaan slot dan pendaftaran, silakan menghubungi KUA bersangkutan.",
+    "tags": [
+      "cek tanggal",
+      "jadwal harian",
+      "kamis",
+      "hari kerja",
+      "29-10-2026",
+      "29 oktober 2026",
+      "oktober 2026",
+      "kosong",
+      "tidak ada jadwal",
+      "0 jadwal",
+      "masih kosong",
+      "hubungi kua"
+    ],
+    "id": 391
+  },
+  {
+    "kategori": "Cek Jadwal Harian",
+    "pertanyaan": "Apakah pada hari Jumat, tanggal 30 Oktober 2026 (30-10-2026) ada jadwal nikah?",
+    "jawaban": "Ya, ada jadwal. Berdasarkan data, pada hari Jumat, 30 Oktober 2026 (30-10-2026) tercatat ada 2 jadwal akad nikah. Untuk menanyakan apakah masih tersedia jam akad atau slot kosong pada tanggal tersebut, silakan menghubungi KUA bersangkutan.",
+    "tags": [
+      "cek tanggal",
+      "jadwal harian",
+      "jumat",
+      "hari kerja",
+      "30-10-2026",
+      "30 oktober 2026",
+      "oktober 2026",
+      "ada jadwal",
+      "2 jadwal",
+      "terisi"
+    ],
+    "id": 392
+  },
+  {
+    "kategori": "Cek Jadwal Harian",
+    "pertanyaan": "Apakah pada hari Sabtu, tanggal 31 Oktober 2026 (31-10-2026) ada jadwal nikah?",
+    "jawaban": "Ya, ada jadwal. Berdasarkan data, pada hari Sabtu, 31 Oktober 2026 (31-10-2026) tercatat ada 1 jadwal akad nikah. Untuk menanyakan apakah masih tersedia jam akad atau slot kosong pada tanggal tersebut, silakan menghubungi KUA bersangkutan.",
+    "tags": [
+      "cek tanggal",
+      "jadwal harian",
+      "sabtu",
+      "akhir pekan",
+      "31-10-2026",
+      "31 oktober 2026",
+      "oktober 2026",
+      "ada jadwal",
+      "1 jadwal",
+      "terisi"
+    ],
+    "id": 393
+  },
+  {
+    "kategori": "Cek Jadwal Harian",
+    "pertanyaan": "Apakah pada hari Minggu, tanggal 1 November 2026 (01-11-2026) ada jadwal nikah?",
+    "jawaban": "Ya, ada jadwal. Berdasarkan data, pada hari Minggu, 01 November 2026 (01-11-2026) tercatat ada 5 jadwal akad nikah. Untuk menanyakan apakah masih tersedia jam akad atau slot kosong pada tanggal tersebut, silakan menghubungi KUA bersangkutan.",
+    "tags": [
+      "cek tanggal",
+      "jadwal harian",
+      "minggu",
+      "akhir pekan",
+      "01-11-2026",
+      "1 november 2026",
+      "01 november 2026",
+      "november 2026",
+      "ada jadwal",
+      "5 jadwal",
+      "terisi"
+    ],
+    "id": 394
+  },
+  {
+    "kategori": "Cek Jadwal Harian",
+    "pertanyaan": "Apakah pada hari Senin, tanggal 2 November 2026 (02-11-2026) ada jadwal nikah?",
+    "jawaban": "Ya, ada jadwal. Berdasarkan data, pada hari Senin, 02 November 2026 (02-11-2026) tercatat ada 1 jadwal akad nikah. Untuk menanyakan apakah masih tersedia jam akad atau slot kosong pada tanggal tersebut, silakan menghubungi KUA bersangkutan.",
+    "tags": [
+      "cek tanggal",
+      "jadwal harian",
+      "senin",
+      "hari kerja",
+      "02-11-2026",
+      "2 november 2026",
+      "02 november 2026",
+      "november 2026",
+      "ada jadwal",
+      "1 jadwal",
+      "terisi"
+    ],
+    "id": 395
+  },
+  {
+    "kategori": "Cek Jadwal Harian",
+    "pertanyaan": "Apakah pada hari Selasa, tanggal 3 November 2026 (03-11-2026) ada jadwal nikah?",
+    "jawaban": "Berdasarkan data yang tersedia, tidak ada jadwal akad nikah yang tercatat pada hari Selasa, 03 November 2026 (03-11-2026) (0 jadwal / masih kosong). Untuk kepastian ketersediaan slot dan pendaftaran, silakan menghubungi KUA bersangkutan.",
+    "tags": [
+      "cek tanggal",
+      "jadwal harian",
+      "selasa",
+      "hari kerja",
+      "03-11-2026",
+      "3 november 2026",
+      "03 november 2026",
+      "november 2026",
+      "kosong",
+      "tidak ada jadwal",
+      "0 jadwal",
+      "masih kosong",
+      "hubungi kua"
+    ],
+    "id": 396
+  },
+  {
+    "kategori": "Cek Jadwal Harian",
+    "pertanyaan": "Apakah pada hari Rabu, tanggal 4 November 2026 (04-11-2026) ada jadwal nikah?",
+    "jawaban": "Ya, ada jadwal. Berdasarkan data, pada hari Rabu, 04 November 2026 (04-11-2026) tercatat ada 1 jadwal akad nikah. Untuk menanyakan apakah masih tersedia jam akad atau slot kosong pada tanggal tersebut, silakan menghubungi KUA bersangkutan.",
+    "tags": [
+      "cek tanggal",
+      "jadwal harian",
+      "rabu",
+      "hari kerja",
+      "04-11-2026",
+      "4 november 2026",
+      "04 november 2026",
+      "november 2026",
+      "ada jadwal",
+      "1 jadwal",
+      "terisi"
+    ],
+    "id": 397
+  },
+  {
+    "kategori": "Cek Jadwal Harian",
+    "pertanyaan": "Apakah pada hari Kamis, tanggal 5 November 2026 (05-11-2026) ada jadwal nikah?",
+    "jawaban": "Berdasarkan data yang tersedia, tidak ada jadwal akad nikah yang tercatat pada hari Kamis, 05 November 2026 (05-11-2026) (0 jadwal / masih kosong). Untuk kepastian ketersediaan slot dan pendaftaran, silakan menghubungi KUA bersangkutan.",
+    "tags": [
+      "cek tanggal",
+      "jadwal harian",
+      "kamis",
+      "hari kerja",
+      "05-11-2026",
+      "5 november 2026",
+      "05 november 2026",
+      "november 2026",
+      "kosong",
+      "tidak ada jadwal",
+      "0 jadwal",
+      "masih kosong",
+      "hubungi kua"
+    ],
+    "id": 398
+  },
+  {
+    "kategori": "Cek Jadwal Harian",
+    "pertanyaan": "Apakah pada hari Jumat, tanggal 6 November 2026 (06-11-2026) ada jadwal nikah?",
+    "jawaban": "Ya, ada jadwal. Berdasarkan data, pada hari Jumat, 06 November 2026 (06-11-2026) tercatat ada 3 jadwal akad nikah. Untuk menanyakan apakah masih tersedia jam akad atau slot kosong pada tanggal tersebut, silakan menghubungi KUA bersangkutan.",
+    "tags": [
+      "cek tanggal",
+      "jadwal harian",
+      "jumat",
+      "hari kerja",
+      "06-11-2026",
+      "6 november 2026",
+      "06 november 2026",
+      "november 2026",
+      "ada jadwal",
+      "3 jadwal",
+      "terisi"
+    ],
+    "id": 399
+  },
+  {
+    "kategori": "Cek Jadwal Harian",
+    "pertanyaan": "Apakah pada hari Sabtu, tanggal 7 November 2026 (07-11-2026) ada jadwal nikah?",
+    "jawaban": "Ya, ada jadwal. Berdasarkan data, pada hari Sabtu, 07 November 2026 (07-11-2026) tercatat ada 7 jadwal akad nikah. Untuk menanyakan apakah masih tersedia jam akad atau slot kosong pada tanggal tersebut, silakan menghubungi KUA bersangkutan.",
+    "tags": [
+      "cek tanggal",
+      "jadwal harian",
+      "sabtu",
+      "akhir pekan",
+      "07-11-2026",
+      "7 november 2026",
+      "07 november 2026",
+      "november 2026",
+      "ada jadwal",
+      "7 jadwal",
+      "terisi"
+    ],
+    "id": 400
+  },
+  {
+    "kategori": "Cek Jadwal Harian",
+    "pertanyaan": "Apakah pada hari Minggu, tanggal 8 November 2026 (08-11-2026) ada jadwal nikah?",
+    "jawaban": "Ya, ada jadwal. Berdasarkan data, pada hari Minggu, 08 November 2026 (08-11-2026) tercatat ada 4 jadwal akad nikah. Untuk menanyakan apakah masih tersedia jam akad atau slot kosong pada tanggal tersebut, silakan menghubungi KUA bersangkutan.",
+    "tags": [
+      "cek tanggal",
+      "jadwal harian",
+      "minggu",
+      "akhir pekan",
+      "08-11-2026",
+      "8 november 2026",
+      "08 november 2026",
+      "november 2026",
+      "ada jadwal",
+      "4 jadwal",
+      "terisi"
+    ],
+    "id": 401
+  },
+  {
+    "kategori": "Cek Jadwal Harian",
+    "pertanyaan": "Apakah pada hari Senin, tanggal 9 November 2026 (09-11-2026) ada jadwal nikah?",
+    "jawaban": "Ya, ada jadwal. Berdasarkan data, pada hari Senin, 09 November 2026 (09-11-2026) tercatat ada 1 jadwal akad nikah. Untuk menanyakan apakah masih tersedia jam akad atau slot kosong pada tanggal tersebut, silakan menghubungi KUA bersangkutan.",
+    "tags": [
+      "cek tanggal",
+      "jadwal harian",
+      "senin",
+      "hari kerja",
+      "09-11-2026",
+      "9 november 2026",
+      "09 november 2026",
+      "november 2026",
+      "ada jadwal",
+      "1 jadwal",
+      "terisi"
+    ],
+    "id": 402
+  },
+  {
+    "kategori": "Cek Jadwal Harian",
+    "pertanyaan": "Apakah pada hari Selasa, tanggal 10 November 2026 (10-11-2026) ada jadwal nikah?",
+    "jawaban": "Ya, ada jadwal. Berdasarkan data, pada hari Selasa, 10 November 2026 (10-11-2026) tercatat ada 1 jadwal akad nikah. Untuk menanyakan apakah masih tersedia jam akad atau slot kosong pada tanggal tersebut, silakan menghubungi KUA bersangkutan.",
+    "tags": [
+      "cek tanggal",
+      "jadwal harian",
+      "selasa",
+      "hari kerja",
+      "10-11-2026",
+      "10 november 2026",
+      "november 2026",
+      "ada jadwal",
+      "1 jadwal",
+      "terisi"
+    ],
+    "id": 403
+  },
+  {
+    "kategori": "Cek Jadwal Harian",
+    "pertanyaan": "Apakah pada hari Rabu, tanggal 11 November 2026 (11-11-2026) ada jadwal nikah?",
+    "jawaban": "Ya, ada jadwal. Berdasarkan data, pada hari Rabu, 11 November 2026 (11-11-2026) tercatat ada 1 jadwal akad nikah. Untuk menanyakan apakah masih tersedia jam akad atau slot kosong pada tanggal tersebut, silakan menghubungi KUA bersangkutan.",
+    "tags": [
+      "cek tanggal",
+      "jadwal harian",
+      "rabu",
+      "hari kerja",
+      "11-11-2026",
+      "11 november 2026",
+      "november 2026",
+      "ada jadwal",
+      "1 jadwal",
+      "terisi"
+    ],
+    "id": 404
+  },
+  {
+    "kategori": "Cek Jadwal Harian",
+    "pertanyaan": "Apakah pada hari Kamis, tanggal 12 November 2026 (12-11-2026) ada jadwal nikah?",
+    "jawaban": "Ya, ada jadwal. Berdasarkan data, pada hari Kamis, 12 November 2026 (12-11-2026) tercatat ada 2 jadwal akad nikah. Untuk menanyakan apakah masih tersedia jam akad atau slot kosong pada tanggal tersebut, silakan menghubungi KUA bersangkutan.",
+    "tags": [
+      "cek tanggal",
+      "jadwal harian",
+      "kamis",
+      "hari kerja",
+      "12-11-2026",
+      "12 november 2026",
+      "november 2026",
+      "ada jadwal",
+      "2 jadwal",
+      "terisi"
+    ],
+    "id": 405
+  },
+  {
+    "kategori": "Cek Jadwal Harian",
+    "pertanyaan": "Apakah pada hari Jumat, tanggal 13 November 2026 (13-11-2026) ada jadwal nikah?",
+    "jawaban": "Ya, ada jadwal. Berdasarkan data, pada hari Jumat, 13 November 2026 (13-11-2026) tercatat ada 2 jadwal akad nikah. Untuk menanyakan apakah masih tersedia jam akad atau slot kosong pada tanggal tersebut, silakan menghubungi KUA bersangkutan.",
+    "tags": [
+      "cek tanggal",
+      "jadwal harian",
+      "jumat",
+      "hari kerja",
+      "13-11-2026",
+      "13 november 2026",
+      "november 2026",
+      "ada jadwal",
+      "2 jadwal",
+      "terisi"
+    ],
+    "id": 406
+  },
+  {
+    "kategori": "Cek Jadwal Harian",
+    "pertanyaan": "Apakah pada hari Sabtu, tanggal 14 November 2026 (14-11-2026) ada jadwal nikah?",
+    "jawaban": "Ya, ada jadwal. Berdasarkan data, pada hari Sabtu, 14 November 2026 (14-11-2026) tercatat ada 1 jadwal akad nikah. Untuk menanyakan apakah masih tersedia jam akad atau slot kosong pada tanggal tersebut, silakan menghubungi KUA bersangkutan.",
+    "tags": [
+      "cek tanggal",
+      "jadwal harian",
+      "sabtu",
+      "akhir pekan",
+      "14-11-2026",
+      "14 november 2026",
+      "november 2026",
+      "ada jadwal",
+      "1 jadwal",
+      "terisi"
+    ],
+    "id": 407
+  },
+  {
+    "kategori": "Cek Jadwal Harian",
+    "pertanyaan": "Apakah pada hari Minggu, tanggal 15 November 2026 (15-11-2026) ada jadwal nikah?",
+    "jawaban": "Ya, ada jadwal. Berdasarkan data, pada hari Minggu, 15 November 2026 (15-11-2026) tercatat ada 6 jadwal akad nikah. Untuk menanyakan apakah masih tersedia jam akad atau slot kosong pada tanggal tersebut, silakan menghubungi KUA bersangkutan.",
+    "tags": [
+      "cek tanggal",
+      "jadwal harian",
+      "minggu",
+      "akhir pekan",
+      "15-11-2026",
+      "15 november 2026",
+      "november 2026",
+      "ada jadwal",
+      "6 jadwal",
+      "terisi"
+    ],
+    "id": 408
+  },
+  {
+    "kategori": "Cek Jadwal Harian",
+    "pertanyaan": "Apakah pada hari Senin, tanggal 16 November 2026 (16-11-2026) ada jadwal nikah?",
+    "jawaban": "Ya, ada jadwal. Berdasarkan data, pada hari Senin, 16 November 2026 (16-11-2026) tercatat ada 4 jadwal akad nikah. Untuk menanyakan apakah masih tersedia jam akad atau slot kosong pada tanggal tersebut, silakan menghubungi KUA bersangkutan.",
+    "tags": [
+      "cek tanggal",
+      "jadwal harian",
+      "senin",
+      "hari kerja",
+      "16-11-2026",
+      "16 november 2026",
+      "november 2026",
+      "ada jadwal",
+      "4 jadwal",
+      "terisi"
+    ],
+    "id": 409
+  },
+  {
+    "kategori": "Cek Jadwal Harian",
+    "pertanyaan": "Apakah pada hari Selasa, tanggal 17 November 2026 (17-11-2026) ada jadwal nikah?",
+    "jawaban": "Berdasarkan data yang tersedia, tidak ada jadwal akad nikah yang tercatat pada hari Selasa, 17 November 2026 (17-11-2026) (0 jadwal / masih kosong). Untuk kepastian ketersediaan slot dan pendaftaran, silakan menghubungi KUA bersangkutan.",
+    "tags": [
+      "cek tanggal",
+      "jadwal harian",
+      "selasa",
+      "hari kerja",
+      "17-11-2026",
+      "17 november 2026",
+      "november 2026",
+      "kosong",
+      "tidak ada jadwal",
+      "0 jadwal",
+      "masih kosong",
+      "hubungi kua"
+    ],
+    "id": 410
+  },
+  {
+    "kategori": "Cek Jadwal Harian",
+    "pertanyaan": "Apakah pada hari Rabu, tanggal 18 November 2026 (18-11-2026) ada jadwal nikah?",
+    "jawaban": "Berdasarkan data yang tersedia, tidak ada jadwal akad nikah yang tercatat pada hari Rabu, 18 November 2026 (18-11-2026) (0 jadwal / masih kosong). Untuk kepastian ketersediaan slot dan pendaftaran, silakan menghubungi KUA bersangkutan.",
+    "tags": [
+      "cek tanggal",
+      "jadwal harian",
+      "rabu",
+      "hari kerja",
+      "18-11-2026",
+      "18 november 2026",
+      "november 2026",
+      "kosong",
+      "tidak ada jadwal",
+      "0 jadwal",
+      "masih kosong",
+      "hubungi kua"
+    ],
+    "id": 411
+  },
+  {
+    "kategori": "Cek Jadwal Harian",
+    "pertanyaan": "Apakah pada hari Kamis, tanggal 19 November 2026 (19-11-2026) ada jadwal nikah?",
+    "jawaban": "Berdasarkan data yang tersedia, tidak ada jadwal akad nikah yang tercatat pada hari Kamis, 19 November 2026 (19-11-2026) (0 jadwal / masih kosong). Untuk kepastian ketersediaan slot dan pendaftaran, silakan menghubungi KUA bersangkutan.",
+    "tags": [
+      "cek tanggal",
+      "jadwal harian",
+      "kamis",
+      "hari kerja",
+      "19-11-2026",
+      "19 november 2026",
+      "november 2026",
+      "kosong",
+      "tidak ada jadwal",
+      "0 jadwal",
+      "masih kosong",
+      "hubungi kua"
+    ],
+    "id": 412
+  },
+  {
+    "kategori": "Cek Jadwal Harian",
+    "pertanyaan": "Apakah pada hari Jumat, tanggal 20 November 2026 (20-11-2026) ada jadwal nikah?",
+    "jawaban": "Ya, ada jadwal. Berdasarkan data, pada hari Jumat, 20 November 2026 (20-11-2026) tercatat ada 2 jadwal akad nikah. Untuk menanyakan apakah masih tersedia jam akad atau slot kosong pada tanggal tersebut, silakan menghubungi KUA bersangkutan.",
+    "tags": [
+      "cek tanggal",
+      "jadwal harian",
+      "jumat",
+      "hari kerja",
+      "20-11-2026",
+      "20 november 2026",
+      "november 2026",
+      "ada jadwal",
+      "2 jadwal",
+      "terisi"
+    ],
+    "id": 413
+  },
+  {
+    "kategori": "Cek Jadwal Harian",
+    "pertanyaan": "Apakah pada hari Sabtu, tanggal 21 November 2026 (21-11-2026) ada jadwal nikah?",
+    "jawaban": "Mohon maaf, data jadwal akad nikah untuk hari Sabtu, 21 November 2026 (21-11-2026) belum tersedia di sistem (data November 2026 hanya sampai 20 November 2026). Silakan menghubungi KUA bersangkutan secara langsung untuk mengecek ketersediaan jadwal.",
+    "tags": [
+      "cek tanggal",
+      "jadwal harian",
+      "sabtu",
+      "akhir pekan",
+      "21-11-2026",
+      "21 november 2026",
+      "november 2026",
+      "tidak ada data",
+      "belum tersedia",
+      "hubungi kua"
+    ],
+    "id": 414
+  },
+  {
+    "kategori": "Cek Jadwal Harian",
+    "pertanyaan": "Apakah pada hari Minggu, tanggal 22 November 2026 (22-11-2026) ada jadwal nikah?",
+    "jawaban": "Mohon maaf, data jadwal akad nikah untuk hari Minggu, 22 November 2026 (22-11-2026) belum tersedia di sistem (data November 2026 hanya sampai 20 November 2026). Silakan menghubungi KUA bersangkutan secara langsung untuk mengecek ketersediaan jadwal.",
+    "tags": [
+      "cek tanggal",
+      "jadwal harian",
+      "minggu",
+      "akhir pekan",
+      "22-11-2026",
+      "22 november 2026",
+      "november 2026",
+      "tidak ada data",
+      "belum tersedia",
+      "hubungi kua"
+    ],
+    "id": 415
+  },
+  {
+    "kategori": "Cek Jadwal Harian",
+    "pertanyaan": "Apakah pada hari Senin, tanggal 23 November 2026 (23-11-2026) ada jadwal nikah?",
+    "jawaban": "Mohon maaf, data jadwal akad nikah untuk hari Senin, 23 November 2026 (23-11-2026) belum tersedia di sistem (data November 2026 hanya sampai 20 November 2026). Silakan menghubungi KUA bersangkutan secara langsung untuk mengecek ketersediaan jadwal.",
+    "tags": [
+      "cek tanggal",
+      "jadwal harian",
+      "senin",
+      "hari kerja",
+      "23-11-2026",
+      "23 november 2026",
+      "november 2026",
+      "tidak ada data",
+      "belum tersedia",
+      "hubungi kua"
+    ],
+    "id": 416
+  },
+  {
+    "kategori": "Cek Jadwal Harian",
+    "pertanyaan": "Apakah pada hari Selasa, tanggal 24 November 2026 (24-11-2026) ada jadwal nikah?",
+    "jawaban": "Mohon maaf, data jadwal akad nikah untuk hari Selasa, 24 November 2026 (24-11-2026) belum tersedia di sistem (data November 2026 hanya sampai 20 November 2026). Silakan menghubungi KUA bersangkutan secara langsung untuk mengecek ketersediaan jadwal.",
+    "tags": [
+      "cek tanggal",
+      "jadwal harian",
+      "selasa",
+      "hari kerja",
+      "24-11-2026",
+      "24 november 2026",
+      "november 2026",
+      "tidak ada data",
+      "belum tersedia",
+      "hubungi kua"
+    ],
+    "id": 417
+  },
+  {
+    "kategori": "Cek Jadwal Harian",
+    "pertanyaan": "Apakah pada hari Rabu, tanggal 25 November 2026 (25-11-2026) ada jadwal nikah?",
+    "jawaban": "Mohon maaf, data jadwal akad nikah untuk hari Rabu, 25 November 2026 (25-11-2026) belum tersedia di sistem (data November 2026 hanya sampai 20 November 2026). Silakan menghubungi KUA bersangkutan secara langsung untuk mengecek ketersediaan jadwal.",
+    "tags": [
+      "cek tanggal",
+      "jadwal harian",
+      "rabu",
+      "hari kerja",
+      "25-11-2026",
+      "25 november 2026",
+      "november 2026",
+      "tidak ada data",
+      "belum tersedia",
+      "hubungi kua"
+    ],
+    "id": 418
+  },
+  {
+    "kategori": "Cek Jadwal Harian",
+    "pertanyaan": "Apakah pada hari Kamis, tanggal 26 November 2026 (26-11-2026) ada jadwal nikah?",
+    "jawaban": "Mohon maaf, data jadwal akad nikah untuk hari Kamis, 26 November 2026 (26-11-2026) belum tersedia di sistem (data November 2026 hanya sampai 20 November 2026). Silakan menghubungi KUA bersangkutan secara langsung untuk mengecek ketersediaan jadwal.",
+    "tags": [
+      "cek tanggal",
+      "jadwal harian",
+      "kamis",
+      "hari kerja",
+      "26-11-2026",
+      "26 november 2026",
+      "november 2026",
+      "tidak ada data",
+      "belum tersedia",
+      "hubungi kua"
+    ],
+    "id": 419
+  },
+  {
+    "kategori": "Cek Jadwal Harian",
+    "pertanyaan": "Apakah pada hari Jumat, tanggal 27 November 2026 (27-11-2026) ada jadwal nikah?",
+    "jawaban": "Mohon maaf, data jadwal akad nikah untuk hari Jumat, 27 November 2026 (27-11-2026) belum tersedia di sistem (data November 2026 hanya sampai 20 November 2026). Silakan menghubungi KUA bersangkutan secara langsung untuk mengecek ketersediaan jadwal.",
+    "tags": [
+      "cek tanggal",
+      "jadwal harian",
+      "jumat",
+      "hari kerja",
+      "27-11-2026",
+      "27 november 2026",
+      "november 2026",
+      "tidak ada data",
+      "belum tersedia",
+      "hubungi kua"
+    ],
+    "id": 420
+  },
+  {
+    "kategori": "Cek Jadwal Harian",
+    "pertanyaan": "Apakah pada hari Sabtu, tanggal 28 November 2026 (28-11-2026) ada jadwal nikah?",
+    "jawaban": "Mohon maaf, data jadwal akad nikah untuk hari Sabtu, 28 November 2026 (28-11-2026) belum tersedia di sistem (data November 2026 hanya sampai 20 November 2026). Silakan menghubungi KUA bersangkutan secara langsung untuk mengecek ketersediaan jadwal.",
+    "tags": [
+      "cek tanggal",
+      "jadwal harian",
+      "sabtu",
+      "akhir pekan",
+      "28-11-2026",
+      "28 november 2026",
+      "november 2026",
+      "tidak ada data",
+      "belum tersedia",
+      "hubungi kua"
+    ],
+    "id": 421
+  },
+  {
+    "kategori": "Cek Jadwal Harian",
+    "pertanyaan": "Apakah pada hari Minggu, tanggal 29 November 2026 (29-11-2026) ada jadwal nikah?",
+    "jawaban": "Mohon maaf, data jadwal akad nikah untuk hari Minggu, 29 November 2026 (29-11-2026) belum tersedia di sistem (data November 2026 hanya sampai 20 November 2026). Silakan menghubungi KUA bersangkutan secara langsung untuk mengecek ketersediaan jadwal.",
+    "tags": [
+      "cek tanggal",
+      "jadwal harian",
+      "minggu",
+      "akhir pekan",
+      "29-11-2026",
+      "29 november 2026",
+      "november 2026",
+      "tidak ada data",
+      "belum tersedia",
+      "hubungi kua"
+    ],
+    "id": 422
+  },
+  {
+    "kategori": "Cek Jadwal Harian",
+    "pertanyaan": "Apakah pada hari Senin, tanggal 30 November 2026 (30-11-2026) ada jadwal nikah?",
+    "jawaban": "Mohon maaf, data jadwal akad nikah untuk hari Senin, 30 November 2026 (30-11-2026) belum tersedia di sistem (data November 2026 hanya sampai 20 November 2026). Silakan menghubungi KUA bersangkutan secara langsung untuk mengecek ketersediaan jadwal.",
+    "tags": [
+      "cek tanggal",
+      "jadwal harian",
+      "senin",
+      "hari kerja",
+      "30-11-2026",
+      "30 november 2026",
+      "november 2026",
+      "tidak ada data",
+      "belum tersedia",
+      "hubungi kua"
+    ],
+    "id": 423
   }
 ]

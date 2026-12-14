@@ -1,0 +1,597 @@
+[
+  {
+    "id": 1,
+    "kategori": "Syarat & Dokumen",
+    "pertanyaan": "Apa syarat utama daftar nikah di KUA?",
+    "jawaban": "Syarat utama meliputi surat pengantar nikah dari kelurahan/desa (N1-N4), fotokopi KTP, Kartu Keluarga (KK), Akta Kelahiran, ijazah terakhir, pas foto latar biru (2x3 sebanyak 4 lembar dan 4x6 sebanyak 2 lembar), serta surat keterangan kesehatan dan imunisasi TT dari Puskesmas.",
+    "tags": ["syarat", "dokumen", "pendaftaran", "kua"]
+  },
+  {
+    "id": 2,
+    "kategori": "Biaya & PNBP",
+    "pertanyaan": "Berapa biaya nikah di kantor KUA?",
+    "jawaban": "Nikah di kantor KUA pada hari dan jam kerja adalah gratis atau Rp0.",
+    "tags": ["biaya", "gratis", "pnbp", "kua"]
+  },
+  {
+    "id": 3,
+    "kategori": "Biaya & PNBP",
+    "pertanyaan": "Berapa biaya nikah di luar kantor KUA atau di hari libur?",
+    "jawaban": "Nikah di luar kantor KUA atau di luar hari dan jam kerja dikenakan biaya PNBP sebesar Rp600.000 yang dibayarkan resmi melalui bank persepsi atau kantor pos menggunakan kode billing.",
+    "tags": ["biaya", "luar kantor", "tarif", "600000"]
+  },
+  {
+    "id": 4,
+    "kategori": "Waktu Pendaftaran",
+    "pertanyaan": "Kapan batas waktu paling lambat pendaftaran nikah?",
+    "jawaban": "Pendaftaran kehendak nikah paling lambat adalah 10 hari kerja sebelum tanggal pelaksanaan akad nikah sesuai PMA No. 30 Tahun 2024.",
+    "tags": ["waktu", "deadline", "pendaftaran", "10 hari kerja"]
+  },
+  {
+    "id": 5,
+    "kategori": "Waktu Pendaftaran",
+    "pertanyaan": "Bagaimana jika daftar nikah kurang dari 10 hari kerja?",
+    "jawaban": "Pendaftaran kurang dari 10 hari kerja wajib melampirkan surat dispensasi dari Camat atau Kepala KUA Kecamatan setempat sesuai ketentuan PMA No. 30 Tahun 2024.",
+    "tags": ["dispensasi", "camat", "kurang 10 hari", "kepala kua"]
+  },
+  {
+    "id": 6,
+    "kategori": "Usia Perkawinan",
+    "pertanyaan": "Berapa usia minimal untuk menikah sesuai undang-undang?",
+    "jawaban": "Berdasarkan Pasal 7 UU No. 1 Tahun 1974 yang diubah dengan UU No. 16 Tahun 2019, usia minimal untuk menikah bagi laki-laki dan perempuan adalah 19 tahun.",
+    "tags": ["usia", "umur", "regulasi", "19 tahun"]
+  },
+  {
+    "id": 7,
+    "kategori": "Dispensasi Nikah",
+    "pertanyaan": "Bagaimana jika calon pengantin berusia di bawah 19 tahun?",
+    "jawaban": "Calon pengantin yang belum berusia 19 tahun wajib mengajukan dan mendapatkan penetapan dispensasi kawin dari Pengadilan Agama setempat sebelum mendaftar di KUA.",
+    "tags": ["dispensasi", "pengadilan", "usia", "19 tahun"]
+  },
+  {
+    "id": 8,
+    "kategori": "Wali Nikah",
+    "pertanyaan": "Siapa saja urutan wali nasab dalam pernikahan?",
+    "jawaban": "Urutan wali nasab menurut KHI Pasal 21 meliputi: Ayah kandung, Kakek (ayah dari ayah), Saudara laki-laki kandung, Saudara laki-laki seayah, dan Paman (saudara laki-laki ayah).",
+    "tags": ["wali", "nasab", "hukum islam", "khi"]
+  },
+  {
+    "id": 9,
+    "kategori": "Wali Nikah",
+    "pertanyaan": "Apa itu wali hakim dan kapan digunakan?",
+    "jawaban": "Wali hakim adalah wali yang ditunjuk oleh Menteri Agama (Kepala KUA/PPN) untuk menikahkan mempelai wanita jika wali nasab tidak ada, tidak mungkin hadir, atau menolak (adhal) setelah ada penetapan Pengadilan Agama.",
+    "tags": ["wali hakim", "kua", "pengganti wali"]
+  },
+  {
+    "id": 10,
+    "kategori": "Wali Nikah",
+    "pertanyaan": "Apa yang dimaksud dengan Wali Adhal?",
+    "jawaban": "Wali Adhal adalah wali nasab yang menolak atau keberatan menikahkan calon mempelai wanita tanpa alasan yang dibenarkan syariat, sehingga memerlukan penetapan Wali Hakim dari Pengadilan Agama.",
+    "tags": ["wali adhal", "masalah wali", "keberatan"]
+  },
+  {
+    "id": 11,
+    "kategori": "Dokumen",
+    "pertanyaan": "Apa itu formulir N1, N2, dan N4?",
+    "jawaban": "Formulir N1 adalah Surat Pengantar Nikah dari Desa/Kelurahan, Formulir N2 adalah Permohonan Kehendak Nikah kepada Kepala KUA, dan Formulir N4 adalah Surat Persetujuan kedua calon mempelai.",
+    "tags": ["n1", "n2", "n4", "kelurahan", "dokumen"]
+  },
+  {
+    "id": 12,
+    "kategori": "Rekomendasi Nikah",
+    "pertanyaan": "Bolehkah nikah di KUA beda domisili KTP?",
+    "jawaban": "Boleh, asalkan mengurus dan membawa Surat Rekomendasi Nikah dari KUA kecamatan asal sesuai alamat KTP untuk diserahkan ke KUA tujuan.",
+    "tags": ["rekomendasi", "pindah nikah", "domisili", "luar kecamatan"]
+  },
+  {
+    "id": 13,
+    "kategori": "Janda/Duda",
+    "pertanyaan": "Apa syarat nikah bagi janda atau duda cerai hidup?",
+    "jawaban": "Wajib menyerahkan Akta Cerai asli yang diterbitkan oleh Pengadilan Agama sebagai bukti perkawinan sebelumnya telah putus secara sah.",
+    "tags": ["janda", "duda", "cerai", "akta cerai"]
+  },
+  {
+    "id": 14,
+    "kategori": "Janda/Duda",
+    "pertanyaan": "Apa syarat nikah bagi janda atau duda karena pasangan meninggal?",
+    "jawaban": "Wajib menyerahkan Akta Kematian asli dari Disdukcapil atau surat keterangan kematian resmi pasangan sebelumnya.",
+    "tags": ["kematian", "akta kematian", "janda", "duda"]
+  },
+  {
+    "id": 15,
+    "kategori": "TNI/Polri",
+    "pertanyaan": "Apa syarat nikah bagi anggota TNI atau POLRI?",
+    "jawaban": "Wajib melampirkan Surat Izin Kawin (SIK) atau surat izin resmi dari komandan/pejabat kesatuan masing-masing selain dokumen persyaratan umum.",
+    "tags": ["tni", "polri", "izin komandan", "dokumen"]
+  },
+  {
+    "id": 16,
+    "kategori": "Kesehatan",
+    "pertanyaan": "Apakah calon pengantin wajib tes kesehatan dan berapa lama masa berlakunya?",
+    "jawaban": "Ya, calon pengantin wajib melakukan pemeriksaan kesehatan dan imunisasi Tetanus Toxoid (TT) di Puskesmas. Masa berlaku surat kesehatan umumnya 1 hingga 3 bulan sejak diterbitkan.",
+    "tags": ["kesehatan", "puskesmas", "suntik tt", "kadaluarsa"]
+  },
+  {
+    "id": 17,
+    "kategori": "SIMKAH",
+    "pertanyaan": "Bagaimana cara daftar nikah secara online melalui SIMKAH?",
+    "jawaban": "Pendaftaran dilakukan melalui situs resmi simkah4.kemenag.go.id dengan membuat akun, memilih menu daftar nikah, mengisi data calon pengantin dan wali, memilih jadwal/lokasi akad, serta mengunggah berkas digital.",
+    "tags": ["online", "simkah", "pendaftaran"]
+  },
+  {
+    "id": 18,
+    "kategori": "Buku Nikah",
+    "pertanyaan": "Bagaimana jika buku nikah hilang atau rusak?",
+    "jawaban": "Buku nikah yang hilang atau rusak dapat diterbitkan duplikatnya secara gratis di KUA penerbit dengan membawa surat kehilangan dari Kepolisian (jika hilang) atau fisik buku yang rusak.",
+    "tags": ["buku nikah hilang", "buku nikah rusak", "duplikat", "gratis"]
+  },
+  {
+    "id": 19,
+    "kategori": "Biaya & PNBP",
+    "pertanyaan": "Apakah membayar biaya nikah Rp600.000 boleh lewat petugas KUA atau penghulu?",
+    "jawaban": "Tidak boleh. Pembayaran PNBP Rp600.000 wajib disetor langsung ke kas negara melalui bank persepsi, ATM, mobile banking, atau kantor pos menggunakan kode billing resmi dari SIMKAH/KUA.",
+    "tags": ["pembayaran", "bank", "kode billing", "penghulu"]
+  },
+  {
+    "id": 20,
+    "kategori": "Mahar",
+    "pertanyaan": "Apa itu Mahar atau Mas Kawin dan apakah jumlahnya ditentukan KUA?",
+    "jawaban": "Mahar adalah pemberian wajib dari calon suami kepada calon istri (berupa uang, barang, atau jasa yang sah menurut Islam). Bentuk dan jumlahnya ditentukan berdasarkan kesepakatan kedua mempelai, bukan oleh KUA (Pasal 30 KHI).",
+    "tags": ["mahar", "mas kawin", "khi", "kesepakatan"]
+  },
+  {
+    "id": 21,
+    "kategori": "Prosedur",
+    "pertanyaan": "Siapa yang wajib hadir saat pemeriksaan nikah di KUA?",
+    "jawaban": "Calon pengantin pria, calon pengantin wanita, dan wali nikah wajib hadir langsung di KUA untuk verifikasi dan pemeriksaan data di hadapan penghulu.",
+    "tags": ["verifikasi", "pemeriksaan", "kehadiran"]
+  },
+  {
+    "id": 22,
+    "kategori": "Kartu Nikah Digital",
+    "pertanyaan": "Apa itu Kartu Nikah Digital dan apakah menggantikan buku nikah?",
+    "jawaban": "Kartu Nikah Digital adalah dokumen elektronik ber-QR Code dari SIMKAH sebagai pendamping ringkas, namun tidak menggantikan Buku Nikah fisik sebagai dokumen resmi utama pencatatan perkawinan.",
+    "tags": ["kartu nikah", "digital", "qr code", "buku nikah"]
+  },
+  {
+    "id": 23,
+    "kategori": "Masa Iddah",
+    "pertanyaan": "Apa itu masa Iddah dan berapa lama waktunya?",
+    "jawaban": "Masa iddah adalah masa tunggu bagi perempuan setelah putus perkawinan sebelum boleh menikah lagi. Menurut Pasal 153 KHI: cerai mati (tidak hamil) 4 bulan 10 hari, cerai hidup (masih haid) 3 kali suci/minimal 90 hari, tidak haid 90 hari, dan jika hamil sampai melahirkan.",
+    "tags": ["iddah", "wanita", "khi", "masa tunggu"]
+  },
+  {
+    "id": 24,
+    "kategori": "Saksi Nikah",
+    "pertanyaan": "Apa syarat dan berapa jumlah saksi dalam akad nikah?",
+    "jawaban": "Diperlukan minimal 2 orang saksi dari pihak keluarga/kerabat yang memenuhi syarat Pasal 25 KHI: laki-laki, beragama Islam, dewasa (baligh), berakal sehat (aqil), adil, dan memahami prosesi akad nikah.",
+    "tags": ["saksi", "syarat saksi", "baligh", "muslim", "khi"]
+  },
+  {
+    "id": 25,
+    "kategori": "WNA & Perkawinan Campuran",
+    "pertanyaan": "Apa syarat nikah dengan Warga Negara Asing (WNA)?",
+    "jawaban": "WNA wajib melampirkan surat izin/keterangan status belum menikah dari Kedutaan negara asal, fotokopi paspor dan visa yang berlaku, akta kelahiran, serta dokumen asing yang telah diterjemahkan resmi ke Bahasa Indonesia.",
+    "tags": ["wna", "asing", "paspor", "perkawinan campuran"]
+  },
+  {
+    "id": 26,
+    "kategori": "Prosedur",
+    "pertanyaan": "Apa tujuan dari Kursus Calon Pengantin (Suscatin / Bimwin)?",
+    "jawaban": "Bimbingan Perkawinan (Bimwin/Suscatin) bertujuan memberikan pembekalan ilmu agama, manajemen psikologi keluarga, dan kesehatan reproduksi agar pengantin siap membina keluarga sakinah.",
+    "tags": ["suscatin", "bimwin", "pembekalan"]
+  },
+  {
+    "id": 27,
+    "kategori": "Buku Nikah",
+    "pertanyaan": "Kapan buku nikah bisa diambil?",
+    "jawaban": "Buku nikah umumnya diserahkan langsung kepada pasangan suami dan istri sesaat setelah prosesi akad nikah dan penandatanganan akta nikah selesai.",
+    "tags": ["buku nikah", "serah terima", "akad"]
+  },
+  {
+    "id": 28,
+    "kategori": "Hukum",
+    "pertanyaan": "Apa itu Sighat Ta'liq?",
+    "jawaban": "Sighat Ta'liq adalah janji setia yang diucapkan suami setelah akad nikah mengenai perlindungan hak-hak istri sebagaimana tercantum di halaman dalam buku nikah.",
+    "tags": ["sighet taliq", "janji", "hak istri"]
+  },
+  {
+    "id": 29,
+    "kategori": "Khusus",
+    "pertanyaan": "Bagaimana prosedur nikah bagi mualaf?",
+    "jawaban": "Persyaratannya sama dengan syarat umum pendaftaran nikah, namun wajib melampirkan sertifikat atau surat keterangan ikrar masuk Islam resmi.",
+    "tags": ["mualaf", "islam", "sertifikat"]
+  },
+  {
+    "id": 30,
+    "kategori": "Pencatatan Nikah",
+    "pertanyaan": "Apakah nikah siri sah secara negara dan apa konsekuensinya?",
+    "jawaban": "Nikah siri tidak tercatat secara negara sehingga tidak memiliki kekuatan hukum dan tidak mendapatkan buku nikah. Konsekuensinya, istri dan anak kesulitan mengurus hak perdata serta akta kelahiran yang mencantumkan nama ayah.",
+    "tags": ["nikah siri", "hukum negara", "pencatatan", "anak"]
+  },
+  {
+    "id": 31,
+    "kategori": "Pencatatan Nikah",
+    "pertanyaan": "Apa itu Isbat Nikah dan di mana mengajukannya?",
+    "jawaban": "Isbat Nikah adalah permohonan pengesahan pernikahan yang belum tercatat (nikah siri) melalui persidangan di Pengadilan Agama (Pasal 7 KHI). Penetapan isbat menjadi dasar KUA menerbitkan buku nikah.",
+    "tags": ["isbat nikah", "sidang", "pengesahan", "pengadilan agama"]
+  },
+  {
+    "id": 32,
+    "kategori": "Dokumen",
+    "pertanyaan": "Bagaimana ketentuan pas foto untuk buku nikah?",
+    "jawaban": "Pas foto berukuran 2x3 (4 lembar) dan 4x6 (2 lembar) dengan latar belakang biru, berpakaian rapi/sopan, dan disarankan tidak menggunakan kacamata agar wajah terlihat jelas.",
+    "tags": ["foto", "pas foto", "biru", "kacamata"]
+  },
+  {
+    "id": 33,
+    "kategori": "Hukum",
+    "pertanyaan": "Siapa yang berhak mengisi khutbah nikah?",
+    "jawaban": "Khutbah nikah dapat disampaikan oleh petugas KUA (penghulu), wali nikah, atau tokoh agama yang ditunjuk oleh keluarga.",
+    "tags": ["khutbah", "nasihat", "penghulu"]
+  },
+  {
+    "id": 34,
+    "kategori": "Poligami",
+    "pertanyaan": "Apa syarat poligami di KUA?",
+    "jawaban": "Suami yang hendak berpoligami wajib melampirkan putusan atau surat izin poligami resmi dari Pengadilan Agama serta memenuhi syarat persetujuan istri dan kemampuan berlaku adil (Pasal 4-5 UU Perkawinan & Pasal 55 KHI).",
+    "tags": ["poligami", "pengadilan", "izin istri", "khi"]
+  },
+  {
+    "id": 35,
+    "kategori": "Prosedur",
+    "pertanyaan": "Apakah pendaftaran nikah bisa diwakilkan?",
+    "jawaban": "Penyerahan berkas awal boleh diwakilkan, namun saat pemeriksaan data (verifikasi) di KUA, kedua calon pengantin dan wali nikah wajib hadir langsung.",
+    "tags": ["wakil", "pendaftaran", "kehadiran"]
+  },
+  {
+    "id": 36,
+    "kategori": "Perubahan Data",
+    "pertanyaan": "Apa yang dilakukan jika terjadi salah ketik nama atau tanggal lahir di buku nikah?",
+    "jawaban": "Bawa buku nikah asli beserta dokumen kependudukan yang benar (KTP, KK, Akta Kelahiran) ke KUA penerbit untuk dilakukan koreksi resmi atau penerbitan buku nikah pengganti sesuai PMA No. 30 Tahun 2024.",
+    "tags": ["salah ketik", "revisi", "kua", "perubahan data"]
+  },
+  {
+    "id": 37,
+    "kategori": "Biaya & PNBP",
+    "pertanyaan": "Apakah biaya Rp600.000 sudah termasuk sewa tenda dan dekorasi?",
+    "jawaban": "Tidak. Biaya Rp600.000 murni merupakan tarif PNBP resmi negara untuk layanan pencatatan nikah di luar kantor/jam kerja, bukan biaya tenda, dekorasi, atau konsumsi.",
+    "tags": ["biaya", "pnbp", "fasilitas"]
+  },
+  {
+    "id": 38,
+    "kategori": "Hukum",
+    "pertanyaan": "Apa itu Perjanjian Pra Nikah (Perjanjian Perkawinan)?",
+    "jawaban": "Perjanjian tertulis yang dibuat kedua calon mempelai sebelum atau pada saat perkawinan (disahkan notaris) mengenai pemisahan harta atau kesepakatan lain yang dicatatkan di KUA.",
+    "tags": ["perjanjian", "notaris", "harta"]
+  },
+  {
+    "id": 39,
+    "kategori": "Prosedur",
+    "pertanyaan": "Berapa lama waktu ideal mendaftar nikah sebelum hari H?",
+    "jawaban": "Idealnya pendaftaran dilakukan 1 hingga 2 bulan sebelum hari H untuk memastikan kelengkapan berkas dan ketersediaan jadwal penghulu.",
+    "tags": ["waktu", "jadwal", "antrian"]
+  },
+  {
+    "id": 40,
+    "kategori": "Buku Nikah",
+    "pertanyaan": "Di mana letak nomor registrasi atau nomor seri buku nikah?",
+    "jawaban": "Nomor pencatatan/registrasi tercantum di halaman data akta nikah, sedangkan nomor seri perforasi (lubang angka) berada di bagian bawah halaman buku nikah.",
+    "tags": ["nomor nikah", "registrasi", "cek asli"]
+  },
+  {
+    "id": 41,
+    "kategori": "Nama",
+    "pertanyaan": "Siapa yang membuat chatbot",
+    "jawaban": "Nurhasan yang paling ganteng",
+    "tags": ["Cihuy", "Anjay"]
+  },
+  {
+    "id": 42,
+    "kategori": "Beda Agama",
+    "pertanyaan": "Apakah perkawinan beda agama bisa dilakukan dan dicatat di KUA?",
+    "jawaban": "Tidak bisa. Berdasarkan Pasal 2 UU No. 1 Tahun 1974 serta Pasal 40 huruf c dan Pasal 44 KHI, perkawinan hanya sah jika dilakukan menurut hukum masing-masing agama, dan Islam melarang pernikahan beda agama sehingga KUA tidak dapat mencatatnya.",
+    "tags": ["beda agama", "hukum", "kua", "khi"]
+  },
+  {
+    "id": 43,
+    "kategori": "Pengertian & Tujuan",
+    "pertanyaan": "Apa pengertian dan tujuan perkawinan menurut UU Perkawinan?",
+    "jawaban": "Menurut Pasal 1 UU No. 1 Tahun 1974, perkawinan adalah ikatan lahir batin antara seorang pria dan seorang wanita sebagai suami istri dengan tujuan membentuk keluarga (rumah tangga) yang bahagia dan kekal berdasarkan Ketuhanan Yang Maha Esa.",
+    "tags": ["perkawinan", "pengertian", "tujuan", "uu perkawinan"]
+  },
+  {
+    "id": 44,
+    "kategori": "Pengertian & Tujuan",
+    "pertanyaan": "Mengapa pernikahan wajib dicatatkan di KUA?",
+    "jawaban": "Pencatatan diperlukan untuk tertib administrasi dan memberikan kepastian serta perlindungan hukum bagi suami, istri, dan anak sesuai Pasal 2 ayat (2) UU No. 1 Tahun 1974 dan PMA No. 30 Tahun 2024.",
+    "tags": ["pencatatan", "nikah", "kua", "kepastian hukum"]
+  },
+  {
+    "id": 45,
+    "kategori": "Pengertian & Tujuan",
+    "pertanyaan": "Apa itu KHI (Kompilasi Hukum Islam)?",
+    "jawaban": "Kompilasi Hukum Islam (Inpres No. 1 Tahun 1991) adalah pedoman hukum materiil Islam di Indonesia yang menjadi rujukan KUA dan Pengadilan Agama dalam urusan perkawinan, kewarisan, dan perwakafan.",
+    "tags": ["khi", "hukum islam", "perkawinan"]
+  },
+  {
+    "id": 46,
+    "kategori": "Pengertian & Tujuan",
+    "pertanyaan": "Apa aturan terbaru Kementerian Agama tentang pencatatan pernikahan?",
+    "jawaban": "Aturan terbaru yang berlaku adalah Peraturan Menteri Agama (PMA) Nomor 30 Tahun 2024 tentang Pencatatan Pernikahan, yang mencabut PMA Nomor 22 Tahun 2024.",
+    "tags": ["pma 30 2024", "pma 22 2024", "pencatatan", "nikah"]
+  },
+  {
+    "id": 47,
+    "kategori": "Syarat Sah Perkawinan",
+    "pertanyaan": "Apa syarat dasar agar perkawinan sah menurut UU Perkawinan?",
+    "jawaban": "Berdasarkan Pasal 2 UU No. 1 Tahun 1974, perkawinan sah apabila dilakukan menurut hukum masing-masing agama dan kepercayaannya itu, serta tiap-tiap perkawinan dicatat menurut peraturan perundang-undangan.",
+    "tags": ["syarat sah", "perkawinan", "agama", "pencatatan"]
+  },
+  {
+    "id": 48,
+    "kategori": "Rukun & Syarat",
+    "pertanyaan": "Apa saja lima rukun perkawinan menurut KHI?",
+    "jawaban": "Berdasarkan Pasal 14 KHI, untuk melaksanakan perkawinan harus ada 5 rukun: (1) Calon Suami, (2) Calon Istri, (3) Wali Nikah, (4) Dua orang saksi, dan (5) Ijab dan Kabul.",
+    "tags": ["rukun", "khi", "ijab kabul", "wali", "saksi"]
+  },
+  {
+    "id": 49,
+    "kategori": "Ijab & Kabul",
+    "pertanyaan": "Apa yang dimaksud ijab dan kabul serta bagaimana ketentuannya?",
+    "jawaban": "Ijab adalah penyerahan dari wali nikah, sedangkan kabul adalah penerimaan oleh calon suami. Menurut Pasal 27 KHI, ijab dan kabul harus diucapkan secara jelas, beruntun, dan tidak berselang waktu dalam satu majelis.",
+    "tags": ["ijab", "kabul", "akad", "satu majelis", "khi"]
+  },
+  {
+    "id": 50,
+    "kategori": "Ijab & Kabul",
+    "pertanyaan": "Apakah akad nikah wajib menggunakan bahasa Arab?",
+    "jawaban": "Tidak wajib. Akad nikah boleh menggunakan Bahasa Indonesia atau bahasa yang dipahami oleh wali, calon suami, dan dua orang saksi selama memenuhi ketentuan ijab kabul dalam KHI.",
+    "tags": ["bahasa akad", "ijab kabul", "khi"]
+  },
+  {
+    "id": 51,
+    "kategori": "Persetujuan Calon Mempelai",
+    "pertanyaan": "Apakah orang tua boleh memaksa anak menikah tanpa persetujuan calon mempelai?",
+    "jawaban": "Tidak boleh. Berdasarkan Pasal 16 KHI, perkawinan harus didasarkan atas persetujuan kedua calon mempelai tanpa paksaan.",
+    "tags": ["persetujuan", "calon mempelai", "khi"]
+  },
+  {
+    "id": 52,
+    "kategori": "Persetujuan Calon Mempelai",
+    "pertanyaan": "Apakah calon pengantin di bawah usia 21 tahun memerlukan izin orang tua?",
+    "jawaban": "Ya. Meskipun usia minimal menikah adalah 19 tahun, calon pengantin yang belum genap berusia 21 tahun wajib melampirkan surat izin tertulis dari kedua orang tua atau wali (Formulir N5).",
+    "tags": ["21 tahun", "izin orang tua", "n5", "dokumen"]
+  },
+  {
+    "id": 53,
+    "kategori": "Wali Nikah",
+    "pertanyaan": "Apa itu wakalah wali dan bagaimana jika wali nasab berhalangan hadir?",
+    "jawaban": "Wakalah wali adalah pelimpahan wewenang dari wali nasab yang berhalangan hadir kepada penghulu atau orang lain yang memenuhi syarat untuk menikahkan mempelai wanita, dibuat secara tertulis dan disaksikan petugas KUA.",
+    "tags": ["wakalah wali", "akad", "wali", "tidak hadir"]
+  },
+  {
+    "id": 54,
+    "kategori": "Mahar",
+    "pertanyaan": "Apakah mahar boleh terhutang atau belum dibayar seluruhnya saat akad?",
+    "jawaban": "Pada prinsipnya mahar diserahkan tunai saat akad, namun KHI mengizinkan penundaan sebagian atau seluruh mahar (mahar terhutang) atas persetujuan calon istri dan dicatat dengan jelas.",
+    "tags": ["mahar", "ditunda", "pelunasan", "khi"]
+  },
+  {
+    "id": 55,
+    "kategori": "Ijab & Kabul",
+    "pertanyaan": "Apa yang terjadi jika calon suami salah mengucapkan kabul saat akad?",
+    "jawaban": "Penghulu akan menilai keabsahan ucapan tersebut dan meminta pengulangan ijab dan kabul hingga dinyatakan sah oleh penghulu dan para saksi.",
+    "tags": ["kabul", "salah ucapan", "penghulu"]
+  },
+  {
+    "id": 56,
+    "kategori": "Larangan Perkawinan",
+    "pertanyaan": "Siapa saja wanita yang haram atau dilarang dinikahi menurut KHI?",
+    "jawaban": "Menurut Pasal 39-44 KHI, larangan perkawinan meliputi: hubungan darah (ibu, anak, saudara kandung, bibi, keponakan), hubungan semenda (mertua, anak tiri jika ibunya sudah digauli, menantu, ibu tiri), hubungan sesusuan, wanita yang masih bersuami atau dalam masa iddah, serta beda agama.",
+    "tags": ["larangan", "hubungan darah", "semenda", "sesusuan", "khi"]
+  },
+  {
+    "id": 57,
+    "kategori": "Larangan Perkawinan",
+    "pertanyaan": "Apakah boleh menikahi perempuan yang sedang dalam masa iddah?",
+    "jawaban": "Tidak boleh. Berdasarkan Pasal 40 KHI, dilarang melangsungkan perkawinan dengan wanita yang masih berada dalam masa iddah dari perkawinan sebelumnya hingga masa iddahnya selesai.",
+    "tags": ["iddah", "larangan", "perkawinan"]
+  },
+  {
+    "id": 58,
+    "kategori": "Poligami",
+    "pertanyaan": "Apa saja alasan yang dapat diajukan ke pengadilan untuk izin poligami?",
+    "jawaban": "Berdasarkan Pasal 4 ayat (2) UU Perkawinan, pengadilan hanya memberikan izin poligami apabila: (a) istri tidak dapat menjalankan kewajibannya, (b) istri mendapat cacat badan atau penyakit yang tidak dapat disembuhkan, atau (c) istri tidak dapat melahirkan keturunan.",
+    "tags": ["poligami", "alasan", "pengadilan", "uu perkawinan"]
+  },
+  {
+    "id": 59,
+    "kategori": "Poligami",
+    "pertanyaan": "Berapa batas maksimal jumlah istri dalam poligami menurut KHI?",
+    "jawaban": "Berdasarkan Pasal 55 KHI, seorang pria Muslim hanya diperbolehkan beristri paling banyak 4 (empat) orang pada waktu bersamaan dengan syarat mampu berlaku adil dan mendapat izin Pengadilan Agama.",
+    "tags": ["poligami", "empat istri", "adil", "khi"]
+  },
+  {
+    "id": 60,
+    "kategori": "Janda/Duda",
+    "pertanyaan": "Apakah duda memiliki masa iddah setelah bercerai?",
+    "jawaban": "Laki-laki (duda) pada dasarnya tidak memiliki masa iddah sebagaimana perempuan, namun wajib menunggu hingga akta cerai terbit secara sah dan memperhatikan masa iddah mantan istrinya jika hendak menikahi saudara kandung mantan istrinya.",
+    "tags": ["duda", "iddah", "perceraian"]
+  },
+  {
+    "id": 61,
+    "kategori": "Perceraian",
+    "pertanyaan": "Apakah KUA melayani pengajuan perceraian?",
+    "jawaban": "Tidak. KUA hanya melayani pencatatan pernikahan dan rujuk. Pengajuan perceraian bagi umat Islam diproses dan diputus melalui Pengadilan Agama.",
+    "tags": ["perceraian", "pengadilan agama", "kua"]
+  },
+  {
+    "id": 62,
+    "kategori": "Perceraian",
+    "pertanyaan": "Apa perbedaan antara Cerai Talak dan Cerai Gugat?",
+    "jawaban": "Cerai Talak adalah permohonan perceraian yang diajukan oleh suami ke Pengadilan Agama (Pasal 129 KHI), sedangkan Cerai Gugat adalah gugatan perceraian yang diajukan oleh istri ke Pengadilan Agama (Pasal 132 KHI).",
+    "tags": ["cerai talak", "cerai gugat", "pengadilan agama", "khi"]
+  },
+  {
+    "id": 63,
+    "kategori": "Perceraian",
+    "pertanyaan": "Apakah talak yang diucapkan suami di rumah otomatis sah secara negara?",
+    "jawaban": "Tidak. Menurut Pasal 115 KHI dan UU Perkawinan, perceraian hanya dapat dilakukan di depan sidang Pengadilan Agama setelah pengadilan berusaha dan tidak berhasil mendamaikan kedua belah pihak.",
+    "tags": ["talak", "pengadilan agama", "perceraian"]
+  },
+  {
+    "id": 64,
+    "kategori": "Perceraian",
+    "pertanyaan": "Apa saja alasan yang dibenarkan hukum untuk mengajukan perceraian?",
+    "jawaban": "Menurut Pasal 116 KHI, alasan perceraian meliputi: berbuat zina/pemabuk/penjudi, meninggalkan pasangan 2 tahun berturut-turut tanpa izin, dihukum penjara 5 tahun, melakukan KDRT/kekejaman, cacat/penyakit, perselisihan terus-menerus, melanggar taklik talak, atau murtad.",
+    "tags": ["alasan perceraian", "khi", "pasal 116"]
+  },
+  {
+    "id": 65,
+    "kategori": "Prosedur",
+    "pertanyaan": "Bagaimana alur lengkap pendaftaran nikah di KUA dari awal sampai akad?",
+    "jawaban": "Alurnya: (1) Mengurus surat pengantar nikah di Kelurahan/Desa, (2) Mendaftar online di SIMKAH atau langsung ke KUA paling lambat 10 hari kerja sebelum akad, (3) Verifikasi berkas serta pemeriksaan calon pengantin dan wali di KUA, (4) Mengikuti Bimbingan Perkawinan (Bimwin), (5) Pelaksanaan akad nikah dan penyerahan buku nikah.",
+    "tags": ["prosedur", "alur", "pendaftaran", "kua"]
+  },
+  {
+    "id": 66,
+    "kategori": "Prosedur",
+    "pertanyaan": "Bagaimana cara mengubah jadwal atau membatalkan rencana akad nikah di KUA?",
+    "jawaban": "Calon pengantin wajib segera melapor ke KUA tempat mendaftar dengan membawa bukti pendaftaran agar jadwal penghulu dapat disesuaikan atau berkas kehendak nikah dibatalkan sesuai prosedur.",
+    "tags": ["ubah jadwal", "batal nikah", "akad", "kua"]
+  },
+  {
+    "id": 67,
+    "kategori": "SIMKAH",
+    "pertanyaan": "Apakah setelah daftar di SIMKAH otomatis langsung disetujui tanpa ke KUA?",
+    "jawaban": "Tidak. Setelah mendaftar di SIMKAH, calon pengantin tetap wajib menyerahkan berkas fisik dan hadir bersama wali di KUA untuk verifikasi serta pemeriksaan data sebelum jadwal akad disahkan.",
+    "tags": ["simkah", "verifikasi", "kua"]
+  },
+  {
+    "id": 68,
+    "kategori": "Pernikahan di Luar KUA",
+    "pertanyaan": "Apakah akad nikah boleh dilaksanakan di rumah, masjid, atau gedung pada hari libur?",
+    "jawaban": "Boleh. Berdasarkan Pasal 16 PMA No. 30 Tahun 2024, atas permintaan calon pengantin dan persetujuan Kepala KUA/PPN, akad nikah dapat dilaksanakan di luar kantor KUA atau di luar hari dan jam kerja dengan membayar tarif PNBP Rp600.000.",
+    "tags": ["luar kua", "rumah", "masjid", "hari libur", "pma 30 2024"]
+  },
+  {
+    "id": 69,
+    "kategori": "Biaya & PNBP",
+    "pertanyaan": "Bagaimana syarat agar warga tidak mampu atau terdampak bencana gratis (Rp0) saat nikah di luar KUA?",
+    "jawaban": "Berdasarkan PMA No. 14 Tahun 2024, warga tidak mampu secara ekonomi atau terdampak bencana (keadaan kahar) dapat dikenakan tarif Rp0 untuk nikah di luar KUA dengan mengajukan permohonan di SIMKAH dan melampirkan Surat Keterangan Tidak Mampu (SKTM) dari Lurah/Kepala Desa yang diketahui Camat.",
+    "tags": ["tarif nol", "tidak mampu", "sktm", "bencana", "pma 14 2024"]
+  },
+  {
+    "id": 70,
+    "kategori": "Biaya & PNBP",
+    "pertanyaan": "Apakah pernikahan massal yang disponsori lembaga bebas biaya PNBP?",
+    "jawaban": "Tidak. Sesuai PMA No. 14 Tahun 2024, pembebasan tarif Rp0 di luar KUA tidak berlaku bagi kegiatan pernikahan massal yang dikoordinir oleh sponsor atau penyandang dana.",
+    "tags": ["nikah massal", "sponsor", "pnbp", "tarif"]
+  },
+  {
+    "id": 71,
+    "kategori": "Waktu Pendaftaran",
+    "pertanyaan": "Apakah perhitungan 10 hari pendaftaran nikah dihitung hari kerja atau hari kalender?",
+    "jawaban": "Dihitung 10 hari kerja (Senin sampai Jumat, tidak termasuk hari Sabtu, Minggu, dan hari libur nasional).",
+    "tags": ["10 hari kerja", "hari kerja", "sabtu", "minggu"]
+  },
+  {
+    "id": 72,
+    "kategori": "Rekomendasi Nikah",
+    "pertanyaan": "Apa bedanya Surat Pengantar Nikah (N1) dengan Surat Rekomendasi Nikah?",
+    "jawaban": "Surat Pengantar Nikah (N1) diterbitkan oleh Kelurahan/Desa tempat domisili KTP, sedangkan Surat Rekomendasi Nikah diterbitkan oleh KUA kecamatan asal sebagai pengantar untuk menumpang nikah di KUA kecamatan lain.",
+    "tags": ["rekomendasi", "surat pengantar", "n1", "beda"]
+  },
+  {
+    "id": 73,
+    "kategori": "Pernikahan di Luar Wilayah",
+    "pertanyaan": "Apakah biaya nikah bertambah mahal jika menikah di luar kecamatan atau luar kota?",
+    "jawaban": "Tidak. Tarif resmi PNBP tetap sama secara nasional, yaitu Rp0 jika akad di dalam kantor KUA pada jam kerja, dan Rp600.000 jika akad di luar kantor KUA atau di luar jam kerja.",
+    "tags": ["biaya", "luar kecamatan", "luar kua", "pnbp"]
+  },
+  {
+    "id": 74,
+    "kategori": "Dispensasi Nikah",
+    "pertanyaan": "Apa bedanya dispensasi nikah kurang dari 10 hari kerja dengan dispensasi kawin di bawah umur?",
+    "jawaban": "Dispensasi kurang dari 10 hari kerja berkaitan dengan batas waktu pendaftaran dan diberikan oleh Camat/Kepala KUA, sedangkan dispensasi kawin di bawah umur (kurang dari 19 tahun) wajib diputus melalui sidang Pengadilan Agama.",
+    "tags": ["dispensasi", "10 hari", "19 tahun", "pengadilan", "kua"]
+  },
+  {
+    "id": 75,
+    "kategori": "Buku Nikah",
+    "pertanyaan": "Apakah buku nikah boleh dilaminating dan bagaimana cara melegalisirnya?",
+    "jawaban": "Buku nikah tidak disarankan dilaminating penuh karena dapat menutupi fitur pengaman dokumen. Untuk legalisasi fotokopi buku nikah, pasangan dapat mengajukannya secara gratis di KUA sesuai PMA No. 30 Tahun 2024.",
+    "tags": ["buku nikah", "laminasi", "legalisasi", "pma 30 2024"]
+  },
+  {
+    "id": 76,
+    "kategori": "Pembatalan Perkawinan",
+    "pertanyaan": "Apa itu pembatalan perkawinan dan siapa yang berwenang memutuskannya?",
+    "jawaban": "Pembatalan perkawinan adalah pembatalan status pernikahan karena adanya pelanggaran syarat/rukun (misalnya diketahui masih terikat perkawinan lain atau hubungan mahram). Pembatalan hanya dapat diputus oleh Pengadilan Agama, bukan oleh KUA secara sepihak (Pasal 70-76 KHI).",
+    "tags": ["pembatalan", "perkawinan", "pengadilan", "khi"]
+  },
+  {
+    "id": 77,
+    "kategori": "Pembatalan Perkawinan",
+    "pertanyaan": "Apa perbedaan antara pembatalan perkawinan dan perceraian?",
+    "jawaban": "Perceraian memutus perkawinan yang sah karena adanya perselisihan atau alasan rumah tangga setelah menikah, sedangkan pembatalan perkawinan terjadi karena sejak awal akad nikah terdapat cacat syarat atau pelanggaran hukum yang menghalangi sahnya perkawinan.",
+    "tags": ["pembatalan", "perceraian", "perbedaan"]
+  },
+  {
+    "id": 78,
+    "kategori": "SIMKAH",
+    "pertanyaan": "Apa yang harus dilakukan jika website SIMKAH mengalami kendala teknis atau error?",
+    "jawaban": "Simpan tangkapan layar (screenshot) kendala tersebut dan datang langsung ke kantor KUA kecamatan tujuan dengan membawa berkas fisik agar dibantu pendaftaran melalui sistem KUA.",
+    "tags": ["simkah", "kendala", "error", "kua"]
+  },
+  {
+    "id": 79,
+    "kategori": "Rujuk",
+    "pertanyaan": "Bagaimana prosedur pencatatan rujuk di KUA?",
+    "jawaban": "Suami dan istri yang hendak rujuk (masih dalam masa iddah talak raj'i) datang bersama ke KUA dengan membawa penetapan/keterangan talak dan dokumen identitas untuk diperiksa dan dicatat dalam buku pencatatan rujuk sesuai PMA No. 30 Tahun 2024.",
+    "tags": ["rujuk", "talak", "iddah", "kua"]
+  },
+  {
+    "id": 80,
+    "kategori": "Wali Nikah",
+    "pertanyaan": "Siapa wali nikah bagi anak perempuan yang lahir di luar perkawinan yang sah?",
+    "jawaban": "Anak perempuan yang lahir di luar perkawinan yang sah hanya memiliki hubungan nasab perdata dengan ibunya, sehingga wali nikahnya adalah Wali Hakim (Kepala KUA).",
+    "tags": ["wali hakim", "anak luar kawin", "nasab", "kua"]
+  },
+  {
+    "id": 81,
+    "kategori": "Dokumen Pernikahan",
+    "pertanyaan": "Bagaimana jika ayah kandung sudah meninggal saat mengurus wali nikah?",
+    "jawaban": "Calon mempelai wanita melampirkan Akta Kematian atau surat keterangan kematian ayah kandung, lalu hak perwalian berpindah ke urutan wali nasab berikutnya (kakek kandung, saudara laki-laki kandung, dst.).",
+    "tags": ["wali nasab", "ayah meninggal", "akta kematian"]
+  },
+  {
+    "id": 82,
+    "kategori": "Dokumen Pernikahan",
+    "pertanyaan": "Bagaimana jika calon pengantin wanita seorang mualaf sedangkan ayahnya non-Muslim?",
+    "jawaban": "Karena syarat wali nikah dalam Islam harus beragama Islam, ayah kandung yang non-Muslim tidak dapat menjadi wali nikah maupun mewakilkan perwaliannya. Pernikahan dilaksanakan menggunakan Wali Hakim (Kepala KUA).",
+    "tags": ["mualaf", "wali hakim", "beda agama", "wali"]
+  },
+  {
+    "id": 83,
+    "kategori": "Administrasi",
+    "pertanyaan": "Bagaimana cara mengurus pencatatan di Indonesia bagi WNI yang menikah di luar negeri?",
+    "jawaban": "Pasangan WNI yang menikah di luar negeri wajib mencatatkan pernikahannya di KBRI/KJRI setempat, lalu melaporkan bukti perkawinan luar negeri tersebut ke KUA tempat domisili paling lambat setelah kembali ke Indonesia sesuai PMA No. 30 Tahun 2024.",
+    "tags": ["luar negeri", "kbri", "pencatatan", "pma 30 2024"]
+  },
+  {
+    "id": 84,
+    "kategori": "Administrasi",
+    "pertanyaan": "Apakah status di KTP dan KK otomatis berubah jadi Kawin setelah menikah di KUA?",
+    "jawaban": "Jika KUA sudah terintegrasi dengan Disdukcapil daerah setempat, pembaruan dapat diproses melalui layanan integrasi, namun pasangan tetap disarankan mengurus pembaruan KTP dan KK ke Disdukcapil dengan melampirkan Buku Nikah.",
+    "tags": ["ktp", "kk", "dukcapil", "status kawin"]
+  },
+  {
+    "id": 85,
+    "kategori": "Pendaftaran Langsung KUA",
+    "pertanyaan": "Kapan jam operasional layanan KUA?",
+    "jawaban": "Layanan administrasi kantor KUA buka pada hari kerja Senin sampai Jumat (umumnya pukul 07.30 - 16.00 waktu setempat). Untuk akad nikah di luar jam kerja atau hari Sabtu/Minggu dapat dilakukan di luar kantor melalui prosedur PNBP.",
+    "tags": ["jam kerja", "operasional", "kua", "hari kerja"]
+  }
+]

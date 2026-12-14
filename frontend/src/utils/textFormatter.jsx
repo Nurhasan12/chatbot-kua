@@ -30,10 +30,23 @@ export const isBullet = (s) => /^[-+•*]\s/.test(s);
 export const isNumbered = (s) => /^\d+[.)]\s/.test(s);
 // Detect blockquote: "> "
 export const isQuote = (s) => /^>\s?/.test(s);
-// Detect heading: line that is all bold **...**
-export const isHeading = (s) => /^\*\*[^*]+\*\*:?$/.test(s);
+// Detect heading: all bold **...** or markdown # heading
+export const isHeading = (s) => /^\*\*[^*]+\*\*:?$/.test(s) || /^#{1,6}\s+.+$/.test(s);
+// Detect horizontal rule: --- / *** / ___
+export const isHr = (s) => /^(-{3,}|\*{3,}|_{3,})$/.test(s);
+// Detect markdown table row: starts and contains "|"
+const isTableRow = (s) => s.startsWith("|") && s.includes("|", 1);
+const isTableSeparator = (s) => /^\|?(\s*:?-{2,}:?\s*\|)+\s*:?-{0,}:?\s*\|?$/.test(s);
 
-// Convert plain LLM text → structured React elements
+function parseTableCells(rowLine) {
+  return rowLine
+    .replace(/^\|/, "")
+    .replace(/\|$/, "")
+    .split("|")
+    .map((cell) => cell.trim());
+}
+
+// Convert plain/Markdown LLM text → structured React elements
 export function renderText(text) {
   if (!text) return null;
   const lines = text.split("\n");
@@ -55,15 +68,59 @@ export function renderText(text) {
       continue;
     }
 
-    // Heading line (e.g. "**Syarat utama:**")
+    // Horizontal rule
+    if (isHr(line)) {
+      elements.push(<hr key={elements.length} className="msg-hr" />);
+      i++;
+      continue;
+    }
+
+    // Heading line (e.g. "**Syarat utama:**" or "### Ringkasan")
     if (isHeading(line)) {
-      const label = line.replace(/\*\*/g, "").replace(/:$/, "");
+      const label = line
+        .replace(/^#{1,6}\s+/, "")
+        .replace(/\*\*/g, "")
+        .replace(/:$/, "");
       elements.push(
         <p key={elements.length} className="msg-heading">
           {label}
         </p>,
       );
       i++;
+      continue;
+    }
+
+    // Markdown table block
+    if (isTableRow(line) && i + 1 < lines.length && isTableSeparator(lines[i + 1].trim())) {
+      const headers = parseTableCells(line);
+      i += 2; // skip header + separator
+      const rows = [];
+      while (i < lines.length && isTableRow(lines[i].trim())) {
+        rows.push(parseTableCells(lines[i].trim()));
+        i++;
+      }
+      elements.push(
+        <div key={elements.length} className="msg-table-wrap">
+          <table className="msg-table">
+            <thead>
+              <tr>
+                {headers.map((h, idx) => (
+                  <th key={idx}>{parseInline(h)}</th>
+                ))}
+              </tr>
+            </thead>
+            <tbody>
+              {rows.map((row, rIdx) => (
+                <tr key={rIdx}>
+                  {headers.map((_, cIdx) => (
+                    <td key={cIdx}>{parseInline(row[cIdx] || "")}</td>
+                  ))}
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>,
+      );
       continue;
     }
 
@@ -78,7 +135,6 @@ export function renderText(text) {
         if (l) quoteLines.push(l.replace(/^>\s?/, ""));
         i++;
       }
-      // Recursively render quote content
       elements.push(
         <div key={elements.length} className="msg-quote">
           {renderText(quoteLines.join("\n"))}

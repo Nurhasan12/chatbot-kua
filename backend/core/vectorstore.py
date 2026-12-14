@@ -48,6 +48,14 @@ def build_vectorstore(
     logger.info(f"Building vector store at: {persist_dir}")
     os.makedirs(persist_dir, exist_ok=True)
 
+    if not documents:
+        logger.warning("No documents provided; initializing empty Chroma vector store.")
+        return Chroma(
+            collection_name=COLLECTION_NAME,
+            embedding_function=embeddings,
+            persist_directory=persist_dir,
+        )
+
     vectorstore = Chroma.from_documents(
         documents=documents,
         embedding=embeddings,
@@ -104,30 +112,60 @@ def get_or_create_vectorstore() -> Chroma:
     return _VECTORSTORE_CACHE
 
 
+def _drop_collection(persist_dir: str, embeddings: HuggingFaceEmbeddings) -> None:
+    """Drop all documents in the active Chroma collection without removing SQLite files."""
+    vs = None
+    try:
+        vs = Chroma(
+            collection_name=COLLECTION_NAME,
+            embedding_function=embeddings,
+            persist_directory=persist_dir,
+        )
+        vs.delete_collection()
+        logger.info("✅ Chroma collection deleted.")
+    except Exception as e:
+        logger.warning(f"⚠️ Could not delete collection via delete_collection: {e}")
+        if vs is not None:
+            try:
+                existing_ids = vs._collection.get()["ids"]
+                if existing_ids:
+                    logger.info(f"🧹 Clearing {len(existing_ids)} existing documents from collection...")
+                    vs.delete(ids=existing_ids)
+                    logger.info("✅ Chroma collection cleared.")
+            except Exception as inner_e:
+                logger.warning(f"⚠️ Could not clear collection documents: {inner_e}")
+
+
+def clear_vectorstore() -> Chroma:
+    """Delete all data in the Chroma collection and cache an empty vector store."""
+    global _VECTORSTORE_CACHE
+    _VECTORSTORE_CACHE = None
+
+    settings = get_settings()
+    embeddings = get_embedding_model()
+    logger.info("🧹 Clearing vector store collection...")
+    _drop_collection(settings.chroma_persist_dir, embeddings)
+
+    os.makedirs(settings.chroma_persist_dir, exist_ok=True)
+    empty_vs = Chroma(
+        collection_name=COLLECTION_NAME,
+        embedding_function=embeddings,
+        persist_directory=settings.chroma_persist_dir,
+    )
+    _VECTORSTORE_CACHE = empty_vs
+    return empty_vs
+
+
 def rebuild_vectorstore() -> Chroma:
-    """Clear all documents in the vector store collection and rebuild from the JSON file."""
+    """Reset the vector store collection and rebuild from the JSON dataset file."""
     global _VECTORSTORE_CACHE
     # Reset vectorstore cache so it loads the fresh data from dataset
     _VECTORSTORE_CACHE = None
 
     settings = get_settings()
     embeddings = get_embedding_model()
-    logger.info("🔄 Rebuilding vector store. Clearing Chroma collection...")
-    
-    try:
-        # Open collection to delete documents
-        vs = Chroma(
-            collection_name=COLLECTION_NAME,
-            embedding_function=embeddings,
-            persist_directory=settings.chroma_persist_dir,
-        )
-        existing_ids = vs._collection.get()["ids"]
-        if existing_ids:
-            logger.info(f"🧹 Clearing {len(existing_ids)} existing documents from collection...")
-            vs.delete(ids=existing_ids)
-            logger.info("✅ Chroma collection cleared.")
-    except Exception as e:
-        logger.warning(f"⚠️ Could not clear collection (might not exist yet): {e}")
+    logger.info("🔄 Rebuilding vector store. Resetting Chroma collection...")
+    _drop_collection(settings.chroma_persist_dir, embeddings)
 
     # Re-build from the dataset file
     return get_or_create_vectorstore()
